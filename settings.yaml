@@ -1,0 +1,87 @@
+# ================================================================
+#  ROOM FINDER - YOUR SETTINGS
+#  Edit this file to change what gets searched. On GitHub: open this
+#  file, click the pencil icon, change values, click "Commit changes".
+#  The next morning's run uses your new settings automatically.
+#
+#  There are TWO searches, each with its own filters:
+#    houses: -> "Houses" sheet
+#    rooms:  -> "Rooms & Annexes" sheet (rooms, annexes, boarding / bodim)
+#
+#  Tips:
+#   - Lists look like:  ["one", "two", "three"]   (use [] for "none")
+#   - Words are not case-sensitive.
+#   - 0 means "no limit".
+# ================================================================
+
+houses:
+  enabled: true
+
+  # Which sites to search (true = on, false = off)
+  sources:
+    ikman: true
+    bodim: true
+
+  # What to look for. Choose any of: house, apartment
+  types: ["house"]
+
+  # Areas (town or district names), e.g. ["Nugegoda", "Maharagama", "Colombo"]
+  # [] = anywhere in Sri Lanka.
+  locations: ["Nugegoda", "Maharagama", "Pannipitiya", "Kottawa", "Boralesgamuwa", "Battaramulla"]
+
+  # bodim.lk districts to read (it is a small site, so reading a whole
+  # district is quick; results are then matched against 'locations').
+  # [] = all districts.
+  bodim_districts: ["Colombo"]
+
+  # Monthly rent range in Rs. 0 = no limit.
+  min_price: 0
+  max_price: 60000
+
+  # Minimum bedrooms (0 = any).
+  min_bedrooms: 0
+
+  # Only keep listings that mention AT LEAST ONE of these words
+  # (in title or description). [] = keep all.
+  # Examples: ["furnished"], ["parking", "car park"]
+  must_mention_any: []
+
+  # Skip listings that mention any of these (title or description).
+  exclude_words: ["for sale", "wanted"]
+
+
+rooms:
+  enabled: true
+
+  sources:
+    ikman: true
+    bodim: true
+
+  # Choose any of: room, annex   (boarding / bodim places are "room")
+  types: ["room", "annex"]
+
+  locations: ["Nugegoda", "Maharagama", "Pannipitiya", "Kottawa", "Boralesgamuwa", "Battaramulla"]
+  bodim_districts: ["Colombo"]
+
+  min_price: 10000
+  max_price: 25000
+
+  min_bedrooms: 0
+
+  # Examples: ["attached bathroom"], ["boys", "gents"]
+  must_mention_any: []
+
+  exclude_words: ["for sale", "wanted", "girl", "ladies"]
+
+
+output:
+  # Listings older than this many days are removed from the sheets.
+  keep_days: 21
+
+  # Open each NEW listing to collect full details (description, phone,
+  # bedrooms...). Slower but much more useful.
+  fetch_details: true
+  max_details_per_run: 120
+
+  # How many ikman result pages to read per search (25 ads per page).
+  pages_per_search: 4
