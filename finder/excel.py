@@ -14,37 +14,42 @@ def _props_text(item, skip=()):
                      if v and k not in skip)
 
 
+# (name, width, value function, visible?)
+# The visible columns come first; the rest are kept but hidden
+# (right-click the column headers > Unhide to see them).
 HOUSING_COLUMNS = [
-    ("New?", 7, lambda i, t: "NEW" if i["first_seen"] == t else ""),
-    ("Found on", 11, lambda i, t: i["first_seen"]),
-    ("Site", 10, lambda i, t: i["source"]),
-    ("Type", 13, lambda i, t: i.get("category", "")),
-    ("Title", 40, lambda i, t: i["title"]),
-    ("Location", 22, lambda i, t: i.get("location", "")),
-    ("Rent (Rs)", 12, lambda i, t: i.get("price_min")),
-    ("Price as shown", 20, lambda i, t: i.get("price_text", "")),
-    ("Beds", 6, lambda i, t: i.get("beds")),
-    ("Baths", 6, lambda i, t: i.get("baths")),
-    ("Posted", 17, lambda i, t: i.get("posted", "")),
-    ("Contact", 28, lambda i, t: i.get("contact", "")),
-    ("Other details", 40, lambda i, t: _props_text(i, ("Beds", "Baths", "Bedrooms", "Bathrooms"))),
-    ("Description", 70, lambda i, t: (i.get("description") or "")[:3000]),
-    ("Link", 12, lambda i, t: i["url"]),
+    ("Found on", 11, lambda i, t: i["first_seen"], True),
+    ("Site", 10, lambda i, t: i["source"], True),
+    ("Title", 40, lambda i, t: i["title"], True),
+    ("Location", 22, lambda i, t: i.get("location", ""), True),
+    ("Rent (Rs)", 12, lambda i, t: i.get("price_min"), True),
+    ("Posted", 17, lambda i, t: i.get("posted", ""), True),
+    ("Description", 70, lambda i, t: (i.get("description") or "")[:3000], True),
+    ("Link", 10, lambda i, t: i["url"], True),
+    ("New?", 7, lambda i, t: "NEW" if i["first_seen"] == t else "", False),
+    ("Type", 13, lambda i, t: i.get("category", ""), False),
+    ("Price as shown", 20, lambda i, t: i.get("price_text", ""), False),
+    ("Beds", 6, lambda i, t: i.get("beds"), False),
+    ("Baths", 6, lambda i, t: i.get("baths"), False),
+    ("Contact", 28, lambda i, t: i.get("contact", ""), False),
+    ("Other details", 40, lambda i, t: _props_text(i, ("Beds", "Baths", "Bedrooms", "Bathrooms")), False),
 ]
 
 
 def _sheet(wb, title, columns, items, today):
     ws = wb.create_sheet(title)
-    for c, (name, width, _) in enumerate(columns, 1):
+    for c, (name, width, _, visible) in enumerate(columns, 1):
         cell = ws.cell(row=1, column=c, value=name)
         cell.fill, cell.font = HEADER_FILL, HEADER_FONT
         cell.alignment = Alignment(vertical="center", wrap_text=True)
-        ws.column_dimensions[get_column_letter(c)].width = width
+        dim = ws.column_dimensions[get_column_letter(c)]
+        dim.width = width
+        dim.hidden = not visible
     ws.row_dimensions[1].height = 30
     items = sorted(items, key=lambda i: (i["first_seen"], i.get("posted", "")), reverse=True)
     for r, item in enumerate(items, 2):
         is_new = item["first_seen"] == today
-        for c, (name, _, fn) in enumerate(columns, 1):
+        for c, (name, _, fn, _visible) in enumerate(columns, 1):
             value = fn(item, today)
             cell = ws.cell(row=r, column=c, value=value if value not in (None, "") else None)
             cell.alignment = Alignment(vertical="top", wrap_text=name in ("Description", "Other details", "Job title", "Title"))
@@ -57,7 +62,7 @@ def _sheet(wb, title, columns, items, today):
             if is_new:
                 cell.fill = NEW_FILL
         ws.row_dimensions[r].height = 45
-    ws.freeze_panes = "E2"
+    ws.freeze_panes = "D2"  # keep Found on / Site / Title in view
     ws.auto_filter.ref = f"A1:{get_column_letter(len(columns))}{max(len(items) + 1, 1)}"
     return ws
 
