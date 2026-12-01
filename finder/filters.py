@@ -1,6 +1,5 @@
 """Decide which listings match your settings."""
-from .common import contains_any
-
+from .common import age_in_days, contains_any
 
 def _text(item, *fields):
     return " ".join(str(item.get(f) or "") for f in fields)
@@ -38,6 +37,11 @@ def job_ok(item, cfg, final=True):
 
 def housing_ok(item, cfg, final=True):
     text = _text(item, "title", "description")
+    max_age = cfg.get("max_age_days") or 0
+    if max_age:
+        age = age_in_days(item.get("posted"))
+        if age is not None and age > max_age:
+            return False
     if contains_any(text, cfg.get("exclude_words") or []):
         return False
     lo, hi = item.get("price_min"), item.get("price_max")
