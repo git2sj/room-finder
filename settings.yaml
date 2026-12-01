@@ -71,7 +71,7 @@ rooms:
   # Examples: ["attached bathroom"], ["boys", "gents"]
   must_mention_any: []
 
-  exclude_words: ["for sale", "wanted", "girl", "ladies"]
+  exclude_words: ["for sale", "wanted"]
 
 
 output:
