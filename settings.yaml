@@ -49,6 +49,8 @@ houses:
   # Skip listings that mention any of these (title or description).
   exclude_words: ["for sale", "wanted"]
 
+  max_age_days: 14
+
 
 rooms:
   enabled: true
@@ -72,6 +74,8 @@ rooms:
   must_mention_any: []
 
   exclude_words: ["for sale", "wanted"]
+
+  max_age_days: 14
 
 
 output:
