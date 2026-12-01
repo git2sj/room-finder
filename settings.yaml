@@ -60,7 +60,7 @@ rooms:
   # Choose any of: room, annex   (boarding / bodim places are "room")
   types: ["room", "annex"]
 
-  locations: ["Nugegoda", "Maharagama", "Pannipitiya", "Kottawa", "Boralesgamuwa", "Battaramulla"]
+  locations: ["Nugegoda", "Maharagama", "Pannipitiya", "Battaramulla", "Colombo 5", "Narahenpita", "Kirulapone", "Havelock Town", "Colombo 6", "Colombo 8", "Borella", "Nawala", "Rajagiriya", "Kotte", "Kohuwala", "Kalubowila", "Dehiwala", "Colombo 4"]
   bodim_districts: ["Colombo"]
 
   min_price: 10000
