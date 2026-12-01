@@ -100,3 +100,37 @@ def parse_money(text):
 def contains_any(text, words):
     t = (text or "").lower()
     return any(w.lower().strip() in t for w in words if w and w.strip())
+
+_UNITS = {"min": 1 / 1440, "minute": 1 / 1440, "hour": 1 / 24, "hr": 1 / 24, "day": 1,
+          "week": 7, "month": 30, "year": 365}
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def age_in_days(posted, today=None):
+    """How many days ago a listing was posted, or None if we can't tell."""
+    from datetime import date
+    today = today or date.today()
+    t = (posted or "").strip().lower()
+    if not t:
+        return None
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", t)
+    if m:
+        return (today - date(int(m[1]), int(m[2]), int(m[3]))).days
+    if t in ("today", "just now", "now") or "hour" in t or "min" in t:
+        return 0
+    if t == "yesterday":
+        return 1
+    m = re.match(r"(\d+|a|an|last)\s*(min(?:ute)?|hour|hr|day|week|month|year)s?\b", t)
+    if m:
+        n = 1 if m[1] in ("a", "an", "last") else int(m[1])
+        return int(n * _UNITS[m[2]])
+    m = re.search(r"\b(\d{1,2})\s+([a-z]{3})|\b([a-z]{3})[a-z]*\s+(\d{1,2})\b", t)
+    if m:
+        day, mon = (m[1], m[2]) if m[1] else (m[4], m[3])
+        if mon[:3] in _MONTHS:
+            d = date(today.year, _MONTHS[mon[:3]], int(day))
+            if d > today:
+                d = date(today.year - 1, d.month, d.day)
+            return (today - d).days
+    return None
