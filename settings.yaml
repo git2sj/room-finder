@@ -73,7 +73,7 @@ rooms:
   # Examples: ["attached bathroom"], ["boys", "gents"]
   must_mention_any: []
 
-  exclude_words: ["for sale", "wanted"]
+  exclude_words: ["for sale", "wanted", "only boys", "boys only"]
 
   max_age_days: 14
 
