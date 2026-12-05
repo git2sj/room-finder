@@ -27,7 +27,7 @@
   "price_max": 60000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afec0e7ce695a2eea9b5133": {
   "key": "ikman:6afec0e7ce695a2eea9b5133",
@@ -176,7 +176,7 @@
   "price_max": 57500,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0955f358771c4192ddd010": {
   "key": "ikman:6b0955f358771c4192ddd010",
@@ -205,7 +205,7 @@
   "price_max": 60000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ad1f4f5c490295da3c7f1d7": {
   "key": "ikman:6ad1f4f5c490295da3c7f1d7",
@@ -265,7 +265,7 @@
   "price_max": 55000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0c2a3685bbd4a8c00ee88e": {
   "key": "ikman:6b0c2a3685bbd4a8c00ee88e",
@@ -295,7 +295,7 @@
   "price_max": 55000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ad45155b2d1b045e00403d0": {
   "key": "ikman:6ad45155b2d1b045e00403d0",
@@ -384,7 +384,7 @@
   "price_max": 35000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e52602a888ef0e549e83b": {
   "key": "ikman:6b0e52602a888ef0e549e83b",
@@ -444,7 +444,7 @@
   "price_max": 45000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afec9cf56fd5170f8e6f091": {
   "key": "ikman:6afec9cf56fd5170f8e6f091",
@@ -749,7 +749,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e5008ec1936b5111add26": {
   "key": "ikman:6b0e5008ec1936b5111add26",
@@ -779,7 +779,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e4f3ee7cd8b0603e76fe3": {
   "key": "ikman:6b0e4f3ee7cd8b0603e76fe3",
@@ -809,7 +809,7 @@
   "price_max": 14000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0d7c3192163806f569ad6f": {
   "key": "ikman:6b0d7c3192163806f569ad6f",
@@ -838,7 +838,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ae5b4bbe8bc85f358bc2a02": {
   "key": "ikman:6ae5b4bbe8bc85f358bc2a02",
@@ -868,7 +868,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0c79caec13f52430b29588": {
   "key": "ikman:6b0c79caec13f52430b29588",
@@ -898,7 +898,7 @@
   "price_max": 14500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0a6828c8be864995f39c24": {
   "key": "ikman:6b0a6828c8be864995f39c24",
@@ -927,7 +927,7 @@
   "price_max": 23000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b06954752985eb22047738a": {
   "key": "ikman:6b06954752985eb22047738a",
@@ -956,7 +956,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b040bfcb140a84c251aff6d": {
   "key": "ikman:6b040bfcb140a84c251aff6d",
@@ -986,7 +986,7 @@
   "price_max": 16500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6af9d40412572c28d9b929c1": {
   "key": "ikman:6af9d40412572c28d9b929c1",
@@ -1015,7 +1015,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afbaf271a28ccd2f6d12c4f": {
   "key": "ikman:6afbaf271a28ccd2f6d12c4f",
@@ -1576,7 +1576,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b02b100006a2a2a5dca0b30": {
   "key": "ikman:6b02b100006a2a2a5dca0b30",
@@ -1606,7 +1606,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6affba1ca020a9bfce24fafd": {
   "key": "ikman:6affba1ca020a9bfce24fafd",
@@ -2497,7 +2497,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0914c96cdaa093df23a3fc": {
   "key": "ikman:6b0914c96cdaa093df23a3fc",
@@ -2526,7 +2526,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b057659d74c8140301eed65": {
   "key": "ikman:6b057659d74c8140301eed65",
@@ -2556,7 +2556,7 @@
   "price_max": 10500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6affd8276058b76b76d0f9de": {
   "key": "ikman:6affd8276058b76b76d0f9de",
@@ -3002,7 +3002,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b07ea27e1c1d0910f337a4c": {
   "key": "ikman:6b07ea27e1c1d0910f337a4c",
@@ -3030,7 +3030,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ad7041bda854adab811cb6f": {
   "key": "ikman:6ad7041bda854adab811cb6f",
@@ -3382,7 +3382,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b098893c81bf19ed264ebb4": {
   "key": "ikman:6b098893c81bf19ed264ebb4",
@@ -3412,7 +3412,7 @@
   "price_max": 24000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6af8687670894865c97d3fac": {
   "key": "ikman:6af8687670894865c97d3fac",
@@ -3996,7 +3996,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ae71002ee133ee02b0fa27b": {
   "key": "ikman:6ae71002ee133ee02b0fa27b",
@@ -4044,7 +4044,7 @@
   "price_max": 10500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0cecae4eae1264ab4064ef": {
   "key": "ikman:6b0cecae4eae1264ab4064ef",
@@ -4068,7 +4068,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afbc587543623a65418d6fa": {
   "key": "ikman:6afbc587543623a65418d6fa",
@@ -4092,7 +4092,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b09533b614d17d8fc0778c5": {
   "key": "ikman:6b09533b614d17d8fc0778c5",
@@ -4116,7 +4116,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b07ca6270d18dfb1c33793d": {
   "key": "ikman:6b07ca6270d18dfb1c33793d",
@@ -4140,7 +4140,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0687012f26c76cf7a6ad1b": {
   "key": "ikman:6b0687012f26c76cf7a6ad1b",
@@ -4946,7 +4946,7 @@
   "price_max": 60000,
   "group": "houses",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0f805678ae770ee65804c7": {
   "key": "ikman:6b0f805678ae770ee65804c7",
@@ -4975,7 +4975,7 @@
   "price_max": null,
   "group": "houses",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6adde4fdb153af9baa022830": {
   "key": "ikman:6adde4fdb153af9baa022830",
@@ -5005,7 +5005,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0f7d625da214bfbcb693eb": {
   "key": "ikman:6b0f7d625da214bfbcb693eb",
@@ -5035,7 +5035,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0b6c91c043a20a23c6caed": {
   "key": "ikman:6b0b6c91c043a20a23c6caed",
@@ -5065,7 +5065,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ab4b8bed9226d6f9354627d": {
   "key": "ikman:6ab4b8bed9226d6f9354627d",
@@ -5095,7 +5095,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0f95c4ae476120e9b638b0": {
   "key": "ikman:6b0f95c4ae476120e9b638b0",
@@ -5125,7 +5125,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0fa8c8cb843b85ae40faf6": {
   "key": "ikman:6b0fa8c8cb843b85ae40faf6",
@@ -5155,7 +5155,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b10356fe6bae7d1c4414355": {
   "key": "ikman:6b10356fe6bae7d1c4414355",
@@ -5185,7 +5185,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afe7007b1f870148ac7fa8d": {
   "key": "ikman:6afe7007b1f870148ac7fa8d",
@@ -5244,7 +5244,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6aa66c7ee245bdcfe2422fa8": {
   "key": "ikman:6aa66c7ee245bdcfe2422fa8",
@@ -5274,7 +5274,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b1021ea5d72a9213226a021": {
   "key": "ikman:6b1021ea5d72a9213226a021",
@@ -5304,7 +5304,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0eca49b66681aa7ae81ff9": {
   "key": "ikman:6b0eca49b66681aa7ae81ff9",
@@ -5334,7 +5334,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6af335bbef967c77b4a0f6ce": {
   "key": "ikman:6af335bbef967c77b4a0f6ce",
@@ -5364,7 +5364,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0b936140de3a6c2a5a0d52": {
   "key": "ikman:6b0b936140de3a6c2a5a0d52",
@@ -5394,7 +5394,7 @@
   "price_max": 13500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0916c2caa60b959bfe4dd7": {
   "key": "ikman:6b0916c2caa60b959bfe4dd7",
@@ -5424,7 +5424,7 @@
   "price_max": 12000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0ff3f43d38a93796269ed3": {
   "key": "ikman:6b0ff3f43d38a93796269ed3",
@@ -5453,7 +5453,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0fe4a1a63899a6d00fa2d1": {
   "key": "ikman:6b0fe4a1a63899a6d00fa2d1",
@@ -5483,7 +5483,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6aec4e5f81d69376998253c6": {
   "key": "ikman:6aec4e5f81d69376998253c6",
@@ -5513,7 +5513,7 @@
   "price_max": 19500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0fdf68fa50d60004694084": {
   "key": "ikman:6b0fdf68fa50d60004694084",
@@ -5543,7 +5543,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ae1cfacd8136c61386ae0eb": {
   "key": "ikman:6ae1cfacd8136c61386ae0eb",
@@ -5571,7 +5571,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6addf4dad8136c61386ac7cd": {
   "key": "ikman:6addf4dad8136c61386ac7cd",
@@ -5601,7 +5601,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0fa4b109279995a740fb1b": {
   "key": "ikman:6b0fa4b109279995a740fb1b",
@@ -5631,7 +5631,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0f9125abdd60eb0bb6949a": {
   "key": "ikman:6b0f9125abdd60eb0bb6949a",
@@ -5661,7 +5661,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e915cf9fc5f28bdf8511f": {
   "key": "ikman:6b0e915cf9fc5f28bdf8511f",
@@ -5690,7 +5690,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e50cad2ec199deee76ff9": {
   "key": "ikman:6b0e50cad2ec199deee76ff9",
@@ -5720,7 +5720,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6abc9b171854a31d82284a7c": {
   "key": "ikman:6abc9b171854a31d82284a7c",
@@ -5749,7 +5749,7 @@
   "price_max": 22000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e5aab91ffa7a5f2ead96e": {
   "key": "ikman:6b0e5aab91ffa7a5f2ead96e",
@@ -5778,7 +5778,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0e3f23e9eb26174f94a550": {
   "key": "ikman:6b0e3f23e9eb26174f94a550",
@@ -5837,7 +5837,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0d90cce436789d027e3f18": {
   "key": "ikman:6b0d90cce436789d027e3f18",
@@ -5867,7 +5867,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0d2e3f469def18786aa1f9": {
   "key": "ikman:6b0d2e3f469def18786aa1f9",
@@ -5897,7 +5897,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0d10b79af80b5c82e1c4d7": {
   "key": "ikman:6b0d10b79af80b5c82e1c4d7",
@@ -5927,7 +5927,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0cfd2ac6d227ee98ddcce3": {
   "key": "ikman:6b0cfd2ac6d227ee98ddcce3",
@@ -5957,7 +5957,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0cf61b9ecf99f78def0ef4": {
   "key": "ikman:6b0cf61b9ecf99f78def0ef4",
@@ -5987,7 +5987,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0c490548a6553ce13c38d1": {
   "key": "ikman:6b0c490548a6553ce13c38d1",
@@ -6016,7 +6016,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0c35df72016d7d5c0ee8f7": {
   "key": "ikman:6b0c35df72016d7d5c0ee8f7",
@@ -6046,7 +6046,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0bd5d589c979930aa5a9be": {
   "key": "ikman:6b0bd5d589c979930aa5a9be",
@@ -6076,7 +6076,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0ac5419bf5cd3acf6ce8de": {
   "key": "ikman:6b0ac5419bf5cd3acf6ce8de",
@@ -6106,7 +6106,7 @@
   "price_max": 13000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0ac18fa1bc57b32a232a6b": {
   "key": "ikman:6b0ac18fa1bc57b32a232a6b",
@@ -6135,7 +6135,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0ab7678ca4348ddfffaa94": {
   "key": "ikman:6b0ab7678ca4348ddfffaa94",
@@ -6164,7 +6164,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0ab05b72bf70bbb03ba6a8": {
   "key": "ikman:6b0ab05b72bf70bbb03ba6a8",
@@ -6192,7 +6192,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0a8759859497c20e2f5e7f": {
   "key": "ikman:6b0a8759859497c20e2f5e7f",
@@ -6221,7 +6221,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b098d956dd72eaddf547712": {
   "key": "ikman:6b098d956dd72eaddf547712",
@@ -6251,7 +6251,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b01a63078e7fc4470758adf": {
   "key": "ikman:6b01a63078e7fc4470758adf",
@@ -6281,7 +6281,7 @@
   "price_max": 14000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b095e5358771c4192ddd05f": {
   "key": "ikman:6b095e5358771c4192ddd05f",
@@ -6311,7 +6311,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afa908e9cd20f342b68f7d6": {
   "key": "ikman:6afa908e9cd20f342b68f7d6",
@@ -6341,7 +6341,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b09010f427555723311f94a": {
   "key": "ikman:6b09010f427555723311f94a",
@@ -6371,7 +6371,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b08faef0f9fafb39411f8cb": {
   "key": "ikman:6b08faef0f9fafb39411f8cb",
@@ -6401,7 +6401,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b082cc53dc1839cf4e148ea": {
   "key": "ikman:6b082cc53dc1839cf4e148ea",
@@ -6431,7 +6431,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b042632af759d51de3231eb": {
   "key": "ikman:6b042632af759d51de3231eb",
@@ -6461,7 +6461,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6ab1516eefa30b47085c5fa9": {
   "key": "ikman:6ab1516eefa30b47085c5fa9",
@@ -6491,7 +6491,7 @@
   "price_max": 14000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b07da0170d18dfb1c337a15": {
   "key": "ikman:6b07da0170d18dfb1c337a15",
@@ -6521,7 +6521,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6afdc6d5f410f6d23433b566": {
   "key": "ikman:6afdc6d5f410f6d23433b566",
@@ -6551,7 +6551,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b053ea1f56b4ee707350ad4": {
   "key": "ikman:6b053ea1f56b4ee707350ad4",
@@ -6581,7 +6581,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b06bf4812ffa6a9cc765a74": {
   "key": "ikman:6b06bf4812ffa6a9cc765a74",
@@ -6610,7 +6610,7 @@
   "price_max": 22000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b06b1b9c7363036aee58c8c": {
   "key": "ikman:6b06b1b9c7363036aee58c8c",
@@ -6640,7 +6640,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0696dcc87dee3f21765971": {
   "key": "ikman:6b0696dcc87dee3f21765971",
@@ -6669,7 +6669,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b04127485a929af5d3231ac": {
   "key": "ikman:6b04127485a929af5d3231ac",
@@ -6698,7 +6698,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0668fb57412985e4667ae5": {
   "key": "ikman:6b0668fb57412985e4667ae5",
@@ -6728,7 +6728,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b0578d70e1c6f9ed5cb1cde": {
   "key": "ikman:6b0578d70e1c6f9ed5cb1cde",
@@ -7174,7 +7174,7 @@
   "price_max": 55000,
   "group": "houses",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b121c1f18bf4f06c47eab2b": {
   "key": "ikman:6b121c1f18bf4f06c47eab2b",
@@ -7204,7 +7204,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b1228dff9bc4a68e78db89b": {
   "key": "ikman:6b1228dff9bc4a68e78db89b",
@@ -7233,7 +7233,7 @@
   "price_max": 13500,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b115d4fe2cfbf07fc58d01b": {
   "key": "ikman:6b115d4fe2cfbf07fc58d01b",
@@ -7292,7 +7292,7 @@
   "price_max": 22000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6aae58ac70bf1848ef4bb266": {
   "key": "ikman:6aae58ac70bf1848ef4bb266",
@@ -7322,7 +7322,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b11266bd9ca63441ab7b9cd": {
   "key": "ikman:6b11266bd9ca63441ab7b9cd",
@@ -7352,7 +7352,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b1121df3a851553fbd6169b": {
   "key": "ikman:6b1121df3a851553fbd6169b",
@@ -7382,7 +7382,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b1113ed858c8023002825a1": {
   "key": "ikman:6b1113ed858c8023002825a1",
@@ -7412,7 +7412,7 @@
   "price_max": 12900,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b1112e209bdb00a7b90c6df": {
   "key": "ikman:6b1112e209bdb00a7b90c6df",
@@ -7442,7 +7442,7 @@
   "price_max": 14500,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "ikman:6b10ed87f7f3b59ae7b7b6dc": {
   "key": "ikman:6b10ed87f7f3b59ae7b7b6dc",
@@ -7471,6 +7471,361 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b127b1df4e45e5a9a25b2e8": {
+  "key": "ikman:6b127b1df4e45e5a9a25b2e8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Maharagama",
+  "company": "",
+  "category": "House",
+  "location": "Maharagama, Colombo",
+  "price_text": "Rs 52,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 14:11",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-maharagama-for-rent-colombo-3181",
+  "description": "2BR. 1 bathroom. Fully tiled. Close to High Level Road",
+  "contact": "SS / 0779654487",
+  "props": {
+   "Address": "Dambahena Road",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "20.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Maharagama",
+  "price_min": 52000,
+  "price_max": 52000,
+  "group": "houses",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b1284ed0af8f2d4624dc7fc": {
+  "key": "ikman:6b1284ed0af8f2d4624dc7fc",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Room (Only Ladies) For Rent in MaharagamaTown",
+  "company": "Sell Fast | Maharagama | Anudi Ads",
+  "category": "Room / Annex",
+  "location": "Maharagama, Colombo",
+  "price_text": "Rs 25,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 14:46",
+  "url": "https://ikman.lk/en/ad/room-only-ladies-for-rent-in-maharagamatown-for-rent-colombo",
+  "description": "Room (Only Ladies) For Rent un MaharagamaTown\n=========================================\n* 01 Bed\n* Pantry\n* Bathroom 01\n* with Furniture\n* Separate Entrance\n* Suitable For Single Lady\n* Near by Maharagama Town\n\nMonthly Rent - 25,000/=",
+  "contact": "Anudi ads | Sell fast - Maharagama / 0772995558",
+  "props": {
+   "Property type": "Portion",
+   "Address": "Maharagama Town",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Maharagama",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b12895d46daee77a9a430a5": {
+  "key": "ikman:6b12895d46daee77a9a430a5",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Sharing Room For Rent (Ladies Only) At Kirulapana In Colombo 6",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Colombo 6, Colombo",
+  "price_text": "Rs 11,000 /month",
+  "beds": 8,
+  "baths": 1,
+  "posted": "2026-12-04 15:09",
+  "url": "https://ikman.lk/en/ad/sharing-room-for-rent-ladies-only-at-kirulapana-for-rent-colombo-10",
+  "description": "Accommodation available at Kirulapana, Colombo 6 for a university student or a working girl.\n\n- One lower bed is available (Highlighted in green color).\n\n- Next to Highlevel road.\n- Study area, kitchen & washroom.\n- Bed, Fans, Towel/Cloth hangers, Drawers set of six.\n- Open rooftop for drying clothes.\n\n- Bills are included in the rent.\n- Extra charge of Rs.500 if cooking, Rs.500 if using a laptop.\n- Security deposit of 2 month's rent amount is required (refundable).\n\n- The gate will be closed at 10pm.\n- Not suitable for hospital staff.\n- Renting only for a Sinhala girl.",
+  "contact": "Accomodation @ Colombo 06 / 0770800972",
+  "props": {
+   "Property type": "Portion",
+   "Features": "Private entrance, Lower",
+   "Address": "https://maps.app.goo.gl/1aaUysX8NmMJAcT6A?g_st=ac",
+   "Beds": "8",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Colombo 6",
+  "price_min": 11000,
+  "price_max": 11000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b128ec90f085638cd221c9d": {
+  "key": "ikman:6b128ec90f085638cd221c9d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Room For Rent In Dehiwala (Male)",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 25,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 15:59",
+  "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-male-for-rent-colombo-4",
+  "description": "à·à·à¶¯à¶à¶­à· à¶´à·à¶»à·à¶¸à· à·à¶¸à·à¶±à· à·à¶¯à·à·  à¶à·à¶¸à¶»à¶ºà¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n\nà¶»à·à¶à·à¶ºà·à·à· à¶±à·à¶ºà·à¶­à· à·à¶± à·à· à·à·à·à·à· à·à·à¶¯à·âà¶ºà·à¶½ à¶à¶à·à¶±à·à¶¸ à¶½à¶¶à¶± à·à·à¶¯à¶à¶­à· à¶´à·à·à¶½à· à·à¶½ à¶´à·à¶»à·à¶¸à· à·à¶¸à·à¶±à· à·à¶¯à·à· à¶´à¶¸à¶«à¶ºà· \n\nà¶¯à·à·à·à·à¶½ à·à¶±à·à¶¯à·à¶º 2 à¶¶à·à· à·à·à¶½à·à¶§à·\nà¶¶à¶¸à·à¶¶à¶½à¶´à·à¶§à·à¶º à·à· à¶à·à¶½à·à¶½à·à¶´à·à¶§à·à¶º à¶à·à¶¸à·à¶´à·à· 1 à¶¶à·à·\nà¶à·à¶½à·à·à· à·à·à¶´à·à¶»à· à·à·à·à¶³à·à·à¶½ à¶¸à·à¶§à¶»à· 150\nà¶¢à¶½à¶º à·à· à¶°à·à¶»à·à· à¶à¶­à·à·à¶­à· à·à·\nà·à¶¸à·à¶´à·à¶»à·à¶« à¶à·à· à¶·à·à¶«à·à¶© à·à·à·à¶­, à¶à¶©à¶à¶© à·à·à·à¶­, à¶à¶­à·à·à¶­ à¶±à·à¶±à¶à·à¶¸à¶»à¶ºà¶à· à·à·à·à¶­ à¶à·à¶¸à¶»à¶ºà¶à·.\n (à¶¸à·à· 04 à¶ à¶­à·à¶±à·à¶´à¶­à·à·)\n\nA room for rent for very decent boys.\n\nOnly for boys from Decent families who are working and studying at university\n\nDehiwala Junction 2 Bus Stop\nBambalapitiya and Kollupitiya Campus 1 Bus stop\nKeels Supermarket 150 meters\nFully Furnished Spacious Room with Attached Bathroom\nWater and electricity included\n(04 months deposit)",
+  "contact": "Owner / 0112731127 / 0759392744",
+  "props": {
+   "Property type": "Annex",
+   "Features": "Lower",
+   "Address": "No 28/2, Siriwardhana Road,Dehiwala",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b128c652b792d915c843294": {
+  "key": "ikman:6b128c652b792d915c843294",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Room For Rent IN Dehiwala",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 23,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 15:21",
+  "url": "https://ikman.lk/en/ad/room-for-rent-in-dehiwala-for-rent-colombo-1196",
+  "description": "Room for rent for MALES in Dehiwala\nLocated in a very convenient location on the Galle road itself, surrounded by supermarkets, restaurants and shopping malls.\nParking unavailable",
+  "contact": "User  / 0742825199",
+  "props": {
+   "Property type": "Other",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 23000,
+  "price_max": 23000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6acbc04039dd650ffea05a13": {
+  "key": "ikman:6acbc04039dd650ffea05a13",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Room For Rent In Malabe- Male Boardes Only",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Malabe, Colombo",
+  "price_text": "Rs 20,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 13:05",
+  "url": "https://ikman.lk/en/ad/room-for-rent-in-malabe-male-boardes-only-for-rent-colombo-1",
+  "description": "âï¸A room available for a male boarder at Kahanthota Road, Malabe.\n\nâï¸Facing to 689 bus route.\n\nâï¸Private entrance.\n\nâï¸Attached bathroom.\n\nâï¸Peaceful environment.\n\nâï¸Monthly rent Rs. 20000/-\n\nâï¸2 months advance payment.",
+  "contact": "Mahesh Kumara / 0718323189 / 0761181599",
+  "props": {
+   "Property type": "Portion",
+   "Features": "Private entrance",
+   "Address": "Kahanthota Road, Malabe",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 20000,
+  "price_max": 20000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b125eda0f085638cd221aa1": {
+  "key": "ikman:6b125eda0f085638cd221aa1",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rooms for Gentlemen - Dehiwala",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 25,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 12:17",
+  "url": "https://ikman.lk/en/ad/rooms-for-gentlemen-dehiwala-for-rent-colombo-1",
+  "description": "â¢\tIdeally suitable for gentlemen who are looking for a safe and calm environment. Smoking or alcoholic drinks are not permitted within premises.\n\nâ¢\tLocation : 600m away from the Galle Road; 100m to the Hospital Road. Entry to the premises is through recognition of finger print. Noise from the surrounding is minimal. Parking is not available even for a motor-bike.\n\nâ¢\tFacilities : Washing machine, refrigerator and other amenities are provided. Air conditioning facility is optional.\n\nâ¢\tRates : A room is shared by two occupants at a rate of Rs 25,000/- per month upwards per occupant. Minimum of one-year tenancy period. A deposit of four months is needed. Utility bills and upkeep bills need to be shared and a maintenance fee of Rs 1,000/- per month is applicable.\n\nThe following terms are included in the agreement.\n\n2.\tThe occupant agrees not to bring in any personal belongings except that are stored in the individual wardrobe and the cupboard provided and agrees to get the consent for accompanying any visitors to the premises.\n\n3.\tThe occupant agrees that utility bills, routine maintenance and damages to equipment arising from usage is borne by the occupant individually or collectively with other occupants. Occupant also undertakes to comply with the instructions given in the handbook for the smooth functioning of the facility which may be periodically updated.\n\n4.\tThe occupant undertakes to vacate the premises upon one weekâ notice being served and agrees that twice the rent is applicable beyond the said period of one week, if the occupant wishes to stay longer. In case the occupant is vacating before one year, retention of Rs 10,000/- per month for the remaining months is applicable. If the occupant is served vacation notice for engaging in âsmoking or drinkingâ, 50% of the deposit is retained.\n\n5.\tThe occupant agrees that 75% of the deposit is refunded (25% retention is used to cover normal wear and tear off which cannot be readily identified) subject to applicable deductions, after one week of vacating premises. The occupant also agrees that occupying the facility and vacating the facility should be done at a time arranged at least the day before.",
+  "contact": "kamal vithanage / 0718074580",
+  "props": {
+   "Property type": "Portion",
+   "Features": "Private entrance",
+   "Address": "Saranankara Road, Dehiwala",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b1258672f8e1214de7f433d": {
+  "key": "ikman:6b1258672f8e1214de7f433d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rooms For Rent In Kirillawala, Kandy Road",
+  "company": "Telemarketing",
+  "category": "Room / Annex",
+  "location": "Kandy City, Kandy",
+  "price_text": "Rs 25,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-04 11:36",
+  "url": "https://ikman.lk/en/ad/rooms-for-rent-in-kirillawala-kandy-road-for-rent-kandy-2",
+  "description": "ð  Rooms for Rent â Bitween Kirillawala - kadawatha  Kandy Road ð\n\nâ¨ Comfortable Rooms in a Calm, Peaceful & Convenient Residential Environment!\n\nð Prime Location:\nð¡ 245T, Doller Park, Kandy Road, Kirillawala\n\nð Close to the ColomboâKandy Main Road\nð Kadawatha Highway â Only 4 km ð\n\nðï¸ Property Details:\nð¹ 2 Bedrooms ðï¸\nð¹ 1 Room for 1 Person ð¤\nð¹ Suitable for Boys & Girls ð©âð¼ð¨âð¼\nð¹ Ideal for Working Professionals ð¼\nð¹ Parking Area Available ðð¿ï¸\nð¹ Easy access to the main road and highway ð\n\nð° Monthly Rent  â Rs. 25,000/-\n\nð One Month Key Money Applicable\n\nð Contact for More Details:\n\n\nð¡ Contact us today for more information and to arrange a viewing! â¨",
+  "contact": "Ikman Telemarketing / 0771434393 / 0717578467",
+  "props": {
+   "Property type": "Portion",
+   "Beds": "2",
+   "Baths": "2"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b12393b113f88fcbbc999c8": {
+  "key": "ikman:6b12393b113f88fcbbc999c8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Annex For Rent With Furniture (300 Sq Feet) - Peragasjunction, Biyagama.",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Biyagama, Gampaha",
+  "price_text": "Rs 19,500 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 09:27",
+  "url": "https://ikman.lk/en/ad/annex-for-rent-with-furniture-300-sq-feet-peragasjunction-biyagama-for-rent-gampaha",
+  "description": "à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à· à¶§à¶ºà·à¶½à· à¶à¶» à¶à¶­\nð¹à¶´à·à¶±à·à¶§à·âà¶»à·à¶º à·à·à·à¶­ 14'x12' à¶½à·à¶à· à¶à·à¶¸à¶»\nð¹à¶±à·à¶± à¶à·à¶¸à¶»à¶º\nð¹à·à·à¶»à¶±à·à¶©à· à¶à¶\n à¶à·à· à¶·à·à¶«à·à¶©\nðà¶©à¶¶à¶½à· à¶½à·à¶ºà¶»à· à¶¸à·à¶§à·à¶§à¶º à·à·à·à¶­ à¶à¶³ \nðà¶à¶½à·à¶¸à·à¶»à·à¶º \nðà¶¸à·à·à¶º\nðà·à·à¶¯à·à¶½à· à¶´à¶à¶à· 1à¶ºà·\nðà¶´à·à¶±à·à¶§à·âà¶»à· à¶à¶¶à¶©à· 4 à¶ºà·\nðà¶´à·à¶§à· 2 à¶ºà·\n\nð¸à¶±à·à¶¯à·à·à· à·à·à·à·à¶³ à¶à¶½à·à¶´à¶ºà¶§ 1km à¶ºà·.  ð¸à¶´à·à¶»à¶à·à·à·à¶±à·à¶¯à·à¶ºà¶§ 100m à¶ºà· (à¶´à¶»à¶± à¶±à·à·à¶» à¶´à·à¶»-à¶»à·à¶§à· 17).\nð¸à·à·à·à¶± à¶±à·à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à·.\nð¸à·à·à¶ºà¶½à· à¶à¶©à·à·à¶´à·à¶´à·, à·à·à¶½à·à¶±à·, à¶»à·à·à¶½à· à¶à¶­à· à¶à·à¶±à·à¶±à· à¶à¶­.\nð¸à¶à¶°à·à·à·à¶à· à¶´à·à·à·à·à·à¶¸à¶§ 2km à¶ºà·.\nð¸à¶à·à¶½à·à·à·,à¶à·à¶»à·à¶à·à¶½à·à·à· à·à·à¶©à· à·à·à¶§à· 300m à¶ºà·.\nð¸à¶à¶ à·à¶­à·à¶»à¶§ à¶ºà¶§ à¶±à·à·à·.\nð¸à¶à¶ºà·à¶­à·à¶à¶»à·à¶à· à¶±à·à·à·à¶§ à¶ºà·à¶¶à¶¯ à¶à¶­à· à¶à¶»à¶à·à·à·à¶à·à¶»à· à¶´à¶»à·à·à¶»à¶ºà¶à· à·à· à¶­à·à¶´à·à¶´ à¶¶à·à¶³ à·à¶§ à¶à·à¶§ à¶à·à¶§à·à¶§à· à¶¯à¶¸à· à¶à¶­.\nð¸ à¶à¶»à¶à·à·à¶ à¶à·à¶¸à¶»à· à¶¸à¶à·à¶±à· à¶à·à¶»à¶±à¶º à·à·\nð¸ à¶à¶´à¶»à·à¶¸ à¶¯à·à¶¯à·à¶±à·à¶à· à·à¶³à·à· à¶´à¶¸à¶±à·-à¶ºà·à·à¶½à¶à· à¶±à¶¸à· à·à·à·à·à· à·à· à¶­à·à¶¶à·à¶¸ à¶à¶±à·à·à·à¶»à·à¶º à·à·\nð¸à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º à¶à¶à· à¶à¶ºà·à¶à· à·à¶³à·à· 19500/=, à¶´à¶½à¶¸à· à¶¸à· à¶à·à¶½à·à¶º à·à· à¶¸à·à· 2à¶ à¶à· à¶¸à¶±à· à¶¸à·à¶¯à¶½à¶à· à¶à¶±à¶¸à· à¶»à·.58500/=à¶à· à¶¸à·à¶½à·à¶±à· à¶à·à·à·à¶º à¶ºà·à¶­à·à¶º. à¶¯à·à¶¯à·à¶±à¶à· à·à¶³à·à· 21500/=, à¶´à¶½à¶¸à· à¶¸à· à¶à·à¶½à·à¶º à·à· à¶¸à·à· 2à¶ à¶à· à¶¸à¶±à· à¶¸à·à¶¯à¶½ à¶à¶±à¶¸à· à¶»à·.64500/=à¶à· à¶¸à·à¶½à·à¶±à· à¶à·à·à·à¶º.",
+  "contact": "Rohana Jayaranga / 0774522777",
+  "props": {
+   "Property type": "Annex",
+   "Features": "Private entrance, Lower",
+   "Address": "Peragasjunction, Biyagama.",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 19500,
+  "price_max": 19500,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b1239573aebdfa0e92684d5": {
+  "key": "ikman:6b1239573aebdfa0e92684d5",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rooms For Rent In Dehiwala â Only Girls",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 15,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 09:24",
+  "url": "https://ikman.lk/en/ad/rooms-for-rent-in-dehiwala-only-girls-for-rent-colombo-5",
+  "description": "ð â¨ Rooms for Rent in Dehiwala â Only for Girls â¨ð \n\nComfortable, safe, and convenient rooms available in a peaceful residential area. Ideal for working girls or female students.\n\nðï¸ 3 Rooms Available\nð³ Separate Kitchen\nð¿ Separate Bathroom\nð Safe & private environment\n\nð Near Arpico Super Market\nð Only 5 minutes to Galle Road Bus Stand\nð¶ Easy access to transport, supermarkets, and all essential facilities\n\nð° Monthly Rent: LKR 15,000\nð Key Money: Only 1 Month\n\nð©âð Only for Working Girls or Female Students\n\nð Contact",
+  "contact": "Owner / 0712841231",
+  "props": {
+   "Property type": "Annex",
+   "Features": "Private entrance",
+   "Address": "DEHIWALA",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 15000,
+  "price_max": 15000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b1238a25ae012cdd76dc2c8": {
+  "key": "ikman:6b1238a25ae012cdd76dc2c8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Annex For Rent â Biyagama Liyana Residencies",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Biyagama, Gampaha",
+  "price_text": "Rs 20,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 09:21",
+  "url": "https://ikman.lk/en/ad/annex-for-rent-biyagama-liyana-residencies-for-rent-gampaha-1",
+  "description": "ð¡ ANNEX FOR RENT â BIYAGAMA LIYANA RESIDENCIES ð¡\n\nLooking for a comfortable and affordable place to live? This annex is available for rent in a peaceful residential area at Biyagama Liyana Residencies.\n\nð° Rental Details\n\n- Monthly Rent: Rs. 20,000/-\n-\n- Water Bill: Only Rs. 250/- (Unlimited Water Usage)\n- Electricity: Separate Electricity Meter Available\n\nâ­ Facilities & Special Features\nâ Car Parking Available\nâ 24-Hour CCTV Security\nâ Peaceful Residential Environment\nâ Separate Electricity Meter\nâ Unlimited Water Usage\n\nð Convenient Location\n\n- Main Road â 100 Metres\n- Keells Super â 200 Metres\n- Cargills Food City â 250 Metres\n- Biyagama Export Processing Zone â 10 Minutes\n- Kaduwela Town â 5 Minutes\n\nð For More Details & Inquiries:\n\nð¡ Don't miss this opportunity to find a comfortable home in a convenient location!",
+  "contact": "Owner / 0716346600",
+  "props": {
+   "Property type": "Annex",
+   "Features": "Private entrance",
+   "Address": " BIYAGAMA LIYANA ",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 20000,
+  "price_max": 20000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ "ikman:6b1230e9577619a67b726171": {
+  "key": "ikman:6b1230e9577619a67b726171",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶à·à¶¸à¶»à¶º à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¶à·à¶»à·à¶½à·à·à·à¶à¶¸à·à·",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Boralesgamuwa, Colombo",
+  "price_text": "Rs 15,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-04 13:16",
+  "url": "https://ikman.lk/en/ad/kaamry-k-kuliytt-for-rent-colombo-2",
+  "description": "à¶´à·à·à·à¶à¶¸à·  à·à·à·à¶­  à¶à¶©à·  à¶¸à·à¶½à·   à¶´à·à¶§à¶­à·à¶±à·  à¶à¶­à·à·à·  à·à·à¶º  haka",
+  "contact": "Poornna Liyanage / 0766028676",
+  "props": {
+   "Property type": "Other",
+   "Features": "Upper",
+   "Address": "116/1 à¶¶à·à¶»à·à¶½à·à·à·à¶à¶¸à·à·",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 15000,
+  "price_max": 15000,
+  "group": "rooms",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
  }
 }
