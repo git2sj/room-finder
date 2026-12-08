@@ -27,7 +27,7 @@
   "price_max": 60000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6afec0e7ce695a2eea9b5133": {
   "key": "ikman:6afec0e7ce695a2eea9b5133",
@@ -176,7 +176,7 @@
   "price_max": 57500,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0955f358771c4192ddd010": {
   "key": "ikman:6b0955f358771c4192ddd010",
@@ -265,7 +265,7 @@
   "price_max": 55000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0c2a3685bbd4a8c00ee88e": {
   "key": "ikman:6b0c2a3685bbd4a8c00ee88e",
@@ -384,7 +384,7 @@
   "price_max": 35000,
   "group": "houses",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e52602a888ef0e549e83b": {
   "key": "ikman:6b0e52602a888ef0e549e83b",
@@ -749,7 +749,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e5008ec1936b5111add26": {
   "key": "ikman:6b0e5008ec1936b5111add26",
@@ -779,7 +779,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e4f3ee7cd8b0603e76fe3": {
   "key": "ikman:6b0e4f3ee7cd8b0603e76fe3",
@@ -809,7 +809,7 @@
   "price_max": 14000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0d7c3192163806f569ad6f": {
   "key": "ikman:6b0d7c3192163806f569ad6f",
@@ -838,7 +838,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6ae5b4bbe8bc85f358bc2a02": {
   "key": "ikman:6ae5b4bbe8bc85f358bc2a02",
@@ -868,7 +868,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0c79caec13f52430b29588": {
   "key": "ikman:6b0c79caec13f52430b29588",
@@ -898,7 +898,7 @@
   "price_max": 14500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0a6828c8be864995f39c24": {
   "key": "ikman:6b0a6828c8be864995f39c24",
@@ -927,7 +927,7 @@
   "price_max": 23000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b06954752985eb22047738a": {
   "key": "ikman:6b06954752985eb22047738a",
@@ -956,7 +956,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b040bfcb140a84c251aff6d": {
   "key": "ikman:6b040bfcb140a84c251aff6d",
@@ -1606,7 +1606,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6affba1ca020a9bfce24fafd": {
   "key": "ikman:6affba1ca020a9bfce24fafd",
@@ -2497,7 +2497,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0914c96cdaa093df23a3fc": {
   "key": "ikman:6b0914c96cdaa093df23a3fc",
@@ -2526,7 +2526,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b057659d74c8140301eed65": {
   "key": "ikman:6b057659d74c8140301eed65",
@@ -2556,7 +2556,7 @@
   "price_max": 10500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6affd8276058b76b76d0f9de": {
   "key": "ikman:6affd8276058b76b76d0f9de",
@@ -3030,7 +3030,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6ad7041bda854adab811cb6f": {
   "key": "ikman:6ad7041bda854adab811cb6f",
@@ -3412,7 +3412,7 @@
   "price_max": 24000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6af8687670894865c97d3fac": {
   "key": "ikman:6af8687670894865c97d3fac",
@@ -3996,7 +3996,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6ae71002ee133ee02b0fa27b": {
   "key": "ikman:6ae71002ee133ee02b0fa27b",
@@ -4044,7 +4044,7 @@
   "price_max": 10500,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0cecae4eae1264ab4064ef": {
   "key": "ikman:6b0cecae4eae1264ab4064ef",
@@ -4092,7 +4092,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b09533b614d17d8fc0778c5": {
   "key": "ikman:6b09533b614d17d8fc0778c5",
@@ -4116,7 +4116,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b07ca6270d18dfb1c33793d": {
   "key": "ikman:6b07ca6270d18dfb1c33793d",
@@ -4140,7 +4140,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0687012f26c76cf7a6ad1b": {
   "key": "ikman:6b0687012f26c76cf7a6ad1b",
@@ -5005,7 +5005,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0f7d625da214bfbcb693eb": {
   "key": "ikman:6b0f7d625da214bfbcb693eb",
@@ -5035,7 +5035,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0b6c91c043a20a23c6caed": {
   "key": "ikman:6b0b6c91c043a20a23c6caed",
@@ -5065,7 +5065,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6ab4b8bed9226d6f9354627d": {
   "key": "ikman:6ab4b8bed9226d6f9354627d",
@@ -5095,7 +5095,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0f95c4ae476120e9b638b0": {
   "key": "ikman:6b0f95c4ae476120e9b638b0",
@@ -5125,7 +5125,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0fa8c8cb843b85ae40faf6": {
   "key": "ikman:6b0fa8c8cb843b85ae40faf6",
@@ -5155,7 +5155,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b10356fe6bae7d1c4414355": {
   "key": "ikman:6b10356fe6bae7d1c4414355",
@@ -5185,7 +5185,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6afe7007b1f870148ac7fa8d": {
   "key": "ikman:6afe7007b1f870148ac7fa8d",
@@ -5244,7 +5244,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6aa66c7ee245bdcfe2422fa8": {
   "key": "ikman:6aa66c7ee245bdcfe2422fa8",
@@ -5274,7 +5274,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1021ea5d72a9213226a021": {
   "key": "ikman:6b1021ea5d72a9213226a021",
@@ -5304,7 +5304,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0eca49b66681aa7ae81ff9": {
   "key": "ikman:6b0eca49b66681aa7ae81ff9",
@@ -5334,7 +5334,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6af335bbef967c77b4a0f6ce": {
   "key": "ikman:6af335bbef967c77b4a0f6ce",
@@ -5364,7 +5364,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0b936140de3a6c2a5a0d52": {
   "key": "ikman:6b0b936140de3a6c2a5a0d52",
@@ -5394,7 +5394,7 @@
   "price_max": 13500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0916c2caa60b959bfe4dd7": {
   "key": "ikman:6b0916c2caa60b959bfe4dd7",
@@ -5424,7 +5424,7 @@
   "price_max": 12000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0ff3f43d38a93796269ed3": {
   "key": "ikman:6b0ff3f43d38a93796269ed3",
@@ -5453,7 +5453,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0fe4a1a63899a6d00fa2d1": {
   "key": "ikman:6b0fe4a1a63899a6d00fa2d1",
@@ -5483,7 +5483,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6aec4e5f81d69376998253c6": {
   "key": "ikman:6aec4e5f81d69376998253c6",
@@ -5513,7 +5513,7 @@
   "price_max": 19500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0fdf68fa50d60004694084": {
   "key": "ikman:6b0fdf68fa50d60004694084",
@@ -5543,7 +5543,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6ae1cfacd8136c61386ae0eb": {
   "key": "ikman:6ae1cfacd8136c61386ae0eb",
@@ -5631,7 +5631,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0f9125abdd60eb0bb6949a": {
   "key": "ikman:6b0f9125abdd60eb0bb6949a",
@@ -5661,7 +5661,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e915cf9fc5f28bdf8511f": {
   "key": "ikman:6b0e915cf9fc5f28bdf8511f",
@@ -5690,7 +5690,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e50cad2ec199deee76ff9": {
   "key": "ikman:6b0e50cad2ec199deee76ff9",
@@ -5720,7 +5720,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6abc9b171854a31d82284a7c": {
   "key": "ikman:6abc9b171854a31d82284a7c",
@@ -5778,7 +5778,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0e3f23e9eb26174f94a550": {
   "key": "ikman:6b0e3f23e9eb26174f94a550",
@@ -5837,7 +5837,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0d90cce436789d027e3f18": {
   "key": "ikman:6b0d90cce436789d027e3f18",
@@ -5867,7 +5867,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0d2e3f469def18786aa1f9": {
   "key": "ikman:6b0d2e3f469def18786aa1f9",
@@ -5897,7 +5897,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0d10b79af80b5c82e1c4d7": {
   "key": "ikman:6b0d10b79af80b5c82e1c4d7",
@@ -5927,7 +5927,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0cfd2ac6d227ee98ddcce3": {
   "key": "ikman:6b0cfd2ac6d227ee98ddcce3",
@@ -5957,7 +5957,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0cf61b9ecf99f78def0ef4": {
   "key": "ikman:6b0cf61b9ecf99f78def0ef4",
@@ -6016,7 +6016,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0c35df72016d7d5c0ee8f7": {
   "key": "ikman:6b0c35df72016d7d5c0ee8f7",
@@ -6046,7 +6046,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0bd5d589c979930aa5a9be": {
   "key": "ikman:6b0bd5d589c979930aa5a9be",
@@ -6076,7 +6076,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0ac5419bf5cd3acf6ce8de": {
   "key": "ikman:6b0ac5419bf5cd3acf6ce8de",
@@ -6106,7 +6106,7 @@
   "price_max": 13000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0ac18fa1bc57b32a232a6b": {
   "key": "ikman:6b0ac18fa1bc57b32a232a6b",
@@ -6135,7 +6135,7 @@
   "price_max": 16000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0ab7678ca4348ddfffaa94": {
   "key": "ikman:6b0ab7678ca4348ddfffaa94",
@@ -6192,7 +6192,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0a8759859497c20e2f5e7f": {
   "key": "ikman:6b0a8759859497c20e2f5e7f",
@@ -6221,7 +6221,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b098d956dd72eaddf547712": {
   "key": "ikman:6b098d956dd72eaddf547712",
@@ -6251,7 +6251,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b01a63078e7fc4470758adf": {
   "key": "ikman:6b01a63078e7fc4470758adf",
@@ -6281,7 +6281,7 @@
   "price_max": 14000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b095e5358771c4192ddd05f": {
   "key": "ikman:6b095e5358771c4192ddd05f",
@@ -6311,7 +6311,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6afa908e9cd20f342b68f7d6": {
   "key": "ikman:6afa908e9cd20f342b68f7d6",
@@ -6371,7 +6371,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b08faef0f9fafb39411f8cb": {
   "key": "ikman:6b08faef0f9fafb39411f8cb",
@@ -6401,7 +6401,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b082cc53dc1839cf4e148ea": {
   "key": "ikman:6b082cc53dc1839cf4e148ea",
@@ -6431,7 +6431,7 @@
   "price_max": 18000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b042632af759d51de3231eb": {
   "key": "ikman:6b042632af759d51de3231eb",
@@ -6640,7 +6640,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0696dcc87dee3f21765971": {
   "key": "ikman:6b0696dcc87dee3f21765971",
@@ -7204,7 +7204,7 @@
   "price_max": 17000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1228dff9bc4a68e78db89b": {
   "key": "ikman:6b1228dff9bc4a68e78db89b",
@@ -7233,7 +7233,7 @@
   "price_max": 13500,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b115d4fe2cfbf07fc58d01b": {
   "key": "ikman:6b115d4fe2cfbf07fc58d01b",
@@ -7292,7 +7292,7 @@
   "price_max": 22000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6aae58ac70bf1848ef4bb266": {
   "key": "ikman:6aae58ac70bf1848ef4bb266",
@@ -7322,7 +7322,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b11266bd9ca63441ab7b9cd": {
   "key": "ikman:6b11266bd9ca63441ab7b9cd",
@@ -7352,7 +7352,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1121df3a851553fbd6169b": {
   "key": "ikman:6b1121df3a851553fbd6169b",
@@ -7382,7 +7382,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1113ed858c8023002825a1": {
   "key": "ikman:6b1113ed858c8023002825a1",
@@ -7412,7 +7412,7 @@
   "price_max": 12900,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1112e209bdb00a7b90c6df": {
   "key": "ikman:6b1112e209bdb00a7b90c6df",
@@ -7442,7 +7442,7 @@
   "price_max": 14500,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b10ed87f7f3b59ae7b7b6dc": {
   "key": "ikman:6b10ed87f7f3b59ae7b7b6dc",
@@ -7471,7 +7471,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b127b1df4e45e5a9a25b2e8": {
   "key": "ikman:6b127b1df4e45e5a9a25b2e8",
@@ -7501,7 +7501,7 @@
   "price_max": 52000,
   "group": "houses",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1284ed0af8f2d4624dc7fc": {
   "key": "ikman:6b1284ed0af8f2d4624dc7fc",
@@ -7560,7 +7560,7 @@
   "price_max": 11000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b128ec90f085638cd221c9d": {
   "key": "ikman:6b128ec90f085638cd221c9d",
@@ -7590,7 +7590,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b128c652b792d915c843294": {
   "key": "ikman:6b128c652b792d915c843294",
@@ -7618,7 +7618,7 @@
   "price_max": 23000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6acbc04039dd650ffea05a13": {
   "key": "ikman:6acbc04039dd650ffea05a13",
@@ -7648,7 +7648,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b125eda0f085638cd221aa1": {
   "key": "ikman:6b125eda0f085638cd221aa1",
@@ -7678,7 +7678,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1258672f8e1214de7f433d": {
   "key": "ikman:6b1258672f8e1214de7f433d",
@@ -7706,7 +7706,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b12393b113f88fcbbc999c8": {
   "key": "ikman:6b12393b113f88fcbbc999c8",
@@ -7736,7 +7736,7 @@
   "price_max": 19500,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1239573aebdfa0e92684d5": {
   "key": "ikman:6b1239573aebdfa0e92684d5",
@@ -7766,7 +7766,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1238a25ae012cdd76dc2c8": {
   "key": "ikman:6b1238a25ae012cdd76dc2c8",
@@ -7796,7 +7796,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1230e9577619a67b726171": {
   "key": "ikman:6b1230e9577619a67b726171",
@@ -7826,7 +7826,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13829cb1eb8e7bd3f8f939": {
   "key": "ikman:6b13829cb1eb8e7bd3f8f939",
@@ -7943,7 +7943,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13a4e43003288f1d1e8ea4": {
   "key": "ikman:6b13a4e43003288f1d1e8ea4",
@@ -7973,7 +7973,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b12ed539fa39f70ed532def": {
   "key": "ikman:6b12ed539fa39f70ed532def",
@@ -8003,7 +8003,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1451f8401d0df4286cd3ec": {
   "key": "ikman:6b1451f8401d0df4286cd3ec",
@@ -8033,7 +8033,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1422c3a57302846bda9c0e": {
   "key": "ikman:6b1422c3a57302846bda9c0e",
@@ -8063,7 +8063,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b0586c1a88588a4238bc73e": {
   "key": "ikman:6b0586c1a88588a4238bc73e",
@@ -8093,7 +8093,7 @@
   "price_max": 25000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b14020858fef337dfcbcbd1": {
   "key": "ikman:6b14020858fef337dfcbcbd1",
@@ -8123,7 +8123,7 @@
   "price_max": 11000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13e4ada4302d2c417ee8ff": {
   "key": "ikman:6b13e4ada4302d2c417ee8ff",
@@ -8151,7 +8151,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6af2e6dc967aa82a7fef02b2": {
   "key": "ikman:6af2e6dc967aa82a7fef02b2",
@@ -8179,7 +8179,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13d798a4302d2c417ee898": {
   "key": "ikman:6b13d798a4302d2c417ee898",
@@ -8208,7 +8208,7 @@
   "price_max": 23000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13d7b9a22c36c8bb1c2a81": {
   "key": "ikman:6b13d7b9a22c36c8bb1c2a81",
@@ -8238,7 +8238,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b12ccd869c091fa7474b651": {
   "key": "ikman:6b12ccd869c091fa7474b651",
@@ -8268,7 +8268,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13c48daf3a12cfb39b6692": {
   "key": "ikman:6b13c48daf3a12cfb39b6692",
@@ -8297,7 +8297,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b13803f1c412b248031a9ec": {
   "key": "ikman:6b13803f1c412b248031a9ec",
@@ -8327,7 +8327,7 @@
   "price_max": 12000,
   "group": "rooms",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1577f10c48eb87b1955719": {
   "key": "ikman:6b1577f10c48eb87b1955719",
@@ -8387,7 +8387,7 @@
   "price_max": 12000,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b160f057cc139ccc47c2e0e": {
   "key": "ikman:6b160f057cc139ccc47c2e0e",
@@ -8417,7 +8417,7 @@
   "price_max": 12500,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b160f80ec14b18126d97347": {
   "key": "ikman:6b160f80ec14b18126d97347",
@@ -8447,7 +8447,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b157210157355b30ff8da50": {
   "key": "ikman:6b157210157355b30ff8da50",
@@ -8477,7 +8477,7 @@
   "price_max": 15000,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b1534e10133967c0eb33d8c": {
   "key": "ikman:6b1534e10133967c0eb33d8c",
@@ -8507,7 +8507,7 @@
   "price_max": 20000,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b14f7f90c48eb87b19553d3": {
   "key": "ikman:6b14f7f90c48eb87b19553d3",
@@ -8537,7 +8537,7 @@
   "price_max": 10000,
   "group": "rooms",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "ikman:6b14df2df760863b51157724": {
   "key": "ikman:6b14df2df760863b51157724",
@@ -8568,5 +8568,2984 @@
   "group": "rooms",
   "first_seen": "2026-12-07",
   "last_seen": "2026-12-07"
+ },
+ "ikman:6b17586a6b268719cf5ab2e7": {
+  "key": "ikman:6b17586a6b268719cf5ab2e7",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Fully Furnished Luxury House Ground Floor In Galle",
+  "company": "",
+  "category": "House",
+  "location": "Galle City, Galle",
+  "price_text": "Rs 45,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-08 06:41",
+  "url": "https://ikman.lk/en/ad/fully-furnished-luxury-house-ground-floor-for-rent-galle",
+  "description": "Ground floor of a luxury residence; air-conditioned.\nOne bedroom and a living room with a pantry.\nFully furnished, including a bed with a spring mattress, furniture, a refrigerator, cutlery, and a washing machine.\nMinimum period: 1 year.\nLocated in a calm and secure environment.\nPlease contact via WhatsApp.",
+  "contact": "Rathnayaka / 0775576100",
+  "props": {
+   "Address": "Richmond hill, Galle",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "900.0 sqft",
+   "Land size": "28.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b16bab441f028b1afebedc6": {
+  "key": "ikman:6b16bab441f028b1afebedc6",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Stunning House For Rent In Digana â Perfect Families",
+  "company": "",
+  "category": "House",
+  "location": "Digana, Kandy",
+  "price_text": "Rs 60,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-07 19:31",
+  "url": "https://ikman.lk/en/ad/stunning-house-for-rent-in-digana-perfect-families-for-rent-kandy",
+  "description": "Looking for a peaceful and secure home for your family? This beautiful 2-bedroom, 3-bathroom house in the heart of Digana is now available for rent! Nestled in a high-security housing scheme, this property offers the perfect blend of comfort, convenience, and luxury.  \n\n Property Highlights: \n- 2 spacious bedrooms with ample natural light  \n- 2 modern +1 bathrooms for your convenience    \n- Spacious garden in front of the house â perfect for relaxation or outdoor activities  \n\nExclusive Amenities within the Housing Scheme:  \n- ðï¸ Playground and childrenâs park  â ideal for kids  \n- ðSwimming pool for a refreshing dip  \n- ðï¸ Fully-equipped gym for fitness enthusiasts  \n- ï¿½ Tennis court and badminton court for sports lovers  \n\nWhy Youâll Love This Location\n- ð¿ Calm and quiet environment â perfect for a decent small family  \n- ð Highly secured area â ensuring peace of mind  \n- ð¶ Less than 1km from Digana town â easy access to shops, schools, and more  \n\nRent Details: \n- Rent is negotiable â letâs discuss what works for you!  \n- plus maintenance 6,100/=\n\nð Contact Mr.Nizar today to schedule a viewing! \nCall\nWhatsApp\n\nDonât miss out on this amazing opportunity to live in a serene, family-friendly community with top-notch amenities. Your dream home awaits!",
+  "contact": "FN Nizar / 0762044197",
+  "props": {
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,200.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6af7d00107b40d8ceedb38fb": {
+  "key": "ikman:6af7d00107b40d8ceedb38fb",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Ratmalana",
+  "company": "",
+  "category": "House",
+  "location": "Ratmalana, Colombo",
+  "price_text": "Rs 56,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-04 16:43",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-ratmalana-for-rent-colombo-1177",
+  "description": "ð¡ HOUSE FOR RENT â RATHMALANA\n\nA lovely and spacious home, ideally suited for a small family or a couple, situated in a convenient and well-connected residential location in Rathmalana.\n\nProperty Features:\n\nSpacious 1,000 sq. ft. living area\n\n2 comfortable bedrooms\n\n2 bathrooms\n\nHot water facilities\n\nConvenient and comfortable living environment\n\nPrime Location â Close to:\n\nKDU (General Sir John Kotelawala Defence University)\n\nGerman Tech\n\nGateway College\n\nCargills Square, Katubedda\n\nCinema facilities and entertainment\n\nEnjoy the convenience of having educational institutions, shopping facilities, supermarkets and entertainment options just a short distance away.\n\nIdeal for: A small family or a professional couple looking for a comfortable home in a convenient location.\n\n4 months advance required. \nMinimum one year agreement \nIf the teant leave before one year 2 months rent will be deducted\nMonthly rent 56,000\nParking not avaible \n\n\nð For inquiries and viewing arrangements, please contact",
+  "contact": "Binuka Peiris / 0766589147",
+  "props": {
+   "Address": "no 27 Nelumpura road rathmalana",
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 56000,
+  "price_max": 56000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b16ae71118d051c04aec748": {
+  "key": "ikman:6b16ae71118d051c04aec748",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶¢à¶ºà¶½ à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§.à¶à¶±à·à·à¶±",
+  "company": "Dv Property",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 55,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-12-07 19:08",
+  "url": "https://ikman.lk/en/ad/jyl-demhl-nivsk-kuliyttknuvn-for-rent-gampaha",
+  "description": "4 bedroom \n2 bathroom \n1 vhicale parking \nKanuwan jjunction 800m\n55000\n3 month advice \nà¶±à·à·à· à¶¶à·à¶½à·à¶¸ à·à¶³à·à· à¶¯à·à¶±à¶à· à·à·à¶½à·à·à¶à· à·à·à¶±à· à¶à¶»à·à· à¶à¶±à·à¶±\n( à·à·à¶¸ à¶à¶¯à¶ºà· .7.30 à¶´à·à¶»\nà·à·à¶±à·à·à¶»à· à·à· à¶à¶»à·à¶¯à· à¶¯à·à¶±à¶º à¶´à·à¶»à·\n  à¶´à·âà¶»à¶°à·à¶± à¶¶à·à· à¶¸à·à¶»à·à¶à¶ºà¶§ à¶¸à·à¶§à¶» 800 à¶´à¶¸à¶«\n(à¶¶à·âà¶»à·à¶à¶»à· à¶à·à·à·à¶­à· à¶à¶º à¶à¶»à¶±à· à¶½à·à¶¶à·",
+  "contact": "D&A Property / 0778449767",
+  "props": {
+   "Address": "à¶¡à·à¶ºà¶½ à¶à¶«à·à·à¶±",
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "1,600.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b16ab46da79aafabf16e2fa": {
+  "key": "ikman:6b16ab46da79aafabf16e2fa",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Kiribathgoda",
+  "company": "",
+  "category": "House",
+  "location": "Kiribathgoda, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 18:19",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-kiribathgoda-for-rent-gampaha-1270",
+  "description": "ð´ Annex FOR RENT â KIRIBATHGODA, POLHENA\n\nð  à¶à·à¶¸à¶» 2à¶à·à¶±à· à·à¶¸à¶±à·à·à·à¶­ Annex à¶à¶à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n\nð à·à·à¶®à·à¶±à¶º: à¶à·à¶»à·à¶¶à¶­à·à¶à·à¶© â à¶´à·à¶½à·à·à·à¶±\n\nà¶´à·à·à·à¶à¶¸à·:\n\n- à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 2à¶ºà·\n- à·à·à¶½à¶º\n- à¶à·à·à·à·à·à¶º\n- Attached Bathroom\n- à¶¢à¶½ à¶´à·à·à·à¶à¶¸à·\n- à·à·à¶¯à·à¶½à· à¶´à·à·à·à¶à¶¸à·\n\nð à¶¯à·à¶» à¶´à·âà¶»à¶¸à·à¶«à¶ºà¶±à·:\n\n- à¶à·à¶»à·à¶¶à¶­à·à¶à·à¶© Town à¶à¶à¶§ à¶à·.à¶¸à·. 2à¶ºà·.\n- à¶à·à¶½à¶«à·à¶º à¶´à¶±à·à·à¶½à¶§ à¶à·.à¶¸à·. 1à¶ºà·.\n\nð° à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º: à¶»à·. 40,000/-\n\nðµ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½: à¶»à·. à¶¸à·à· 3à¶\n\nð à·à·à¶©à· à·à·à·à·à¶­à¶» à·à¶³à·à· à¶à¶¸à¶­à¶±à·à¶±: [à¶¯à·à¶»à¶à¶®à¶± à¶à¶à¶à¶º]",
+  "contact": "Owner / 0742657057 / 0777265487",
+  "props": {
+   "Address": "Polhena,Kiribathgoda",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "600.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b169aac118d051c04aec69b": {
+  "key": "ikman:6b169aac118d051c04aec69b",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Wellampitiya",
+  "company": "",
+  "category": "House",
+  "location": "Wellampitiya, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-07 17:19",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-wellampitiya-for-rent-colombo-972",
+  "description": "*Living Room\n*1 Master Bedroom with attached bathroom\n*1 bed room\n*1 Common  bathroom\n*kitchen\n* Located in a decent and peaceful neighborhood\n\n*Newly renovated house.\n*The house will be thoroughly cleaned before handing over.\n*Floors will be painted before handing over.\n*Suitable for a decent family.\n*6 months' advance payment expected.",
+  "contact": "Nafla Riyas / 0719402858",
+  "props": {
+   "Address": "115/1E/1 Gothami Mawatha, Wellampitiya",
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,000.0 sqft",
+   "Land size": "4.5 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b01122d7c3833115941b1f2": {
+  "key": "ikman:6b01122d7c3833115941b1f2",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upstairs House For Rent In Karapitiya",
+  "company": "",
+  "category": "House",
+  "location": "Karapitiya, Galle",
+  "price_text": "Rs 50,000 /month",
+  "beds": 4,
+  "baths": 1,
+  "posted": "2026-11-22 09:51",
+  "url": "https://ikman.lk/en/ad/upstairs-house-for-rent-for-rent-galle-1",
+  "description": "250m to Karapitiya Hospital\nSeparate entrance\n1200 sqft Terrace \n02 bed rooms, kitchen.bathroom and living room\nIdeal for professionals or a couple.",
+  "contact": "Asoka Wijeratne / 0765307188 / 0773954673",
+  "props": {
+   "Address": "75 1/1 Brownce Rd, Karapitiya ,Galle ",
+   "Beds": "4",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "13.5 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1694dc2cfba3068a48ec15": {
+  "key": "ikman:6b1694dc2cfba3068a48ec15",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Two Story House For Rent In Negombo Kochchikade",
+  "company": "",
+  "category": "House",
+  "location": "Negombo, Gampaha",
+  "price_text": "Rs 55,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-07 16:49",
+  "url": "https://ikman.lk/en/ad/two-story-house-for-rent-in-negombo-kochchikade-for-rent-gampaha",
+  "description": "Two Story house for rent in Negombo Kochchikade\n700 Meters from Loyola College Negombo\n03 Bedrooms\n02 Bathrooms\nCar porch\n02 small size private balcony\nSeparate entrance\nBoundary wall\nCalm residential area\nIdeal of 03-04 member family\nNo pets allowed\nNo brokers please\nKey money 03 months\nPrice is NOT negotiable \nPlease drop a massage if not answered",
+  "contact": "Thisara / 0773631157 / 0777002840 / 0774850467",
+  "props": {
+   "Address": "515,Daluwakotuwa, Kochchikade",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,100.0 sqft",
+   "Land size": "11.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1583c0bd97bea9d7f8dab8": {
+  "key": "ikman:6b1583c0bd97bea9d7f8dab8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Kegalle",
+  "company": "",
+  "category": "House",
+  "location": "Kegalle City, Kegalle",
+  "price_text": "Rs 25,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 14:50",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-kegalle-for-rent-kegalle-65",
+  "description": "à¶±à·à·à·à¶à¶½à¶à¶ à¶´à¶»à·à·à¶»à¶ºà¶ à¶´à·à·à·à¶§à·\nà·à·à¶½à¶º, à¶±à·à¶¯à¶± à¶à·à¶¸à¶» à¶¯à·à¶à¶à·,à¶¸à·à¶½à·à¶­à·à¶±à·à¶à·à¶º à·à· à¶±à·à¶± à¶à·à¶¸à¶»à¶º à¶à¶­à·\nà¶à·à¶à¶½à·à¶½ à¶±à¶à¶»à¶ºà¶§ à¶à·à¶±à·à¶± à·à·à¶ºà·à¶±à· à¶à·à¶½à·à¶¸à·à¶§à¶» 1.5 à¶à· à¶´à¶¸à¶« à¶¯à·à¶» \nà·à·à¶¯à·à¶½à·à¶º à·à· à¶¢à¶½ à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­ à¶±à·à·à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§",
+  "contact": "Suranga / 0773426393",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "900.0 sqft",
+   "Land size": "80.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b163ffb4c6f273126a4749e": {
+  "key": "ikman:6b163ffb4c6f273126a4749e",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent in Yakkala",
+  "company": "",
+  "category": "House",
+  "location": "Kalagedihena, Gampaha",
+  "price_text": "Rs 25,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 14:14",
+  "url": "https://ikman.lk/en/ad/kuleyat-demat-for-rent-gampaha-3",
+  "description": "25000,bagen kuleyat danu labe kemany 50000",
+  "contact": "pubudu kumara / 0772901471",
+  "props": {
+   "Address": "98,B Aluthgam bogamuva yakkala",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b166f18f5da0bd230ee0e4d": {
+  "key": "ikman:6b166f18f5da0bd230ee0e4d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "BANDARAGAMA WELMILLA 3BR FURNISHED HOUSE FOR RENT",
+  "company": "Sooriya Property Management",
+  "category": "House",
+  "location": "Bandaragama, Kalutara",
+  "price_text": "Rs 50,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-07 14:02",
+  "url": "https://ikman.lk/en/ad/bandaragama-welmilla-3br-furnished-house-for-rent-for-rent-kalutara",
+  "description": "à¶½à· à¶¶à¶©à· à·à¶¸à¶ à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§.\nà¶à·à·à·à¶¶à·à· - à¶¶à¶±à·à¶©à·à¶»à¶à¶¸ à¶´à·à¶»à· à·à·à¶½à·à¶¸à·à¶½à·à¶½.\n162 à¶à·à·à¶¹ à¶´à·à¶»à¶§ à¶¸à·. 600 à¶ºà·.\nà¶¯à¶»à·à·à¶±à·à¶º à·à·à·à¶à¶§ à¶¸à·à·à·à¶±à¶½à·.\nà¶à¶­à· à¶±à·à·à·à¶à¶½à¶à¶ à¶´à¶»à·à·à¶»à¶º.\nà¶à·à¶¸à¶» 3.\nà¶±à·à¶± à¶à·à¶¸à¶»à¶º.\nà·à·à¶½à¶º.\nà¶¸à·à¶½à·à¶­à·à¶±à·à¶à·à¶º.\nà¶à·à¶¸ à¶à·à¶¸à¶»à¶º.\nà¶à¶»à·à¶¢à¶º.\nà·à·à·à·à¶½ à¶¸à·à¶¯à·à¶½.\nà·à·à·à·à¶½à·à¶¸.\nà·à·âà¶»à·à¶¢à·, à¶»à·à¶¯à· à·à·à¶¯à¶± à¶ºà¶±à·à¶­à·âà¶»à¶º à¶à¶­à·à·à· à·à·à¶ºà¶½à· à¶½à· à¶¶à¶©à· à·à·à·à¶­à¶ºà·.\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º 50000/-\nà·à·à¶à¶ à·à¶¡à· à¶à¶½ à·à·à¶. \nà¶¸à·à· 6 à¶ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à·.\nà¶¶à·âà¶»à·à¶à¶»à·à·à¶»à· à¶à¶±à·à·à·âà¶ºà¶ºà·.",
+  "contact": "sooriya property management / 0701087287 / 0773484422 / 0770857038 / 0714617619",
+  "props": {
+   "Address": "Bandaragama Welmilla Galkade Junction. ",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,450.0 sqft",
+   "Land size": "24.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b166dae983715c905234fda": {
+  "key": "ikman:6b166dae983715c905234fda",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "KESBAWA WELMILLA 3BR FURNISHED HOUSE FOR RENT",
+  "company": "Sooriya Property Management",
+  "category": "House",
+  "location": "Kesbewa, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-07 13:56",
+  "url": "https://ikman.lk/en/ad/kesbawa-welmilla-3br-furnished-house-for-rent-for-rent-colombo",
+  "description": "à¶½à· à¶¶à¶©à· à·à¶¸à¶ à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§.\nà¶à·à·à·à¶¶à·à· - à¶¶à¶±à·à¶©à·à¶»à¶à¶¸ à¶´à·à¶»à· à·à·à¶½à·à¶¸à·à¶½à·à¶½.\n162 à¶à·à·à¶¹ à¶´à·à¶»à¶§ à¶¸à·. 600 à¶ºà·.\nà¶¯à¶»à·à·à¶±à·à¶º à·à·à·à¶à¶§ à¶¸à·à·à·à¶±à¶½à·.\nà¶à¶­à· à¶±à·à·à·à¶à¶½à¶à¶ à¶´à¶»à·à·à¶»à¶º.\nà¶à·à¶¸à¶» 3.\nà¶±à·à¶± à¶à·à¶¸à¶»à¶º.\nà·à·à¶½à¶º.\nà¶¸à·à¶½à·à¶­à·à¶±à·à¶à·à¶º.\nà¶à·à¶¸ à¶à·à¶¸à¶»à¶º.\nà¶à¶»à·à¶¢à¶º.\nà·à·à·à·à¶½ à¶¸à·à¶¯à·à¶½.\nà·à·à·à·à¶½à·à¶¸.\nà·à·âà¶»à·à¶¢à·, à¶»à·à¶¯à· à·à·à¶¯à¶± à¶ºà¶±à·à¶­à·âà¶»à¶º à¶à¶­à·à·à· à·à·à¶ºà¶½à· à¶½à· à¶¶à¶©à· à·à·à·à¶­à¶ºà·.\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º 50000/-\nà·à·à¶à¶ à·à¶¡à· à¶à¶½ à·à·à¶. \nà¶¸à·à· 6 à¶ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à·.\nà¶¶à·âà¶»à·à¶à¶»à·à·à¶»à· à¶à¶±à·à·à·âà¶ºà¶ºà·.",
+  "contact": "sooriya property management / 0701087287 / 0773484422 / 0770857038 / 0714617619",
+  "props": {
+   "Address": "Kesbawa Bandaragama Road, Welmilla. ",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,500.0 sqft",
+   "Land size": "25.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6aee9e730ea3f45e6e1dabba": {
+  "key": "ikman:6aee9e730ea3f45e6e1dabba",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶¯à·à¶¸à·à¶´à·, à¶´à·à·à·à·à·à¶½ à¶´à·âà¶»à¶¯à·à·à¶ºà·à¶±à· à¶±à·à·à·à· à¶à¶à¶ à¶¯à·à¶à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­",
+  "company": "",
+  "category": "House",
+  "location": "Dompe, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-07 17:11",
+  "url": "https://ikman.lk/en/ad/dompe-paellaaehael-prdeeshyen-nivaas-eekk-dekk-kuliytt-diimtt-aet-for-rent-gampaha",
+  "description": "à¶¯à·à¶¸à·à¶´à·, à¶´à·à·à·à·à·à¶½ à¶´à·âà¶»à¶¯à·à·à¶ºà·à¶±à· à¶à¶à¶±à· à¶±à· à¶±à·à·à·à· à¶à¶à¶ à¶¯à·à¶à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­ (à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º à¶»à·. 40,000/- à¶¶à·à¶à·à¶±à·)\n\nà·à·à·à·à¶­à¶»à¶º (Description):à¶¯à·à¶¸à·à¶´à·, à¶´à·à·à·à·à·à¶½, 169 à¶¯à¶»à¶± à·à·à¶®à·à¶±à·à¶½ à¶´à·à·à·à¶§à·, à¶à¶»à¶à·à·à·à¶­ à·à· à·à·à¶±à·à¶¯à¶» à¶´à¶»à·à·à¶»à¶ºà¶ à¶´à·à·à·à¶§à· à¶à¶­à· à¶±à·à·à¶± à¶´à¶±à·à¶±à¶ºà· à¶±à· à¶±à·à·à·à· à¶à¶à¶ à¶¯à·à¶à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n\nà¶¸à·à¶¸ à¶à¶©à¶¸ à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à·à¶¸ à¶à·à¶±à·à¶à·âà¶»à·à¶§à· à¶­à·à¶´à·à¶´à¶ºà¶à·à¶±à· à·à¶§ à¶à¶», à¶à· Roller Door and side à¶à·à¶§à·à¶§à·à·à¶à· à·à·à·à¶­ à¶à¶»à¶à·à·à·à¶­ à¶±à·à·à·à· à·à¶à¶à·à¶»à·à¶«à¶ºà¶à· à¶½à·à· à¶´à·à¶­à·à·à·à¶à·à¶± à¶ºà¶±à· à¶½à·à¶¶à·. \n\nà·à·à¶¸ à¶±à·à·à·à¶à·à¶¸ à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à·à¶¸ à¶§à¶ºà·à¶½à· à¶à¶» à¶±à·à·à¶± à¶à¶ºà·à¶»à·à¶±à· à¶±à·à¶¸à·à· à¶à¶­.\n\nà·à·à¶¸ à¶±à·à·à·à¶à¶¸ à¶´à·à·à·à¶à¶¸à·:\n\nà·à·à·à·à¶½ à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 2 à¶à·\n\nà¶±à·à·à¶± à¶±à·à¶± à¶à·à¶¸à¶»à¶º 1 à¶à·\n\nà¶±à·à·à¶± à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶º 1 à¶à·\n\nà·à·à·à·à¶­à·à¶­ à¶à·à¶¸à¶»à¶º à·à· à¶à·à¶¸ à¶à·à¶¸à¶»à¶º\n\nà¶à¶¸à¶­à¶» à·à·à·à·à·à·à¶à¶:\n\nà¶´à·à· à¶¸à·à¶½à¶ºà· à¶±à·à·à·: \n\nà·à·à·à¶± à¶±à·à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à· (Car port) à·à· à¶´à·à· à¶¶à·à¶¸à· à¶´à·âà¶»à¶¯à·à·à¶º (Basement) à¶·à·à·à·à¶­à· à¶à·à¶»à·à¶¸à· à¶´à·à·à·à¶à¶¸ à¶à¶­.\n \nà¶à·à· à¶¸à·à¶½à¶ºà· à¶±à·à·à·: \n\nà¶¶à·à¶½à·à¶à¶±à·à¶ºà¶à· à·à· à·à·à¶½à¶ºà· à¶à¶©à·à¶¸à·à¶½ (Rooftop) à¶·à·à·à·à¶­à· à¶à·à¶»à·à¶¸à· à¶´à·à·à·à¶à¶¸ à¶à¶­.\n\n(parking available)\n\nà¶à·à¶½à· à¶à·à¶±à·à¶¯à·à·à·:\n\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º: à¶»à·. 40,000/- (à¶à¶à· à¶±à·à·à·à¶à· à·à¶³à·à·)\n\nà¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½à·: à¶¸à·à· 3 à¶ à¶à·à¶½à· à¶¸à·à¶¯à¶½à¶à· à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶½à·à· à¶à·à·à·âà¶º à·à·.\n\nà¶à¶»à¶à·à·à·à¶­ à¶´à¶»à·à·à¶»à¶ºà¶ à¶¢à·à·à¶­à· à·à·à¶¸à¶§ à¶à¶´à·à¶à·à·à· à¶à¶»à¶± à¶à·à¶©à· à¶´à·à·à¶½à¶à¶§ à·à· à¶»à·à¶à·à¶ºà·à·à¶½ à¶±à·à¶ºà·à¶­à· à¶à¶ºà¶§ à¶à¶­à· à¶ºà·à¶à·âà¶ºà¶ºà·.\n\nð à·à·à¶©à· à·à·à·à·à¶­à¶» à·à¶³à·à· à¶à¶¸à¶­à¶±à·à¶±\n\nWhatsApp\n\n--------------------------------------------------------\n\nModern Brand New two Apartments for Rent in Pelahela, Dompe (Rs. 40,000/month)\n\nBrand New  Two secure, modern apartments available for rent in a peaceful neighbourhood at No. 169, Pelahela, Dompe.\n\nThe property is maintained as a private, secure gated environment featuring full perimeter concrete walls and a high secure gates ( Roller gate and a side gate) . \n\nEach unit is fully tiled and built with modern architectural standards.\n\nEach Apartment Features:\n\n2 Spacious Bedrooms\n\n1 Modern Bathroom\n\n1 Contemporary Kitchen\n\n1 Comfortable Living and Dining Area\n\nAdditional Features:\n\nGround Floor Apartment: \n\nIncludes a dedicated car port and \n\naccess to the lower ground floor area.\n \nUpper Floor Apartment: \n\nIncludes a private balcony and \n\nrooftop access.\n\n(parking available)\n \nRental Details:\n\nMonthly Rent: Rs. 40,000 per apartment\n\nAdvance/Key Money: 3 months' rent\n\nIdeal for a small family or working professionals seeking a quiet, secure living space.\n\nð For inquiries and inspections, please contact\n\nWhatsApp",
+  "contact": "Unilak  / 0710360350",
+  "props": {
+   "Address": "169C  Pelahela Dompe",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,400.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1654b1d1efb795eef73496": {
+  "key": "ikman:6b1654b1d1efb795eef73496",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Karandupona, Kegalle",
+  "company": "",
+  "category": "House",
+  "location": "Kegalle City, Kegalle",
+  "price_text": "Rs 45,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 12:24",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-karandupona-kegalle-for-rent-kegalle",
+  "description": "A well-located house is available for rent in Karandupona, Kegalle, facing the ColomboâKandy main road.\n\nRooms & Bathrooms: 2 Bedrooms, 1 Bathroom, Living area, and Kitchen.\n\nUtilities: Water and electricity facilities available.\n\nLocation & Convenience: Situated directly on the ColomboâKandy main road and just 2 km away from Kegalle town, with easy access to public transport, schools, banks, and supermarkets.\n\nMonthly Rent: Rs. 45,000/-\n\nAdvance / Key Money: 12 months' advance required.",
+  "contact": "kavi sliit / 0717817723",
+  "props": {
+   "Address": "Wasantha stores karandupona , kegalle",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,084.0 sqft",
+   "Land size": "4.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1656477096705151f734a7": {
+  "key": "ikman:6b1656477096705151f734a7",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent Dehiwala",
+  "company": "HOME CENTER",
+  "category": "House",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 45,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-07 12:33",
+  "url": "https://ikman.lk/en/ad/house-for-rent-dehiwala-for-rent-colombo-2963",
+  "description": "House available for rent dehiwala off hill Street 2 nd floor house 1 bedroom 1 bathroom hooll kitchen no parking 4 months advance lurking for office work 2 garlls/ 1 garll and kapall only \nCall for more details \nHalf months ejant fee \nOnly bayars no brokas",
+  "contact": "Home Center / 0775812941",
+  "props": {
+   "Address": "off hill Street",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13f126d9d5dfb36acb20fe": {
+  "key": "ikman:6b13f126d9d5dfb36acb20fe",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Lease In Colombo 13",
+  "company": "",
+  "category": "House",
+  "location": "Colombo 13, Colombo",
+  "price_text": "Rs 15,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-07 11:06",
+  "url": "https://ikman.lk/en/ad/house-for-lease-for-rent-colombo-1401",
+  "description": "House for Lease in Kotahena, Colombo 13.\nKotahena Flats, 3rd floor, no lift, near kotahena junction \n\nLease 02 years\nLease amount : 35 Lk\nMonth Rent : 15000 Rs\nBed room 02\nLiving room \nBathroom \nKitchen \nNo pets\nCatholic/Buddhism/Hindu family only",
+  "contact": "Chathu Perera / 0752900103",
+  "props": {
+   "Address": "Kotahena Flats, Colombo 13",
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "560.0 sqft",
+   "Land size": "2.5 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 15000,
+  "price_max": 15000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6ae572eb749ff833fb2b4380": {
+  "key": "ikman:6ae572eb749ff833fb2b4380",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Newly Built 2-Bedroom Unit For Rent In Athurugiriya-Upper Floor",
+  "company": "",
+  "category": "House",
+  "location": "Athurugiriya, Colombo",
+  "price_text": "Rs 58,500 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-03 14:00",
+  "url": "https://ikman.lk/en/ad/newly-built-2-bedroom-unit-for-rent-in-athurugiriya-upper-floor-for-rent-colombo-1",
+  "description": "A newly built, modern, and spacious unit (approx. 1,100 sq. ft.) is available for long-term rent. Located in a peaceful residential area, this property is designed with complete privacy and independent access.\nProperty Details:\nâ¢ Bedrooms: 2 spacious rooms\nâ¢ Bathrooms: 1  bathroom\nâ¢ Living Space: Large open-plan living and dining area\nâ¢ Kitchen: Dedicated kitchen space\nâ¢ Entrance: Completely separate private entrance\nâ¢ Utilities: Separate electricity meters and separate water connections\nâ¢ Parking: Dedicated secure parking space available\nRental Terms:\nâ¢ Target Tenants: Suited for a small professional family (strictly up to 4 members)\nâ¢ Advance/Deposit: 3 months refundable security deposit\nâ¢ Furnishing: Offered unfurnished. In specila Note only for a couple can give @ 55k  mininum\nâ¢ Note: Direct prospective tenants only. Contact or",
+  "contact": "Ajith / 0715384950",
+  "props": {
+   "Address": "Oruwalpitiya Road",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,100.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 58500,
+  "price_max": 58500,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13c375e5d9931229a8c62d": {
+  "key": "ikman:6b13c375e5d9931229a8c62d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "1st Floor Upstair House For Rent- Godagama, Homagama",
+  "company": "",
+  "category": "House",
+  "location": "Homagama, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 10:57",
+  "url": "https://ikman.lk/en/ad/1st-floor-upstair-house-for-rent-godagama-homagama-for-rent-colombo",
+  "description": "1ST FLOOR\nð Location: 2nd Lane, Lional Jayasinghe Mw, Godagama, Homagama\nð° Monthly Rental: LKR 55,000 (Negotiable)\n\nâ Fully Tiled, first floor house with separate entrance\nâ 1 bathroom\nâ Living and dining area with separate veranda and balcony.\nâ Open modern kitchen area with Pantry\nâ Piped borne water with overhead water tank and separate electricity. rent.\nâ Separate entrance. Fully secured with boundary wall, 24x7 CCTV coverage and remote-control gate. Vehicle parking space available.\nâ Close proximity to supermarkets, NSBM, Schools\nHouse â Highlevel Road ; 900 m\nHouse -Godagama Junction ;1.4Km \nHouse â Mahinda Rajapaksha College ; 6 km\nHouse â NSBM   ; 7.5Km\n\nâ Ideal for a couple or a small family.\nâ¢ 5 Monthsâ Refundable Security Deposit",
+  "contact": "kasun / 0763164280",
+  "props": {
+   "Address": "2 nd Lane, Lional Jayasinghe Mw, Panagoda, Godagama, Homagama",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "900.0 sqft",
+   "Land size": "15.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14eecd6dcceed2e6e4f218": {
+  "key": "ikman:6b14eecd6dcceed2e6e4f218",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent 50mts From Colombo Kandy Road At Ambanpitiya",
+  "company": "",
+  "category": "House",
+  "location": "Kegalle City, Kegalle",
+  "price_text": "Rs 45,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 11:42",
+  "url": "https://ikman.lk/en/ad/house-for-rent-50mts-from-colombo-kandy-road-at-ambanpitiya-for-rent-kegalle-1",
+  "description": "You can park your vehicle inside the house .full covered an ideal place for a couple with two bedrooms.",
+  "contact": "suresh bandara / 0718364939",
+  "props": {
+   "Address": "769/4 Ambanpitiya. Kegalle ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "2,000.0 sqft",
+   "Land size": "1.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0e4ae410905401ddc40c19": {
+  "key": "ikman:6b0e4ae410905401ddc40c19",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rental In Minuwangoda",
+  "company": "",
+  "category": "House",
+  "location": "Minuwangoda, Gampaha",
+  "price_text": "Rs 25,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-01 10:00",
+  "url": "https://ikman.lk/en/ad/rental-for-rent-gampaha",
+  "description": "Near minuwangoda town, airport near",
+  "contact": "Raja Durai / 0762601235",
+  "props": {
+   "Address": "281/4A Abayaraja mawatha Yagodamulla Minuwangoda",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "6.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b162d353edca8c4f3d86496": {
+  "key": "ikman:6b162d353edca8c4f3d86496",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "New House For Rent Near Loyola College Bopitiya",
+  "company": "",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-07 09:32",
+  "url": "https://ikman.lk/en/ad/new-house-for-rent-near-loyola-college-bopitiya-for-rent-gampaha",
+  "description": "Gama Mada Road, Bopitiya, Pammunugama\nGates and fences\nTwo kitchens, one with pantry cupboards \nHot water shower\n1 km to Bopitiya Junction\n500 m to Loyela College, Bopitiya\n2 km to Bopitiya Church\nBuilt two years ago\ncontact\nContact",
+  "contact": "Jayamal / 0773968286",
+  "props": {
+   "Address": "Gama mada road, bopitiya, pammunugama",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b162c4e824bbfd60564e726": {
+  "key": "ikman:6b162c4e824bbfd60564e726",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Brand New Two Storied House With Rooftop Garden In Kalubowila [ 336 H ]",
+  "company": "Shire Properties ( PVT ) LTD",
+  "category": "House",
+  "location": "Kalubowila, Colombo",
+  "price_text": "Rs 275 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-07 09:17",
+  "url": "https://ikman.lk/en/ad/brand-new-two-storied-house-with-rooftop-garden-in-kalubowila-336-h-for-rent-colombo-3",
+  "description": "Brand New Two Storied House With Rooftop Garden In Kalubowila [ 336 H ]\n\n\nPer Month :\nâ¢ For Family : 275,000\nâ¢ For Staff : 300,000\n\nâ¢ Brand New Two Storied House\nâ¢ Prime Residential Location\nâ¢ Near Colombo South Teaching Hospital (Kalubowila Hospital)\nâ¢ Close to Galle Road\nâ¢ 3 Bedrooms (2 with Air Conditioning)\nâ¢ 2 Bathrooms\nâ¢ 6 Perches Land \nâ¢ 1300 Squre Feet \nâ¢ 2 Living Areas\nâ¢ Rooftop Garden\nâ¢ CCTV\nâ¢ Unfurnished\nâ¢ 2 Months Security Deposit\nâ¢ 6 Months Advance Rent\nâ¢ Half A Month Agent Fee\n\nLocation can be seen on prior appointments only. Please leave a text message if not answered.\n\nIf this property does not match your needs, we are happy to help you find the best one. We have a large database of lands, houses, commercial buildings and apartments in prime areas in Colombo & suburbs. Please let us know your requirement.\n\nThank you\nShire Properties Pvt Ltd",
+  "contact": "Colombo Proerty Holdings Pvt Ltd\t / 0775593064",
+  "props": {
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,300.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": null,
+  "price_max": null,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1566a83bc25031837421ec": {
+  "key": "ikman:6b1566a83bc25031837421ec",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent Thalawathugoda",
+  "company": "",
+  "category": "House",
+  "location": "Talawatugoda, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 22:12",
+  "url": "https://ikman.lk/en/ad/house-for-rent-thalawathugoda-for-rent-colombo-279",
+  "description": "Nice house with garden and car park only 11/2km away from Thalawathugodata junction",
+  "contact": "rukshani / 0773173398 / 0701656686",
+  "props": {
+   "Address": "307/3 sirinanandajothikarama mw  Thalawathugoda",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1565be228e0c57addc33a8": {
+  "key": "ikman:6b1565be228e0c57addc33a8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Weralupa, Kospelawinna Ratnapura",
+  "company": "",
+  "category": "House",
+  "location": "Ratnapura City, Ratnapura",
+  "price_text": "Rs 30,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 20:49",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-weralupakospelawinna-for-rent-ratnapura",
+  "description": "Two story house\nVehicle parking\nCCTV Coverage\n3.5km to Ratnapura Town\n3km to medical faculty university of sabaragamuwa\n3km for new town\n3km to Lyceum\nNot affected from flood\nCalm environment",
+  "contact": "Rohana / 0742353259",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "64.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1545172e33485426742124": {
+  "key": "ikman:6b1545172e33485426742124",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House Rent in Padukka",
+  "company": "",
+  "category": "House",
+  "location": "Godagama, Colombo",
+  "price_text": "Rs 32,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-06 19:11",
+  "url": "https://ikman.lk/en/ad/house-rent-in-padukka-for-rent-colombo",
+  "description": "NEWLY BUILT HOUSE FOR RENT IN THE PADUKKA AREA!\n\nA brand-new house that has never been occupied before.\n\nâ¨ House Facilities:\n\n\tâ¢\tLiving room\n\tâ¢\tBedroom\n\tâ¢\tKitchen\n\tâ¢\tBathroom\n\tâ¢\tGarden\n\tâ¢\tOutdoor toilet\n\n[An ideal home for a couple.]\n\nð° Monthly Rent: Rs. 32000.00\n\nð Key Money (Advance Payment): An amount equivalent to 3 monthsâ rent.\n\nâââââââââââââââââââââââ\n\nâ¢ An Additional Room with a Bathroom\n\nð° Monthly Rent: Rs. 12000.00\n\nð Key Money (Advance Payment): An amount equivalent to 3 monthsâ rent.\n\nâââââââââââââââââââââââ\n\nð Location & Distances:\n\n\tâ¢\tOnly 50 metres from the MeepeâIngiriya Bus Route.\n\tâ¢\tPadukka Town â 4.6 km\n\tâ¢\tSiri Piyarathana College â 5.1 km\n\nð Easy access to public transportation.\n\nð For more details, please contact:",
+  "contact": "Kavindu Gayashan / 0716271227",
+  "props": {
+   "Address": "337/G, Rathna Mawatha, Pahala Bope, Padukka",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "600.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 32000,
+  "price_max": 32000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6ac416704b54f20c515fc532": {
+  "key": "ikman:6ac416704b54f20c515fc532",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Third Floor House For Rent Matara",
+  "company": "",
+  "category": "House",
+  "location": "Matara City, Matara",
+  "price_text": "Rs 45,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-08 00:46",
+  "url": "https://ikman.lk/en/ad/third-floor-house-for-rent-matara-for-rent-matara-2",
+  "description": "â¢ 5 minutes drive to Leeds International School\nâ¢ Very close to hospitals and banks\nâ¢ Vehicle parking space available\nâ¢ Electricity and water bills are separate",
+  "contact": "Wijitha weerasinghe / 0712495373",
+  "props": {
+   "Address": "Sirimangala road, Walpola, Matara",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,944.0 sqft",
+   "Land size": "22.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b155761a09747163c157ab1": {
+  "key": "ikman:6b155761a09747163c157ab1",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Lease Wennawaththa",
+  "company": "SD Property",
+  "category": "House",
+  "location": "Wellampitiya, Colombo",
+  "price_text": "Rs 16,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 22:08",
+  "url": "https://ikman.lk/en/ad/house-for-lease-wennawaththa-for-rent-colombo",
+  "description": "à¶´à¶»à·à¶ à·à· 10 à¶ à¶´à·à·à·à¶§à· à¶¸à·à¶¸ à¶­à¶±à· à¶¸à·à¶½à· à¶±à·à·à· à¶¶à¶¯à· à¶¯à·à¶¸à¶§ à¶à¶­\nà¶¶à¶¯à· à¶¸à·à¶¯à¶½ à¶½à¶à·à· ( 30 ) à¶à· à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º à¶»à·à¶´à·à¶ºà¶½à· ( 16000 ) à¶à·\nà·à·à¶±à¶ºà¶à· à¶±à¶­à¶» à¶à·à¶»à·à¶¸à¶§ à¶à¶© à¶´à·à·à·à¶à¶¸à· à¶à¶­\nà¶±à·à·à· à¶¶à·à¶½à·à¶¸à·à¶±à· à¶´à·à·à· à¶¸à·à¶¯à¶½à· à·à·à¶à¶ à·à¶¡à· à¶à¶»à¶à¶­ à·à·à¶",
+  "contact": "Udaya karunarathna / 0724689071 / 0756802140",
+  "props": {
+   "Address": "wallampitiya road wennawaththa",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,650.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 16000,
+  "price_max": 16000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14fdb0a09747163c15786b": {
+  "key": "ikman:6b14fdb0a09747163c15786b",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Kiribathgoda A Residential Housing Scheme",
+  "company": "",
+  "category": "House",
+  "location": "Kiribathgoda, Gampaha",
+  "price_text": "Rs 48,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-06 17:58",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-kiribathgoda-a-residential-housing-scheme-for-rent-gampaha",
+  "description": "Upstair house for rent in Kiribathgoda, closer to Kiribathgoda town (600m). \nSuitable for a couple or small family.\nPrivate separate entrance with a roller gate and car parking available.\nSecure and Highly residential housing scheme.\nHot water and Air conditioning facilities can be facilitated at a separate charge.\nPantry cupboards are set up with granite top and fans are fixed.\nUnfurnished, therefore you are free to bring your own furniture such as beds etc.\nElectricity and Water are separated with separate meters.",
+  "contact": "Sewmi / 0773759904",
+  "props": {
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "5.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 48000,
+  "price_max": 48000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b152f339f6c649721c1deff": {
+  "key": "ikman:6b152f339f6c649721c1deff",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "upstairs house for rent in malabe",
+  "company": "D S Property",
+  "category": "House",
+  "location": "Malabe, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 15:17",
+  "url": "https://ikman.lk/en/ad/upstairs-house-for-rent-in-malabe-for-rent-colombo",
+  "description": "---\nð¡ *à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶ à¶à¶©à·à¶¸à·à¶½ à¶à·à¶½à·à¶ºà¶§ - à¶¸à·à¶½à¶¶à·*\n\nð *à·à·à¶®à·à¶±à¶º:* à¶¸à·à¶½à¶¶à·\n\nðï¸ *à¶±à·à·à·à· à·à·à·à·à¶­à¶»:*\n- à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 2\n- à¶±à·à¶± à¶à·à¶¸à¶» 2\n- à·à·à¶½à¶º + Dining\n- à¶à·à·à·à·à·à¶º + Pantry\n\nð° *à¶à·à¶½à· à·à·à·à·à¶­à¶»:*\n- à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º: à¶»à·. 50,000/=\n- à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à·: à¶¸à·à· 6\n- Brokerage: à¶¸à·à· à¶¶à·à¶à¶ºà¶ºà·\n\nð *à¶¶à·à¶½à·à¶¸à¶§ à¶à¶¸à¶­à¶±à·à¶±:*\nD S Property - 0756 816 256\n\nð« à¶¶à·âà¶»à·à¶à¶»à·à·à¶»à·à¶±à· à¶à¶¸à¶­à¶±à·à¶± à¶à¶´à·\n---",
+  "contact": "disanayaka / 0758816256 / 0717716256",
+  "props": {
+   "Address": "malabe pothuharawa ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1520f4fdfa04f795e4f406": {
+  "key": "ikman:6b1520f4fdfa04f795e4f406",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "2 Storey House For Rent In Colombo 14",
+  "company": "",
+  "category": "House",
+  "location": "Colombo 14, Colombo",
+  "price_text": "Rs 40,000 /month",
+  "beds": 1,
+  "baths": 2,
+  "posted": "2026-12-06 15:08",
+  "url": "https://ikman.lk/en/ad/2-storey-house-for-rent-in-colombo-14-for-rent-colombo",
+  "description": "2 storey house with rooftop terrace\n1 bedroom 2 bathroom house for rent,\nColombo 14, Nagalagam street",
+  "contact": "Mohamed Riyas / 0758135779 / 0753903339 / 0763191293",
+  "props": {
+   "Address": "Nagalagam Street ",
+   "Beds": "1",
+   "Baths": "2",
+   "House size": "600.0 sqft",
+   "Land size": "1.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1500a89b4e34be753e6f50": {
+  "key": "ikman:6b1500a89b4e34be753e6f50",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rent A House - Artigala In Hanwella",
+  "company": "",
+  "category": "House",
+  "location": "Hanwella, Colombo",
+  "price_text": "Rs 35,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-06 12:11",
+  "url": "https://ikman.lk/en/ad/rent-a-house-artigala-for-rent-colombo",
+  "description": "House for rent Artigala, Nadun Uyana. Upstairs, with 3 bedrooms, 1 kitchen room, big dinning room, sitting area, 1 bathroom, newly painted. No flooding, separate entry, with security camera. 900 meters to low level Artigala junction (from Cargills food city), 3 km to Hanwella town, 4 km to high level road (Meegoda).",
+  "contact": "Nethmini Sanjana / 0718676607 / 0758514976",
+  "props": {
+   "Address": "207 / 34 A, Nadun Uyana, Artigala. ",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "3,267.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14eb23a09747163c15779f": {
+  "key": "ikman:6b14eb23a09747163c15779f",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for rent in Yakkaduwa, Ja-ela",
+  "company": "Elite Home And Lands",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-06 10:27",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-yakkaduwa-ja-ela-for-rent-gampaha",
+  "description": "House for rent in Yakkaduwa, Ja-ela\nFacing the 278 Ganemulla main Bus Road\n03bedrooms\n02 Bathrooms\nLiving area\nKitchen\nMonthly rental - 40,000.00\n06 months' rent required as an advance",
+  "contact": "Sidney Hettiarachchi / 0713028174",
+  "props": {
+   "Address": "Yakkaduwa, Ja-ela",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,200.0 sqft",
+   "Land size": "8.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14d6b03a97e6c9849552c5": {
+  "key": "ikman:6b14d6b03a97e6c9849552c5",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House In Peradeniya Kandy",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Peradeniya, Kandy",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 09:00",
+  "url": "https://ikman.lk/en/ad/house-in-peradeniya-kandy-for-rent-kandy-1",
+  "description": "Students preferred ## Half month broker fees chargeable",
+  "contact": "Abdul Rahuman / 0777620797",
+  "props": {
+   "Address": "NEAR UNIVERSITY",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "900.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14d4bf0c48eb87b195527b": {
+  "key": "ikman:6b14d4bf0c48eb87b195527b",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upstair In Malabe",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Malabe, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 08:51",
+  "url": "https://ikman.lk/en/ad/upstair-in-malabe-for-rent-colombo-4",
+  "description": "With car park ## Suitable for a couple ## Half month broker fees chargeable",
+  "contact": "Abdul Rahuman / 0777620797",
+  "props": {
+   "Address": "Near main rd in Malabe",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "950.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6ab68841c56f11e0cf6425c2": {
+  "key": "ikman:6ab68841c56f11e0cf6425c2",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent - Biyagama",
+  "company": "",
+  "category": "House",
+  "location": "Wattala, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-05 20:20",
+  "url": "https://ikman.lk/en/ad/house-for-rent-biyagama-for-rent-gampaha-2",
+  "description": "à¶¶à·à¶ºà¶à¶¸ à¶´à·âà¶»à·à¶®à¶¸à·à¶ à·à·à¶¯à·âà¶ºà·à¶½à¶ºà¶§ à·à· à¶±à· à¶±à·à·à¶» à¶´à·à¶»à¶§ 1km\nà¶à¶©à·à·à·à¶½ à¶±à¶à¶»à¶ºà¶§ à·à· à¶à¶°à·à·à·à¶à· à¶¸à·à¶»à·à¶ à¶´à·à·à·à·à·à¶¸à· 2km\nà¶¶à·à¶ºà¶à¶¸ à·à·à·à¶¯ à¶à·à·à¶´à¶º à¶»à·à·à¶½à·/à·à·à¶´à·à¶»à· à·à·à¶½à¶¯à·à·à¶½à· à¶´à·à·à·à¶à¶¸à· à¶à¶­à· à¶¶à·à¶ºà¶à¶¸ à¶±à¶à¶»à·à¶ºà· à·à·à¶ºà¶½à· à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­à¶ºà·.",
+  "contact": "Shree Lal / 0777999307",
+  "props": {
+   "Address": "314/M, Ashoka Mawatha, Biyagama.",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,300.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1411316ff5ac67a14e15e8": {
+  "key": "ikman:6b1411316ff5ac67a14e15e8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "2 Bedroom Annex In Katubedda Campus Road Moratuwa",
+  "company": "",
+  "category": "House",
+  "location": "Moratuwa, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 18:59",
+  "url": "https://ikman.lk/en/ad/2-bedroom-annex-in-katubedda-campus-road-for-rent-colombo",
+  "description": "In Katubedda campus road. 400m from Galle Road. \n\nUpstairs with separate entrance. 2 spacious bedrooms, living room, bathroom, large kitchen, balcony. Available to rent out for a couple. Secured with CCTV and higher boundary walls.\n\nClose to University of Moratuwa, walking path, supermarkets banks etc.",
+  "contact": "Sunil Perera / 0712223969",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,250.0 sqft",
+   "Land size": "0.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b14049b576fff94f96cd258": {
+  "key": "ikman:6b14049b576fff94f96cd258",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upstair House For Rent In Ragama",
+  "company": "",
+  "category": "House",
+  "location": "Ragama, Gampaha",
+  "price_text": "Rs 37,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-05 18:11",
+  "url": "https://ikman.lk/en/ad/upstair-house-for-rent-for-rent-gampaha-431",
+  "description": "Upstair House for rent\nWith 03 bedrooms, Kitchen, Bathroom, hall and two balconies \nSeparate Entrance, Electricity and water\nFully Tiled and ceiling   \nCalm and quiet environment \nPreferably for a couple or students \nWalking distance to ragama town, hospitals, supermarkets and railway station",
+  "contact": "Piyavi / 0771201670",
+  "props": {
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 37000,
+  "price_max": 37000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13e6715c92a6f795842f64": {
+  "key": "ikman:6b13e6715c92a6f795842f64",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent in Gampaha",
+  "company": "Telemarketing",
+  "category": "House",
+  "location": "Gampaha City, Gampaha",
+  "price_text": "Rs 30,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-05 15:55",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-gampaha-for-rent-gampaha-227",
+  "description": "ð¡ HOUSE FOR RENT â MABIMA, MAKEWITA, GAMPAHA ð¡\n\nA spacious house available for rent in Mabima, Makewita, Gampaha, situated in a convenient location between Gampaha and Ekala. Ideal for a family looking for a comfortable living environment.\n\nð  Property Details:\n\nBedrooms: 3\nBathrooms: 1\nLand Extent: 11 Perches\nHouse Size: 2,000 Sq. Ft.\n\nAddress: No. 86 E, Mabima, Makewita, Gampaha\n\nð Location & Accessibility:\n\nSituated between Gampaha and Ekala\n\n4 km to Gampaha Town\n2 km to Ekala Junction\n\nð° Rental Details:\n\nMonthly Rent: Rs. 30,000\n\nKey Money: 6 Months' Rent\n\nRental Price: Negotiable\n\nDon't miss this opportunity to rent a spacious house in a convenient location in Mabima!",
+  "contact": "Ikman Telemarketing / 0712527007 / 0768444903",
+  "props": {
+   "Address": "No. 86 E, Mabima, Makewita, Gampaha",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "2,000.0 sqft",
+   "Land size": "11.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13e06677356e9e98f8fdb0": {
+  "key": "ikman:6b13e06677356e9e98f8fdb0",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent Gampha Veyangoda",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Gampaha City, Gampaha",
+  "price_text": "Rs 43,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-05 15:44",
+  "url": "https://ikman.lk/en/ad/house-for-rent-gampha-veyangoda-for-rent-gampaha-1",
+  "description": "Half month brokers",
+  "contact": "Abdul Rahuman / 0788887552 / 0777787552",
+  "props": {
+   "Address": "Gampha Veyangoda ",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "15.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 43000,
+  "price_max": 43000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6ab73a7e2da2aff5b42c0d8a": {
+  "key": "ikman:6ab73a7e2da2aff5b42c0d8a",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "2nd floor 1BR house for rent in dehiwala kawdana",
+  "company": "Mohammed Rizmi",
+  "category": "House",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-05 14:13",
+  "url": "https://ikman.lk/en/ad/2nd-floor-1br-house-for-rent-in-dehiwala-kawdana-for-rent-colombo-1",
+  "description": "Electric city free \n1 bed rooms \n1 bathroom \nHall\nKitchen with pantry \nFully tiled \nNo parking \nSecond floor \n6 month advance AGENT FEE HALF MONTH \nThis house is suitable for Muslim couple only",
+  "contact": "mohamad rizmy / 0772549994 / 0718677333",
+  "props": {
+   "Address": "sudarma mawata off kawdana dehiwala ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "700.0 sqft",
+   "Land size": "7.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13c0c67ccef3a2f3e74b2f": {
+  "key": "ikman:6b13c0c67ccef3a2f3e74b2f",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Spacious With Well-Maintained Annex For Rent In Kohuwala",
+  "company": "",
+  "category": "House",
+  "location": "Kohuwala, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-05 13:16",
+  "url": "https://ikman.lk/en/ad/spacious-and-well-maintained-annex-for-rent-in-kohuwala-for-rent-colombo",
+  "description": "A spacious, clean, and well-maintained annex is available for rent in a peaceful and convenient residential area in Kohuwala.\n\nLocation Advantages:\nJust 270 metres from the 120 bus route.\nEasy access to public transportation.\nClose to Keells and Cargills supermarkets.\nConvenient access to hospitals, pharmacies, and other essential facilities.\n\nIdeal For:\nIndividuals or couples looking for a peaceful, comfortable, and private living environment.\n\nEnjoy the perfect combination of privacy, convenience, and peaceful residential living in a highly accessible location in Kohuwala.",
+  "contact": "Amitha Aluthge / 0717462548",
+  "props": {
+   "Address": "Woodland Mawatha, Kohuwala",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "750.0 sqft",
+   "Land size": "3.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13b582310aeadec5038eaf": {
+  "key": "ikman:6b13b582310aeadec5038eaf",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Second-Floor Unit for Rent in Ja-Ela Town",
+  "company": "Telemarketing",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 35,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 12:26",
+  "url": "https://ikman.lk/en/ad/second-floor-unit-for-rent-in-ja-ela-town-for-rent-gampaha-3",
+  "description": "ð¢ à¶¢à·-à¶à¶½ à¶±à¶à¶»à¶ºà· à¶±à·à·à· à¶¯à·à·à¶± à¶¸à·à¶½ à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­\n\nà¶¢à·-à¶à¶½ à¶±à¶à¶»à¶ºà· à·à¶¯à·à¶­à·à·à· à¶´à·à·à·à¶§à· à¶à¶­à· à¶à¶©à¶à¶© à·à·à·à¶­ à¶¯à·à·à¶± à¶¸à·à¶½à· à¶à¶à¶à¶ºà¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n\nâ¦ï¸ à¶ºà·à·à¶½à¶à¶§ à·à· à¶´à·à·à¶½à· à¶­à·à¶¯à·à¶±à·à¶à·à¶§ à¶´à¶¸à¶«à¶ºà· \n\nà¶¯à·à¶´à¶½ à·à·à·à·à¶­à¶»:\nâ¦ï¸ à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 2 à¶ºà·\nâ¦ï¸ à¶±à·à¶±à¶à·à¶¸à¶» 1à¶à·\nâ¦ï¸ à¶à¶©à¶¸ à¶´à·âà¶»à¶¸à·à¶«à¶º: à¶´à¶»à·à¶ à·à· 6 à¶ºà·\nâ¦ï¸ à¶±à·à·à· à·à·à·à·à¶½à¶­à·à·à¶º: à·à¶»à·à¶ à¶à¶©à· 2,000. à¶à¶©à·\nâ¦ï¸ à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à·à¶¸ à¶§à¶ºà·à¶½à· à¶à¶» à¶à¶­\nâ¦ï¸ à¶ºà¶­à·à¶»à·à¶´à·à¶¯à· à¶´à·âà¶»à·à·à·à¶º\nâ¦ï¸ à·à·à¶¯à·à¶½à·à¶º à·à· à¶¢à¶½ à¶¶à·à¶½à·à¶´à¶­à· à·à·à¶± à·à·à¶±à¶¸\nâ¦ï¸ à¶¸à·à· 3à¶ à¶à¶»à¶à·à·à¶ à¶­à·à¶±à·à¶´à¶­à·à·\n\nð° à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º: à¶»à·. 35,000 à¶à·\n\nð¢ Second-floor unit available for rent in Ja-Ela town\n\nA spacious second-floor unit located in the heart of Ja-Ela town is available for rent.\n\nâ¦ï¸ Only for a couple or a family of three\n\nProperty Details:\nâ¦ï¸ 2 Bedrooms\nâ¦ï¸ 1 Bathroom\nâ¦ï¸ Land size: 6 perches\nâ¦ï¸ House size: 2,000 sq. ft.\nâ¦ï¸ Fully tiled\nâ¦ï¸ Motorcycle access\nâ¦ï¸ Separate electricity and water bills\nâ¦ï¸ 3-month security deposit\n\nð° Monthly rent: Rs. 35,000",
+  "contact": "Ikman Telemarketing / 0711413510 / 0773802344 / 0785012207",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "2,000.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13ae398a6b2e2124cb1e57": {
+  "key": "ikman:6b13ae398a6b2e2124cb1e57",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Ekala",
+  "company": "",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 38,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 15:16",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-ekala-for-rent-gampaha-9",
+  "description": "Fully tiled 02 bedroom house [near Airforce camp Ekala] with pantry, bathroom , sitting area servant toilet and car porch in 10 perch land surrounded by  parapet wall . The water supply from water board . Minimum rental for 01 year and it can be extended. 06 months advanced is needed. Walking distance to the main road",
+  "contact": "Lal Dimantha / 0763432689 / 0776748843",
+  "props": {
+   "Address": "63, 2nd lane , the Financewatte Udammita road Yaknarankotuwa Ekala",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "950.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 38000,
+  "price_max": 38000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13a3590a7e6abf20e749d5": {
+  "key": "ikman:6b13a3590a7e6abf20e749d5",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "GROUND FLOOR HOUSE FOR RENT IN MOUNT LAVINIA",
+  "company": "Paradise Real Estate Solution",
+  "category": "House",
+  "location": "Mount Lavinia, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-05 11:08",
+  "url": "https://ikman.lk/en/ad/ground-floor-house-for-rent-in-mount-lavinia-for-rent-colombo-229",
+  "description": "WELCOME ð\n\nPLEASE PROVIDE THIS CODE FOR INQUIRIES MCH 718\n\nð£ 1 BEDROOM \n\nð£ 1 BATHROOM \n\nð£ ELECTRICITY WATER SEPARATE \n\nð£ SUITABLE COUPLE OR SMALL FAMILY \n\nð£ LAST 3 MEMBERS \n\nð£ PETS NOT ALLOWED \n\nð£ REFUNDABLE DEPOSIT 6TH MONTH \n\nð£ HALF MONTH BROKER FEE \n\nð£ PARADISE REAL ESTATE SOLUTION \n\nð£ LALINDA SILVA",
+  "contact": "Paradise Real Estate Solution / 0770267517 / 0715266997",
+  "props": {
+   "Address": "MOUNT LAVINIA CLOSE TO WATARAPPALA ROAD ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "550.0 sqft",
+   "Land size": "14.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b139aed0a7e6abf20e74951": {
+  "key": "ikman:6b139aed0a7e6abf20e74951",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶à¶© à¶­à¶§à·à¶§à·à· Homagama Kiriwathduwa",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Homagama, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 10:33",
+  "url": "https://ikman.lk/en/ad/udd-tttttuv-homagama-kiriwathduwa-for-rent-colombo-1",
+  "description": "Half Month Broker Fess \n\nNo Brokers",
+  "contact": "Abdul Rahuman / 0788887552 / 0777787552",
+  "props": {
+   "Address": "Homagama Kiriwathduwa ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,250.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13988eaf3a12cfb39b645d": {
+  "key": "ikman:6b13988eaf3a12cfb39b645d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶ à¶´à·à¶¸à· à¶¸à·à¶½ à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶­à·à¶¶à·.",
+  "company": "",
+  "category": "House",
+  "location": "Wellampitiya, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 10:42",
+  "url": "https://ikman.lk/en/ad/demhl-nivsk-pllmu-mhl-kuliytt-diimtt-tibee-for-rent-colombo",
+  "description": "à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶ à¶´à·à¶¸à· à¶¸à·à¶½ à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶­à·à¶¶à·..\n(à·à·à¶½à·à¶½à¶¸à·à¶´à·à¶§à·à¶º - à¶¸à·à¶à·à¶© à¶à·à¶½à·à¶±à·à¶±à·à·)\n\nà·à·à¶½à¶º\nà¶±à·à¶¯à¶± à¶à·à¶¸à¶» - 02\nà¶à·à·à·à·à·à¶º\nà¶±à·à¶± à¶à·à¶¸à¶»à¶º \nà·à·à·à¶± à¶±à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à· à¶à¶­.\n(Vitz, Wagon R)\n\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º - à¶»à· 50,000/-\n06 à¶¸à·à¶ à¶à·à¶½à· à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½à¶à¶§ à¶à¶à¶ à·à·à¶¸à¶§ à·à·à¶¯à· à·à·..\n\nà¶±à·à·à· à¶¶à¶½à· à¶¸à·à¶½ à¶à¶«à¶±à· à·à·à¶à¶ à·à¶¡à· à¶à¶»à¶à¶­ à·à·à¶.\nà·à·à¶¸à·à·à¶¸à·\nLocation: https://maps.app.goo.gl/8X9KBBcaBTvtPss18?g_st=aw",
+  "contact": "Dakshina Kavinda / 0778791895 / 0772634701",
+  "props": {
+   "Address": "109 / 2B MegodaKolonnawa Wellmpitiya ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "10.5 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1383f691d437014a931859": {
+  "key": "ikman:6b1383f691d437014a931859",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶­à¶±à· à¶à·à¶¯à¶» Panadura Junction",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Panadura, Kalutara",
+  "price_text": "Rs 60,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-05 08:54",
+  "url": "https://ikman.lk/en/ad/tni-gedr-panadura-junction-for-rent-kalutara",
+  "description": "Half Month Broker Fess Aply \n\nNo Brokers",
+  "contact": "Abdul Rahuman / 0777787552 / 0711187552",
+  "props": {
+   "Address": "Pandaura Junction ",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,350.0 sqft",
+   "Land size": "15.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b137d30c22fbad19ba3374c": {
+  "key": "ikman:6b137d30c22fbad19ba3374c",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶à¶© à¶­à¶§à·à¶§à·à· Malabe Junction",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Malabe, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-05 08:25",
+  "url": "https://ikman.lk/en/ad/udd-tttttuv-malabe-junction-for-rent-colombo",
+  "description": "Half Month Broker Fess Aply \n\nNo Brokers",
+  "contact": "Abdul Rahuman / 0788887552 / 0711187552",
+  "props": {
+   "Address": "Malabe Junction ",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,850.0 sqft",
+   "Land size": "15.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13760cc4b0db2c5e654f92": {
+  "key": "ikman:6b13760cc4b0db2c5e654f92",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Ganemulla",
+  "company": "",
+  "category": "House",
+  "location": "Ganemulla, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 09:24",
+  "url": "https://ikman.lk/en/ad/house-for-rent-for-rent-gampaha-11106",
+  "description": "à¶à·à¶¸à¶» à¶¯à·à¶à¶ºà·\nà·à·à¶½à¶º\nà¶à·à·à·à·à·à¶º\nà¶±à·à¶± à¶à·à¶¸à¶»à¶º \nà¶à·à¶¸ à¶à·à¶¸à¶»à¶º\nà¶à¶à¶ à·à¶¸à·à¶´à·à¶»à·à¶« à¶±à·à·à· à¶ºà·à·à¶½à¶à· à·à· à¶à·à¶©à· à¶´à·à·à¶½à¶à· à·à¶¯à·à· à¶¶à¶¯à· à¶¯à·à¶¸à¶§ à¶à¶­.\nà¶à¶©à·à¶­ à¶à¶±à·à¶¸à·à¶½à·à¶½ à¶´à·à¶»à¶§  à¶¸à·à¶§à¶»à· 100\n\n2 Bedrooms\nLiving Room\nKitchen\nBathroom \nDining room\nLooking for a couple or a small family",
+  "contact": "Owner / 0750465772",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "650.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b13656bc48222a40a22588e": {
+  "key": "ikman:6b13656bc48222a40a22588e",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Modern House For Rent In Homagama",
+  "company": "",
+  "category": "House",
+  "location": "Homagama, Colombo",
+  "price_text": "Rs 35,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-05 06:52",
+  "url": "https://ikman.lk/en/ad/modern-house-for-rent-for-rent-colombo-106",
+  "description": "Location: Gajaba Lane, Samupakara Mw, Habarakada, Homagama\n\nð° Monthly Rental: LKR 35,000 \n\nâ Fully Tiled, Ground floor of the house\nâ 1 bathroom, 1 bedroom \nâ Living and dining area \nâ Open modern kitchen area with Pantry\nâ Piped borne water with overhead water tank and separate electricity\nâ Fully secured with boundary wall, Vehicle parking space available\nâ Close proximity to supermarkets, Railway Station, Schools\n\nHouse â 190 Road ; 600 m\nHouse - Godagama Junction ; 3.5Km \nHouse - Homagama Town ; 3.5Km \nHouse - Athurugiriya Highway entrance ; 4.5Km \n\nâ Ideal for a couple \n\nâ¢ 3 Months Refundable Security Deposit\n\nPlease contact through WhatsApp Only after 1.00pm",
+  "contact": "Yasas Samarajeeewa / 0772004500",
+  "props": {
+   "Address": "Gajaba Lane, Samupakara Mw, Habarakada, Homagama",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b12f2af0421911e75a3f97a": {
+  "key": "ikman:6b12f2af0421911e75a3f97a",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶±à·à·à¶± à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶à·",
+  "company": "",
+  "category": "House",
+  "location": "Avissawella, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-12-04 22:49",
+  "url": "https://ikman.lk/en/ad/kuliytt-diimtt-nviin-demhl-nivsk-for-rent-colombo",
+  "description": "ð¡ à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶±à·à·à¶± à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·à¶à·\nð à¶à·à·à·à¶à¶¸ - à¶à·à·à·à·à·à·à·à·à¶½à·à¶½\n\nâ à·à·à·à¶¸ à¶´à¶¯à·à¶à¶ à·à¶º à·à¶³à·à· à¶½à¶¶à· à¶à¶­ à·à·à¶à·à¶º\n\nð  à¶±à·à·à·à· à·à·à·à·à¶­à¶»\n\nð¹ à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 4à¶à· (à¶¯à·à¶¸à·à¶½à· à¶±à·à·à·)\n ð¹ à¶±à·à¶± à¶à·à¶¸à¶» 2à¶à·\n ð¹ à·à¶»à·à¶ à¶à¶©à· 3,500à¶ à·à·à·à·à¶½ à¶±à·à·à·\n ð¹ à¶´à¶»à·à¶ à·à· 20à¶ à¶à¶©à¶¸\n ð¹ à·à·à·à¶± 4à¶à· à·à¶³à·à· à¶±à·à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à·\n ð¹ à¶¶à·à·à·à¶» à·à·à·à·à¶à·à·à·à¶ºà¶à·\n\nð à·à·à·à·à· à¶´à·à·à·à¶à¶¸à·\n\nð³ à¶¯à¶»à·à·à¶±à·à¶§ à¶à¶»à¶à·à·à·à¶­à· à¶à·âà¶»à·à¶©à· à¶à· à·à·à¶à· à·à·à·à·à¶½ à¶à·à·à¶­à·à¶­\n ðï¸ à¶±à·à·à·à¶à¶½à¶à¶ à·à· à¶¸à·à¶­à·âà¶»à·à·à¶½à· à¶à·à¶½à·à·à·à·à· à¶´à¶»à·à·à¶»à¶º\n ð¡ à¶±à· à¶±à·à·à·à· à·à¶à¶à·à¶»à·à¶«à¶ºà¶ à¶´à·à·à·à¶§à· à¶à¶­\n ð à¶à·à·à·à¶à¶¸ à¶à·à¶»à·à¶à·à¶½à·à·à· à·à·à¶©à· à·à·à¶§à·à¶ºà¶§ à¶´à¶ºà·à¶±à· à¶ºà· à·à·à¶à· à¶¯à·à¶»\n ð¥ à¶à·à·à·à·à·à·à·à·à¶½à·à¶½ à¶¸à· à¶»à·à·à¶½à¶§ à¶¸à·à¶±à·à¶­à·à¶­à· 10à¶à· à¶´à¶¸à¶«à·\n ð£ï¸ à¶à·à·à¶¹ - à¶à·à·à·à·à·à·à·à·à¶½à·à¶½ à¶´à·âà¶»à¶°à·à¶± à¶¸à·à¶»à·à¶à¶ºà¶§ à¶¸à·à¶§à¶»à· 100à¶à· à¶´à¶¸à¶«à·\n\nð¨âð©âð§âð¦ à¶´à·à·à¶½à¶à· à·à¶³à·à· à¶à¶­à· à·à·à¶¯à·à·à· à¶±à·à·à·à¶à·\n\nà·à·à·à¶´à·à·à·, à¶à¶»à¶à·à·à·à¶­ à·à· à¶±à·à¶¯à·à·à· à¶´à¶»à·à·à¶»à¶ºà¶ à¶¢à·à·à¶­à· à·à·à¶¸à¶§ à¶à·à¶¸à¶­à· à¶à¶¶à¶§ à¶à¶à¶±à· à¶à·à·à·à¶®à·à·à¶à·.\n\nð± WhatsApp à¶´à¶«à·à·à·à¶© à¶´à¶¸à¶«à·\n\nà¶à¶¯à¶¸ à·à¶¸à·à¶¶à¶±à·à¶° à·à· à¶±à·à·à· à¶±à¶»à¶¹à· à·à·à¶±à·à¶à¶»à·à· à¶à¶±à·à¶±! ð¡â¨",
+  "contact": "Thilange Mahapatune / 0774594267",
+  "props": {
+   "Address": "418/4  highlevel city ihala kosgama kosgama ",
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "3,500.0 sqft",
+   "Land size": "20.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b12a951d5f36b3ef285483f": {
+  "key": "ikman:6b12a951d5f36b3ef285483f",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upstairs House for Rent in Thalawathugoda",
+  "company": "Sell Fast | Athurugiriya | Greenway",
+  "category": "House",
+  "location": "Talawatugoda, Colombo",
+  "price_text": "Rs 45,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-04 17:21",
+  "url": "https://ikman.lk/en/ad/upstairs-house-for-rent-in-thalawathugoda-for-rent-colombo",
+  "description": "* à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à·à¶¸ à¶§à¶ºà·à¶½à· à·à·à·à·à¶½à·à¶¸à· à¶à·à· à¶­à·à¶¶à·\n* à·à·à·à·à¶½ à·à·à¶½à¶º à·à· à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶º, à¶à·à¶¸ à¶à·à¶¸à¶»à¶º, à¶±à·à¶± à¶à·à¶¸à¶»à¶º, à¶¶à·à¶½à·à¶à¶±à·à¶ºà¶à·à¶¯ à·à·à·à¶­à·à¶º\n* à·à·à·à¶± à¶±à·à·à¶­à·à¶¸à¶§ à¶à¶©à¶à¶© à·à·à·à¶­à¶ºà·\n* à¶´à·à·à·à¶½à· à¶¸à·à¶»à·à¶à¶ºâ\n* à·à¶§ à¶­à·à¶´à·à¶´ à¶¶à·à¶¯ à¶à·à¶§à·à¶§à· à¶¯à¶¸à· à¶à¶­\n* à¶±à·à·à·à¶§ à¶à¶­à·à¶½à·à·à·à¶¸à¶§ à·à·à¶±à¶¸ Entrance à¶à¶­\n* à¶¢à¶½ à·à·à¶¯à·à¶½à· à¶¸à·à¶§à¶» à·à·à¶±à¶¸ à·à·à·à¶à¶» à¶­à·à¶¶à·\n* à¶¢à¶ºà·à¶©à¶±à¶à¶¸ à¶¶à·à¶»à·à¶½à·à¶½ à¶¶à·à· à¶¸à·à¶»à·à¶à¶ºà¶§ à¶¸à·. 500\n* 174 à¶¶à·à¶»à·à¶½à·à¶½ à¶à·à¶§à·à¶§à·à· à¶¶à·à· à¶¸à·à¶»à·à¶à¶ºà¶§ à¶à·.à¶¸à·. 1\n* à¶´à·à¶½à·à¶­à·à¶­, à¶­à¶½à·à¶­à·à¶à·à¶©, à¶¶à¶­à·à¶­à¶»à¶¸à·à¶½à·à¶½, à¶¸à·à¶½à¶¶à·, à·à·à¶à¶±à·à¶¯à¶» à¶±à¶à¶»à¶ºà¶±à·à¶§ à¶à·à¶±à·à¶±à· à¶´à·à·à·à¶§à· à¶à¶­\n* ITN à¶»à·à¶´à·à·à·à·à¶±à· à¶¸à¶°à·âà¶ºà·à·à¶®à·à¶±à¶º à¶à·à¶½\n* à¶¸à·à¶½à¶¶à·, à¶¶à¶­à·à¶­à¶»à¶¸à·à¶½à·à¶½, à¶´à·à¶½à·à¶­à·à¶­, à·à·à¶à¶±à·à¶¯à¶», à¶­à¶½à·à¶­à·à¶à·à¶© à¶±à¶à¶»à¶ºà¶±à·à¶§ à¶¸à·à¶¯à·à· à¶´à·à·à·à¶§à· à¶­à·à¶¶à·\n*à·à·à¶»à¶­à¶½à· à·à¶­à·à¶±à· à¶à¶­à·à¶à¶» à¶±à·à·à·à¶",
+  "contact": "Greenway Solutions / 0712339624 / 0703160269",
+  "props": {
+   "Address": "522, Wewa Road, Thalangama South, Baththaramulla.",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,100.0 sqft",
+   "Land size": "20.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b129a7ea2404ab2e1ae3919": {
+  "key": "ikman:6b129a7ea2404ab2e1ae3919",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent Kaduwela-Kothalawala",
+  "company": "",
+  "category": "House",
+  "location": "Kaduwela, Colombo",
+  "price_text": "Rs 0 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-04 16:22",
+  "url": "https://ikman.lk/en/ad/house-for-rent-kaduwela-kothalawala-for-rent-colombo",
+  "description": "In a convenient residential area close to SLIIT and CINEC campus Malabe.Ideal for a campus students or a cuple \nBig living area,kitchen,two bedrooms,bathroom ,furniture",
+  "contact": "N.Jayaweera / 0706493087",
+  "props": {
+   "Address": "Kothalawala ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,500.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": null,
+  "price_max": null,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b123195b04d07de1ee066c6": {
+  "key": "ikman:6b123195b04d07de1ee066c6",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent Kaduwela",
+  "company": "",
+  "category": "House",
+  "location": "Kaduwela, Colombo",
+  "price_text": "Rs 45,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-04 16:24",
+  "url": "https://ikman.lk/en/ad/house-for-rent-kaduwela-for-rent-colombo-389",
+  "description": "à·à¶»à¶­à· à·à·à¶½à· à¶à¶»à¶ à·à¶ à· \n129 \nà¶à·à¶½ à¶¶à·à¶¸à·à¶»à·à¶º \nà¶à¶©à·à·à·à¶½ \nà¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­ ,à¶¸à·à·à·à¶ à¶à·à¶½à·à¶º 45000\nà¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½ à·à·à¶à¶ à·à¶¡à· à¶à¶»à¶à¶­ à·à·à¶.\nà¶»à¶­à·à¶±à¶´à·à¶» ,à¶à·à·à¶¹ à¶´à·âà¶»à¶°à·à¶± à¶¸à·à¶»à·à¶à¶ºà¶§ à¶ºà·à¶¶à¶¯à· à¶´à·à·à·à¶§à· à¶à¶­",
+  "contact": "Pradeep Rathnayaka / 0740500994",
+  "props": {
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,300.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b06c34d249e38f9f2ffb356": {
+  "key": "ikman:6b06c34d249e38f9f2ffb356",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Kotikawatta",
+  "company": "",
+  "category": "House",
+  "location": "Kotikawatta, Colombo",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-04 13:31",
+  "url": "https://ikman.lk/en/ad/house-for-rent-for-rent-colombo-32927",
+  "description": "First floor of a two storey house. All tilled.",
+  "contact": "Jayawaradana Ranbanda / 0759341979",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "900.0 sqft",
+   "Land size": "9.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b125f570cf276e7a8cd66e7": {
+  "key": "ikman:6b125f570cf276e7a8cd66e7",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Hindagala â Near Peradeniya University",
+  "company": "Telemarketing",
+  "category": "House",
+  "location": "Peradeniya, Kandy",
+  "price_text": "Rs 50,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-04 12:06",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-hindagala-near-peradeniya-university-for-rent-kandy-1",
+  "description": "ð¡ House for Rent in Hindagala â Near Peradeniya University\n\nð Location: 150/5, Doluwa Road, Hindagala\nð Distance: Only 2 km from Peradeniya University\n\nA house in a convenient location in Hindagala is available for rent. Ideal for those looking for a comfortable home with easy access to Peradeniya University and surrounding areas.\n\nð  Property Details:\nð¹ Number of Bedrooms: 2\nð¹ Number of Bathrooms: 1\nð¹ Land Size: 15 Perches\n\nð° Monthly Rental: Rs. 50,000/-\nð¹ Price Negotiable: No\n\nð Contact for more details\n\nð² Contact the above numbers for more information and viewing arrangements.",
+  "contact": "Ikman Telemarketing / 0710424102 / 0777386929",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "2,000.0 sqft",
+   "Land size": "15.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b123fdf09413c7f87881e64": {
+  "key": "ikman:6b123fdf09413c7f87881e64",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House with Small Garden for Rent in Uyana, Moratuwa",
+  "company": "Telemarketing",
+  "category": "House",
+  "location": "Moratuwa, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-04 09:55",
+  "url": "https://ikman.lk/en/ad/house-with-small-garden-for-rent-in-uyana-moratuwa-for-rent-colombo",
+  "description": "ð¡ House with Small Garden for Rent in Uyana, Moratuwa\n\nð Address: 3/3, Luvi Kumari Mawatha, Uyana, Moratuwa\n\nEnjoy comfortable living in this nice, fully tiled house, situated in a peaceful and convenient location in Uyana, Moratuwa. The property offers easy access to schools, public transportation, hospitals, and other essential facilities.\n\nâ¨ Property Features\n\nð¹ 02 Bedrooms\nð¹ 02 Attached Bathrooms\nð¹ Fully Tiled\nð¹ Spacious Living Room\nð¹ Dining Room\nð¹ Pantry\nð¹ Veranda\nð¹ Small Garden\nð¹ Ceiling Fans\nð¹ Separate Area for Washing Machine\nð¹ Parking Available for One Car\n\nð Conveniently Located Near:\n\nð« St. Sebastian's College\nâª St. Joseph's Church\nð Nearby Temples\nð¥ Lunawa Hospital\nð Lunawa Railway Station\nð Bus Stands\nð£ï¸ Walking Distance to Galle Road\nðï¸ Other Essential Facilities\n\nð° Monthly Rent: Rs. 60,000/=\n\nâ ï¸ Please Note: Pets are not allowed.\n\nð For More Information & Inquiries:\nMs. Zanas",
+  "contact": "Ikman Telemarketing / 0702796765",
+  "props": {
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,600.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1231f8c851c32403726178": {
+  "key": "ikman:6b1231f8c851c32403726178",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "3bd 2bth ground floor house for lease in rathmalana",
+  "company": "Flair Mount Property",
+  "category": "House",
+  "location": "Ratmalana, Colombo",
+  "price_text": "Rs 20,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-12-04 08:52",
+  "url": "https://ikman.lk/en/ad/3bd-2bth-ground-floor-house-for-lease-in-rathmalana-for-rent-colombo-1",
+  "description": "ð´ LEASE MOUNT 5 MILLION/à¶½à¶à·à· 50 ( refundable)\n\nð´ RENT 20000/=\n\n3 Bedrooms ( 1 air-conditioned)\n2 Bathrooms ( 1 attached) \nLiving \nDining \nKitchen with pantry cupboard \nBackyard space \nParking for a small car/van \nSeparate utilities \nSeparate entrance \nWalking distance to galle road \nHighly residential area \n\nð´ AGENT FEE WILL BE CHARGED \n\nâ­ï¸ GENUINE CLIENTS ONLY \n\nð Plz call between 8 am to 6 pm\n\nð¨ THE OWNER LOOKING FOR A DECENT FAMILY \n\nð LEASE AGREEMENT MINIMUM 3 YEARS \n\nð¯ REFUNDABLE DEPOSIT( fifty lakhs/ five million/ à¶½à¶à·à· à¶´à¶±à·à¶ºà·)",
+  "contact": "Flairmount property / 0707944788",
+  "props": {
+   "Address": "Rathmalana ",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,000.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 20000,
+  "price_max": 20000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b115f77faadfd1ea931c110": {
+  "key": "ikman:6b115f77faadfd1ea931c110",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent Katugastota-Guhagoda",
+  "company": "Sell Fast | Sphere Advertising",
+  "category": "House",
+  "location": "Katugastota, Kandy",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-03 18:07",
+  "url": "https://ikman.lk/en/ad/house-for-rent-katugastota-guhagoda-for-rent-kandy",
+  "description": "à¶à¶§à·à¶à·à·à¶­à·à¶§ à¶±à¶à¶»à¶º à¶§  à¶à·.à¶¸à·. 2 à¶ºà· \nà¶±à·à¶¯à¶± à¶à·à¶¸à¶» 02/à¶±à·à¶± à¶à·à¶¸à¶» 01\nà·à·à¶ºà¶½à· à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­ à¶±à·à·à·à· \nà¶¯à·à·à·à¶±à· à¶¸à·à¶½ à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ \nà·à·à·à¶± à¶±à¶­à¶» à¶à·à¶»à·à¶¸à· à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­ à¶º \nà¶´à¶¯à·à¶à¶ à·à¶ºà¶§ à·à·à¶¯à·à·à· à¶±à·à¶¯à·à·à· à¶´à¶»à·à·à¶»à¶º",
+  "contact": "sphereads / 0755243190",
+  "props": {
+   "Address": "Guhagoda Rd, Katugastota ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,100.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b10f8786961b1335147e249": {
+  "key": "ikman:6b10f8786961b1335147e249",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à·à·à¶½à·à¶½à¶¸à·à¶´à·à¶§à·à¶º à¶´à·à¶¯à·à·à·à¶±à· à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸ à·à¶³à·à·",
+  "company": "",
+  "category": "House",
+  "location": "Wellampitiya, Colombo",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-05 12:43",
+  "url": "https://ikman.lk/en/ad/vaellmpittiy-pedesin-nivsk-kuliytt-diim-sndhaa-for-rent-colombo",
+  "description": "*à·à·à¶½à·à¶½à¶¸à·à¶´à·à¶§à·à¶º à¶´à·à¶¯à·à·à·à¶±à· à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸     à·à¶³à·à· .......\n*à¶à·à¶¸à¶» 02\n*à¶´à·âà¶»à¶°à·à¶± à·à·à¶½à·à·\n* à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶ºà· \n*à¶à¶§à·à¶ à· à¶¶à·à¶­à·à¶»à·à¶¸à· 01 \n*à¶à·à¶¸ à¶à·à¶¸à¶»à¶º \n*à·à·à¶¯à·à¶½à· à·à· à¶±à¶½ à¶¢à¶½à¶º à·à·à·à¶­à¶ºà· \n*à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à· 05\n*à¶¶à·à¶©à·à¶±à· à¶à·à¶¸à¶» à·à· à·à·âà¶ºà·à¶´à·à¶»à·à¶  à¶à¶§à¶ºà·à¶­à·à·à¶½ \nà·à¶½à¶§ à¶¯ à¶¸à·à¶¸ à¶±à·à·à· à¶ºà·à¶¯à·à¶à¶­ à·à·à¶à·à¶º ..\n*à·à·à¶½à·à¶½à¶¸à·à¶´à·à¶§à·à¶º à¶±à¶»à¶ºà¶§ 1.5 Km,à¶à·à·à¶«à·à¶­à·à·à·à· 02Km,\n*à¶à·à·à¶«à·à¶º ,à¶´à·à¶½à·à¶ºà¶à·à¶© ,à¶à·à¶»à·à¶¶à¶­à·à¶à·à¶© ,à¶à¶©à·à·à·à¶½ ,à¶à·à¶§à·à¶à·à·à¶­à·à¶­  à¶ºà¶± à¶±à¶à¶»à·à·à¶­ à¶´à·à·à·à·à·à¶±à· à¶½à¶à· à·à·à¶¸à· à·à·à¶à·à¶ºà·à· \n*à¶à·à·à¶¹ à¶à¶¹à¶­à¶½à· à¶¸à·à¶»à·à¶à¶ºà· à¶¸à·à·à·à¶«à¶½à· à¶¸à·à¶¸ à¶±à·à·à· à¶´à·à·à·à¶§à· à¶à¶­ \n*à·à·à¶©à· à·à·à·à·à¶­à¶» à·à¶³à·à· à¶¯à·à¶±à·à¶¸ à¶à¶¸à¶­à¶±à·à¶±",
+  "contact": "Owner / 0754226860 / 0766919388",
+  "props": {
+   "Address": "182/à¶à·à¶­à·à¶­à¶¸à·à¶´à·à·à· ,à·à·à¶½à·à¶½à¶¸à·à¶´à·à¶§à·à¶º ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "750.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0c641b19805bc856806a54": {
+  "key": "ikman:6b0c641b19805bc856806a54",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Minuwangoda",
+  "company": "",
+  "category": "House",
+  "location": "Minuwangoda, Gampaha",
+  "price_text": "Rs 35,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-04 08:47",
+  "url": "https://ikman.lk/en/ad/house-for-rent-for-rent-gampaha-11104",
+  "description": "à¶à¶¸à·à¶´à· à¶±à¶à¶»à¶ºà· à·à·à¶§ à¶à·à¶½à·à¶¸à·à¶§à¶»à· 8à¶à· à¶´à¶¸à¶« à¶¯à·à¶»à·à¶±à· à¶±à·à·à·à¶à¶½à¶à¶ à¶´à¶»à·à·à¶»à¶ºà¶ à¶´à·à·à·à¶§à· à·à¶§ à¶­à·à¶´à·à¶´ à·à·à·à¶­, à¶§à¶ºà·à¶½à· à¶à· à¶à¶à¶ à·à¶¸à·à¶´à·à¶»à·à¶« à¶±à·à·à·.\nâ¢à¶±à·à¶¯à¶± à¶à·à¶¸à¶» - 3\nâ¢à¶±à·à¶± à¶à·à¶¸à¶» - 1\nâ¢à·à·à¶½à¶º\nâ¢à¶à·à¶¸ à¶à·à¶¸à¶»à¶º\nâ¢à¶´à·à¶±à·à¶§à·âà¶»à·à¶º\nâ¢à¶à·à·à·à·à·à¶º\nâ¢à¶à¶»à·à¶¢à¶º\nà¶à¶»à·à¶° à·à·à¶ºà·à¶±à· à¶à·à· à¶·à·à¶«à·à¶© à·à¶´à¶ºà· à¶à¶­.\nà¶±à· à¶¢à¶½à¶º à·à· à·à·à¶ à¶¢à¶½à¶º à·à·à·à¶­à¶ºà·.\nà¶¸à·à· 6à¶ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½à¶à· à¶à·à·à·âà¶ºà¶ºà·.",
+  "contact": "Ranudi Perera / 0718026171",
+  "props": {
+   "Address": "No: 453/2A Ihala Udugampola, Pethiyagoda, Gampaha.",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,135.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0ff9f3781e3cfe87bf2ad1": {
+  "key": "ikman:6b0ff9f3781e3cfe87bf2ad1",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for rent in Kiribathgoda",
+  "company": "Sell Fast l Ganemulla l Global Ads",
+  "category": "House",
+  "location": "Kiribathgoda, Gampaha",
+  "price_text": "Rs 49,500 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-02 16:29",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-kiribathgoda-for-rent-gampaha-1266",
+  "description": "983 à·à¶­à·à¶­à¶½ â à¶à·à¶»à·à¶¶à¶­à·à¶à·à¶© à¶¶à·à· à¶´à·à¶»à¶§ à¶¸à·à·à·à¶«à¶½à· à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§\n\n> à¶´à¶»à·à¶ à·à· â 10 à¶à¶©à¶¸ \n> à·à¶»à·à¶ à¶à¶©à· â 800 à¶±à·à·à· \n> à¶±à·à¶¯à¶± à¶à·à¶¸à¶» â 02 ( 12 x 12 )\n> à¶±à·à¶± à¶à·à¶¸à¶» â 01 ( à¶§à¶ºà·à¶½à· )\n> à·à·à·à·à¶½ à·à·à¶½à¶º\n> à¶à·à¶¸ à¶à·à¶¸à¶»à¶º\n> à¶´à·à¶±à·à¶§à·âà¶»à·à¶º à·à¶¸à¶ à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶º\n> à·à·à·à¶± à¶¯à·à¶à¶à· à¶±à·à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à· à¶à¶­\n> à¶à·à·à¶­à·à¶­ à¶­à·à¶¹à·à¶½à· , à¶´à·à¶» à·à· à¶´à·à¶½à· à¶à·à· à·à¶½à·à¶±à· à·à¶¸à¶±à·à·à·à¶­à¶ºà·\n> à¶à·à¶»à·à¶¶à¶­à·à¶à·à¶© , à¶­à·à¶½à¶à·à¶»à·à¶°à¶±à¶ºà· à·à·à¶§ 1 1/2 km à¶¯à·à¶»à·à¶±à· à·à·à¶¸à¶±à·à¶»à·à¶¸à¶º à¶à·à¶½\n> à¶´à·à¶»à·à·à·à¶¯à· à·à·à¶­à·à·à·âà¶»à¶º à·à· à¶±à·à¶¯à·à·à· à¶±à·à·à·à¶à¶½à¶à¶ à¶´à¶»à·à·à¶»à¶º.\n> à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à· -6 (à·à·à¶à¶ à·à¶ à· à¶à¶» à¶à¶­ à·à·à¶)\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º â 49500/-\n\n+++ à·à·à¶¸à·à·à¶¸à· â Dr.à·à¶±à¶­à· / à¶»à·à·à¶±à·",
+  "contact": "GLOBAL ADS / 0704353875 / 0112915249",
+  "props": {
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "800.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 49500,
+  "price_max": 49500,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0c630540de3a6c2a5a1365": {
+  "key": "ikman:6b0c630540de3a6c2a5a1365",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "03 Bedroom House for Rent in Anuradhapura",
+  "company": "",
+  "category": "House",
+  "location": "Anuradhapura City, Anuradhapura",
+  "price_text": "Rs 45,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-02 11:05",
+  "url": "https://ikman.lk/en/ad/03-bedroom-house-for-rent-in-anuradhapura-for-rent-anuradhapura-1",
+  "description": "ð¡ UPPER FLOOR FOR SALE\n\n03 Bedrooms\n01 Bathroom\nQuiet and peaceful neighborhood\n5 km from Anuradhapura New Bus Stand\nð Contact for more details.",
+  "contact": "AMS Adikari / 0777853772",
+  "props": {
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,400.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0f913eaaf2a7f0e65a4cf1": {
+  "key": "ikman:6b0f913eaaf2a7f0e65a4cf1",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For rent in mount lavinia",
+  "company": "M Cader Real Estate",
+  "category": "House",
+  "location": "Mount Lavinia, Colombo",
+  "price_text": "Rs 25,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-02 09:02",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-mount-lavinia-for-rent-colombo-2983",
+  "description": "One bedroom one bathroom \nUpstairs Unit \nNo parking \nFour months advance \nAgent fees half Months",
+  "contact": "cader / 0724967552",
+  "props": {
+   "Address": "Mount Lavinia ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "550.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 25000,
+  "price_max": 25000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0f8fc4f4f5adb4305a4d1d": {
+  "key": "ikman:6b0f8fc4f4f5adb4305a4d1d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Ground floor house/annex for rent in mount lavinia",
+  "company": "Flair Mount Property",
+  "category": "House",
+  "location": "Mount Lavinia, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-02 08:55",
+  "url": "https://ikman.lk/en/ad/ground-floor-house-annex-for-rent-in-mount-lavinia-for-rent-colombo",
+  "description": "GROUND FLOOR UNIT \n\n1 BEDROOM \n1 BATHROOM \nLIVING \nKITCHEN \nSEPARATE UTILITIES \nSEPARATE ENTRANCES \nBIKE PARKING ONLY ( small car can park outside on the road )\n24/7 CCTV CAMERA \nHIGHLY RESIDENTIAL AREA \nWALKING DISTANCE TO GALLE ROAD \n\nð´ HALF MONTH AGENT FEE WILL BE CHARGED \nð´ à¶¸à·à· à¶·à·à¶à¶ºà¶ à¶±à·à¶ºà·à¶¢à·à¶­ à¶à·à·à·à¶­à·à· à¶à¶º à¶à·à¶»à·\nð´ à®à®°à¯ à®®à®¾à®¤ à®®à¯à®à®µà®°à¯ à®à®à¯à®à®£à®®à¯ à®µà®à¯à®²à®¿à®à¯à®à®ªà¯à®ªà®à¯à®®à¯ \n\nð´ GENUINE BUYERS ONLY \n\nð´ PLZ CALL BETWEEN 8AM TO 6PM \n\nð« PETS R NOT ALLOWED \n\nð¨ THE OWNER LOOKING FOR A DECENT SMALL FAMILY ( MAX 3)\n\nð¯ 6 MONTHS ADVANCE FEE EXPECTED",
+  "contact": "Flairmount property / 0707944788",
+  "props": {
+   "Address": "Mount lavinia ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "600.0 sqft",
+   "Land size": "4.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0eea7cb66681aa7ae820c9": {
+  "key": "ikman:6b0eea7cb66681aa7ae820c9",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Elpitiya House For Rent",
+  "company": "",
+  "category": "House",
+  "location": "Elpitiya, Galle",
+  "price_text": "Rs 50,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-12-02 07:14",
+  "url": "https://ikman.lk/en/ad/elpitiya-house-for-rent-for-rent-galle",
+  "description": "à¶à¶½à·à¶´à·à¶§à·à¶º à¶±à¶à¶»à¶ºà· à¶´à·à¶¶à·à¶¯à· à¶¸à·à·à¶­à· à¶´à·à·à·à¶§à· à¶±à·à¶¯à¶± à¶à·à¶¸à¶» 4, à·à·à¶½à¶º, à¶à·à¶¸ à¶à·à¶¸à¶»à¶º à·à· à¶´à·à¶±à·à¶§à·âà¶»à·à¶º, à¶ºà·à¶¶à¶¯ à¶±à·à¶±à¶à·à¶¸à¶» 2, à·à·à·à¶ à¶±à·à¶±à¶à·à¶¸à¶»à¶º, à¶à¶»à·à¶¢à¶º à·à· à¶à·à·à·âà¶º à·à·à¶ºà¶½à·à¶¸ à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­ à¶±à·à·à·à·à¶º à·à·  à·à¶§ à¶­à·à¶´à·à¶´à¶ºà¶à·à¶±à· à·à¶¸à¶±à·à·à·à¶­ à¶´à·à¶½à· à·à· à·à·à¶±à¶­à· à¶¶à·à¶ à·à·à·à¶­ à¶´à¶»à·à¶ à·à· 45 à¶à¶©à¶¸ à¶¶à¶¯à· à¶¯à·à¶¸à¶§ à¶à¶­. à¶¢à¶±à¶´à·âà¶»à·à¶º à¶´à·à·à¶½à·, à¶»à¶¢à¶ºà· à¶»à·à·à¶½, à¶¶à·à· à¶±à·à·à¶­à·à¶¸à·à¶´à·à·, à·à·à¶´à·à¶»à· à·à·à·à¶³ à·à·à¶½à· à·à· à·à·âà¶ºà·à¶´à·à¶»à·à¶ à·à·à¶®à·à¶±, à¶¶à·à¶à¶à· à¶à¶¯à·à¶ºà¶§ à¶à¶­à· à¶à·à¶±à·à¶±à¶ºà· à¶´à·à·à·à¶§à· à¶­à·à¶¶à·.\n\nIn Elpitiya town in Pubudu Mawatha, 4 bed roomed house with a spacious living room, dining & pantry, 2 attached bathrooms, servantsâ bathroom, a garage and all the facilities for a comfortable living is for rent. This is on a 45 perch land with coconut and fruit trees and surrounded by boundary walls. The house is situated at walking distance to popular schools, base hospital, central bus stand, shops & supermarkets, banks etc.",
+  "contact": "HK / 0769100945",
+  "props": {
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "2,500.0 sqft",
+   "Land size": "45.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0f037ed3b9015d27f09bcf": {
+  "key": "ikman:6b0f037ed3b9015d27f09bcf",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rental In Kuliyapitiya",
+  "company": "",
+  "category": "House",
+  "location": "Kuliyapitiya, Kurunegala",
+  "price_text": "Rs 35,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-01 23:01",
+  "url": "https://ikman.lk/en/ad/rental-for-rent-kurunegala",
+  "description": "à¶à·à¶½à·à¶ºà·à¶´à·à¶§à·à¶º à¶´à·âà¶»à¶°à·à¶± à¶¶à·à· à¶±à·à·à¶­à·à¶¸à·à¶´à·à·à· à·à·à¶§ 400m à¶´à¶¸à¶« à¶¯à·à¶»à·à¶±à· à¶´à·à·à·à¶§à· à¶±à·à¶¯à¶± à¶à·à¶¸à¶»à¶ºà¶à·à¶±à·, à·à·à·à·à¶­à·à¶­ à¶à·à¶¸à¶»à¶ºà¶à·à¶±à·, à¶±à·à·à¶« à¶±à·à¶± à¶à·à¶¸à¶»à¶ºà¶à·à¶±à·  à·à· à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶ºà¶à·à¶±à· à·à¶¸à¶±à·à·à·à¶­ à¶±à·à·à¶± à¶±à·à·à·à¶à· à¶¶à¶¯à· à¶¯à·à¶¸à¶§ à¶à¶­.",
+  "contact": "Sunil Premasiri / 0779203880",
+  "props": {
+   "Address": "41/B, Spring Field , Galahitiyawa , Kuliyapitiya",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "0.0 sqft",
+   "Land size": "15.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0d1149f1f8506e62d303e8": {
+  "key": "ikman:6b0d1149f1f8506e62d303e8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Two Bedroom House For Rent In Kandy",
+  "company": "",
+  "category": "House",
+  "location": "Kandy City, Kandy",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-01 15:35",
+  "url": "https://ikman.lk/en/ad/two-bedroom-house-for-rent-in-kandy-for-rent-kandy",
+  "description": "Looking for a peaceful, comfortable home in a beautiful setting, with convenient access to Kandy? This cosy 2-bedroom residence is ideal for working professionals, couples or small families looking for privacy, comfort and a pleasant living environment.\n\nâ¨ Property Features & Amenities\n\n2 Comfortable Bedrooms\nMaster Bedroom with a Private Balcony and Beautiful Mountain View\nSeparate Pantry Area\nBathroom and Living Area\nSeparate Private Entrance\nDedicated Water and Electricity Meters (Separate Billing)\n1 Allocated Parking Space\nBeautiful Climate and Peaceful Surroundings\nLocated in a Safe and Friendly Neighbourhood\n\nð Convenient Location\n\nApproximately 15 minutes from Kandy\nClose to Dharmaraja College\nEasy access to Kandy and surrounding areas\n\nð° Monthly Rental: Rs. 40,000/-\n\nIdeal For:\nWorking professionals\nMarried couples\nSmall families\n\nA Few Conditions:\nNo pets allowed.\nWater and electricity charges are billed separately based on dedicated meters.\n\nð¿ Enjoy the comfort of a cosy home, refreshing mountain views and a peaceful neighborhood, while staying close to the city.\n\nð© Interested? Contact us today to arrange a viewing!",
+  "contact": "pasan / 0710514105",
+  "props": {
+   "Address": "47/5/B, Sirimalwatta, Gunnapana",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "600.0 sqft",
+   "Land size": "4.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0e760e5a7a69fad088c394": {
+  "key": "ikman:6b0e760e5a7a69fad088c394",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upper Floor Rent in kandana Kapuwatha",
+  "company": "Easy Homes Kandana",
+  "category": "House",
+  "location": "Kandana, Gampaha",
+  "price_text": "Rs 40,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-01 12:53",
+  "url": "https://ikman.lk/en/ad/upper-floor-rent-in-kandana-kapuwatha-for-rent-gampaha",
+  "description": "Upper Floor Rent in Kapuwatha kalaeliya wawala Church Road \nâªï¸ 02 bedrooms \nâªï¸ 01 bathrooms \nâªï¸ Living Dinnng pantry \nâªï¸ Fully Tiled floor with ceiling \nâªï¸ 40000 Per Month six months advance our agent fee half an months \nâ PARKING SPACES ONLY BIKE \nâ No PETS \nâ CUPLE OR 03 PERSON ONLY \nâªï¸ Inspection appointment before two hours Please.",
+  "contact": "Shehan Home Builders / 0772823606 / 0777142449",
+  "props": {
+   "Address": "Kapuwatha kalaeliya wawala Church Road ",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0e64e4a9c754264698b802": {
+  "key": "ikman:6b0e64e4a9c754264698b802",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Two story house for rent in homagama",
+  "company": "Hero Property Real Estate (Pvt) Ltd",
+  "category": "House",
+  "location": "Homagama, Colombo",
+  "price_text": "Rs 45,000 /month",
+  "beds": 3,
+  "baths": 3,
+  "posted": "2026-12-01 11:40",
+  "url": "https://ikman.lk/en/ad/two-story-house-for-rent-in-homagama-for-rent-colombo-11",
+  "description": "ð  _Two Storey House for Rent in Homagama - Govijanapada Road_\n\nTwo Storey House available for RENT in Govijanapada Road, Homagama.\n\n_Details:_\n- _Location:_ Govijanapada Road, Homagama\n- _Bedrooms:_ 3\n- _Bathrooms:_ 3\n\n_Facilities:_\n- Living Area\n- Kitchen\n\n_Location:_\n- 50m to Govijanapada Bus Road\n- 800m to Dolahena Junction\n- 5 Km to Homagama Town\n\n_Terms:_\n- _Rent:_ Rs. 45,000/- Per Month\n- _Key Money:_ 4 Months\n- _Agent Fee:_ Half Month Required\n\nð _For more details - Hero Property Real Estate Pvt Ltd_",
+  "contact": "Hero property Real Estate (pvt) ltd / 0714227627",
+  "props": {
+   "Address": "homagama govijanapada road ",
+   "Beds": "3",
+   "Baths": "3",
+   "House size": "1,200.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0bbd9718f16fba574ac222": {
+  "key": "ikman:6b0bbd9718f16fba574ac222",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent in Ja-ela",
+  "company": "Elite Home And Lands",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 60,000 /month",
+  "beds": 4,
+  "baths": 1,
+  "posted": "2026-12-04 17:04",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-ja-ela-for-rent-gampaha-917",
+  "description": "House for Rent in Kalaeliya Road, Kapuwatta, Ja-ela\n04 Bedrooms\n01 Bathroom\nLiving area\nKitchen\nFacing the Kalaeliya road\n600m to Kapuwatta\nMonthly rental - Rs. 60,000.00\n06 Months rental as an advance",
+  "contact": "Sidney Hettiarachchi / 0713028174",
+  "props": {
+   "Address": "Kalaeliya Road, Kapuwatta, Ja-ela",
+   "Beds": "4",
+   "Baths": "1",
+   "House size": "1,300.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0bbbd418f16fba574ac205": {
+  "key": "ikman:6b0bbbd418f16fba574ac205",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for rent in Ja-ela",
+  "company": "Elite Home And Lands",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 35,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-06 10:15",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-ja-ela-for-rent-gampaha-916",
+  "description": "House for rent in Ja-ela\n600m to Ja-ela Town\n02 Bedrooms\n01 bathroom\nKitchen\nLiving area\n*** For a period of 06 months only\nMonthly rental - Rs. 35,000.00\n04 months' rent as an advance",
+  "contact": "Sidney Hettiarachchi / 0713028174",
+  "props": {
+   "Address": "Close to Ja-Ela Town",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "8.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0dac8562b449c118ddd397": {
+  "key": "ikman:6b0dac8562b449c118ddd397",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Batticaloa â Near Mamangam Kovil",
+  "company": "",
+  "category": "House",
+  "location": "Batticaloa City, Batticaloa",
+  "price_text": "Rs 30,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-11-30 22:43",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-batticaloa-near-mamangam-kovil-for-rent-batticaloa",
+  "description": "A well-maintained, clean, and spacious house available for rent \n\nHouse Features:\n\n3 Spacious Bedrooms\n\n2 Bathrooms\n\nParking Area Available\n\nClean and Well-Maintained Property\n\nPeaceful and Decent Neighbourhood\n\n\n\nConvenient Location:\n\nOnly 100 metres to Mamangam Kovil\n\nJust 3 km to Batticaloa Town\n\nMonthly Rent: Rs. 30,000\n\nFor more details and inquiries, please contact:\n\nIdeal for families looking for a clean, comfortable, and peaceful place to live.",
+  "contact": "Harrishmen M / 0714496678 / 0773713460",
+  "props": {
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "2,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0d8f6ba794d4b0595a8117": {
+  "key": "ikman:6b0d8f6ba794d4b0595a8117",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Gelioya",
+  "company": "",
+  "category": "House",
+  "location": "Gelioya, Kandy",
+  "price_text": "Rs 30,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-12-02 19:12",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-gelioya-for-rent-kandy-19",
+  "description": "Two separate housing units with fully tiled floors, located directly opposite Gelioya Divisional Hospital, less than 1 km from Gelioya Town.\n\nUnit 1 â Rs. 30,000/month\n\n2 Bedrooms\n2 Bathrooms\nLiving Room\nKitchen\n\nUnit 2 â Rs. 25,000/month\n\n1 Master Bedroom with Attached Bathroom\n1 Additional Bathroom\nLiving Room\nKitchen\n\nLocation:\n\nOpposite Gelioya Divisional Hospital\nLess than 1 km to Gelioya Town\n\nRent is negotiable for both units. Both units can also be rented together at a negotiable combined price. Contact for more details or to arrange a viewing.",
+  "contact": "Akila Asansana Herath / 0718366027 / 0789315883 / 0710664935",
+  "props": {
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,100.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0d72b21e498ee96329424b": {
+  "key": "ikman:6b0d72b21e498ee96329424b",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Niwasak Kuliyata Deema In Dikwella",
+  "company": "",
+  "category": "House",
+  "location": "Dikwella, Matara",
+  "price_text": "Rs 30,000 /month",
+  "beds": 4,
+  "baths": 1,
+  "posted": "2026-11-30 18:33",
+  "url": "https://ikman.lk/en/ad/niwasak-kuliyata-deema-for-rent-matara",
+  "description": "à¶¯à·à¶à·à·à·à¶½à·à¶½ à¶±à¶à¶»à¶ºà¶§ à·à·à¶±à·à¶©à· 5à¶±à· ( à¶­à¶¸ à·à·à·à¶±à¶ºà¶à·à¶±à·) à¶±à¶½à¶¢à¶½à¶º, à¶½à·à¶ à¶¢à¶½à¶º, à·à·à·à·à¶·à·à·à·à¶ à·à·à¶­à¶º, à¶à¶»à¶à·à·à·à¶­ à¶à¶½à·à¶´à¶º, à·à·à¶¸à¶à·à¶¸à· à¶´à¶»à·à·à¶»à¶º, à¶´à¶½à¶­à·à¶»à· à·à¶»à·à¶, à·à·à¶©à· à¶à¶©à¶à¶© à·à·à·à¶­ à¶¸à·à¶¯à·à¶½,  (5 minutes for Dickwalla town, water facility, Natural Air, all fruits, Calm area, Top seciurity)",
+  "contact": "Chaminda Kolambage / 0773352101",
+  "props": {
+   "Address": "Wehalla,Dickwella",
+   "Beds": "4",
+   "Baths": "1",
+   "House size": "1,500.0 sqft",
+   "Land size": "200.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0d28208d410143546aa197": {
+  "key": "ikman:6b0d28208d410143546aa197",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Mount Lavinia",
+  "company": "",
+  "category": "House",
+  "location": "Mount Lavinia, Colombo",
+  "price_text": "Rs 50,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-11-30 13:17",
+  "url": "https://ikman.lk/en/ad/house-for-rent-for-rent-colombo-32935",
+  "description": "Living Room and bedroom with furniture, Kitchen with refrigerator, washroom and parking space, water and electricity with separate meters, 150m from Galle Road, suitable for a couple.",
+  "contact": "Chandana Mendis / 0714484775",
+  "props": {
+   "Address": "Sumanarama Road Mount Lavinia",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "550.0 sqft",
+   "Land size": "2.5 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0d1a981bf263518566edfb": {
+  "key": "ikman:6b0d1a981bf263518566edfb",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House With Land Or Only For Rent Lease In Bandaragama",
+  "company": "",
+  "category": "House",
+  "location": "Bandaragama, Kalutara",
+  "price_text": "Rs 45,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-11-30 12:35",
+  "url": "https://ikman.lk/en/ad/house-and-land-or-only-for-rent-lease-for-rent-kalutara",
+  "description": "Bandaragama -  Kesbewa main road facing house and land property. There are 3 km to Bandaragama town and 6 km to Kesbewa town. House has 4 rooms, one storage room,two living rooms, two kitchens, two bathrooms and one garage. With or without furiture, for rent or lease.\n\nà¶¶à¶«à·à¶©à·à¶»à¶à¶¸ - à¶à·à·à·à¶¶à·à· à¶´à·âà¶»à¶°à·à¶± à¶¸à·à¶»à·à¶à¶ºà¶§ à¶¸à·à·à·à¶«à¶½à· à¶´à·à·à·à¶§à· à¶±à·à·à·à¶à· à·à· à¶à¶©à¶¸à¶à·. à¶¶à¶«à·à¶©à·à¶»à¶à¶¸ à¶±à¶à¶»à¶ºà¶§ à¶à·à¶½à·à¶¸à·à¶§à¶»à· 3à¶à· à·à· à¶à·à·à·à¶¶à·à· à¶±à¶à¶»à¶ºà¶§ à¶à·à¶½à·à¶¸à·à¶§à¶»à· 6à¶à· à¶¯à·à¶»à·à¶±à· à¶´à·à·à·à¶§à· à¶à¶­. à¶±à·à·à· à¶­à·à· à¶à·à¶¸à¶» 4à¶à·, à¶à¶¶à¶©à· à¶à·à¶¸à¶»à¶ºà¶à·, à·à·à·à·à¶­à·à¶­ à¶à·à¶¸à¶» 2à¶à·, à¶¸à·à·à·à¶­à·à¶±à·à¶à·à·à¶½à· 2à¶à·, à¶±à·à¶± à¶à·à¶¸à¶» 2à¶à· à·à· à¶à¶»à·à¶¢à¶ºà¶à· à¶à¶­. à¶à·à· à¶·à·à¶«à·à¶© à·à·à·à¶­à· à·à· à¶»à·à·à¶­à·, à¶à·à¶½à·à¶ºà¶§ à·à· à¶¶à¶¯à·à¶¯à¶§ à¶½à¶¶à· à¶¯à·à¶¸à¶§ à¶à¶­.",
+  "contact": "vibhavi ranasinghe / 0714638856",
+  "props": {
+   "Address": "No: 232, Aluthgama, Bandaragama.",
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "2,800.0 sqft",
+   "Land size": "150.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0cf12bda4273b86d1aa9f9": {
+  "key": "ikman:6b0cf12bda4273b86d1aa9f9",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "UPSTAIR HOUSE FOR RENT IN KIRIBATHGODA THABILIGASMULLA",
+  "company": "Hero Property Real Estate (Pvt) Ltd",
+  "category": "House",
+  "location": "Kiribathgoda, Gampaha",
+  "price_text": "Rs 50,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-30 09:16",
+  "url": "https://ikman.lk/en/ad/upstair-house-for-rent-in-kiribathgoda-thabiligasmulla-for-rent-gampaha",
+  "description": "ð  _Upstairs House for Rent in Kiribathgoda - Thabiligasmulla_\n\nSpacious Upstairs House available for RENT in Thabiligasmulla Road, Kiribathgoda.\n\n_Details:_\n- _Location:_ Thabiligasmulla Road, Kiribathgoda\n- _Floor:_ Upstairs\n- _Land:_ 10 Perches\n- _Bedrooms:_ 2\n- _Bathrooms:_ 1\n\n_Facilities:_\n- Living Area | Pantry\n- Parking for 1 Vehicle\n\n_Location:_\n- 1 Km to Kiribathgoda Town\n- 600m to Kandy Road\n\n_Terms:_\n- _Rent:_ Rs. 50,000/- Per Month\n- _Key Money:_ 3 Months\n- _Agent Fee:_ Half Month Required\n\nð _For more details - Hero Property Real Estate Pvt Ltd_",
+  "contact": "Hero property Real Estate (pvt) ltd / 0770238164",
+  "props": {
+   "Address": "kiribathgoda thabiligasmulla",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0c19b0f61f548d74b2b71b": {
+  "key": "ikman:6b0c19b0f61f548d74b2b71b",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Two Story House For Rent In Ja Ela - Ekala Ja-Ela",
+  "company": "",
+  "category": "House",
+  "location": "Ja-Ela, Gampaha",
+  "price_text": "Rs 60,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-11-29 17:55",
+  "url": "https://ikman.lk/en/ad/two-story-house-for-rent-in-ja-ela-ekala-ja-ela-for-rent-gampaha",
+  "description": "Two Story House For Rent\n=====================\nðLocation : Makevita ( Ekala )\n\nð° Land Size :10 Perches\nð° Bedrooms : 04\nð° Bathroom : 02\nð° Open Kitchen \nð° Specious Living Area\nð°100m to  Ja ela Gampaha Main Road \nð° 06km to Gampaha \nð° 02km to Ekala Junction \nð° 04 km to Ja Ela Town\nð° Good Residential area with all Urban facilities \nð° Monthly Rent : 60000/=\nð° Required For 03 month Advance \nð° Parking Available For 02 Vehicle\n\n    âï¸ Call For More Details",
+  "contact": "Owner / 0779319694",
+  "props": {
+   "Address": "Gampaha Ja Ela Road,Makevita, Ekala",
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "1,650.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0c02c77f78c1c796c6cfb6": {
+  "key": "ikman:6b0c02c77f78c1c796c6cfb6",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Renovated 3 Bedroom House For Rent In Kalutara",
+  "company": "",
+  "category": "House",
+  "location": "Kalutara City, Kalutara",
+  "price_text": "Rs 30,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-12-01 08:16",
+  "url": "https://ikman.lk/en/ad/renovated-3-bedroom-house-for-rent-in-kalutara-for-rent-kalutara",
+  "description": "A newly renovated single-storey house is available for rent in a convenient and peaceful location in Maha Heenatiyangala, Kalutara.\n- 3 Spacious Bedrooms\n- 1 Kitchen\n- 1 Bathroom\n- 1 Spacious Living Area\n- 1 Garage \n- Only 1 km from Kalutara Town.\n- 1.5km to the Nagoda main hospital&#x20;\n- Approximately 1 km from leading schools:\n  - Holy Cross College\n  - Kalutara Vidyalaya\n  - Kalutara Balika Vidyalaya\n\nFor More Information & Inquiries: call",
+  "contact": "Pubudu Maddumage / 0714711724",
+  "props": {
+   "Address": "No: 1A, âPUBUDUâ, Maha Heenatiyangala, Kaluthara South.",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "11.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0beca4e1928a48a55a4667": {
+  "key": "ikman:6b0beca4e1928a48a55a4667",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Kaduwela Rent House",
+  "company": "",
+  "category": "House",
+  "location": "Kaduwela, Colombo",
+  "price_text": "Rs 30,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-07 16:24",
+  "url": "https://ikman.lk/en/ad/kaduwela-rent-house-for-rent-colombo-2",
+  "description": "House for Rent â Kaduwela, Nawagamuwa\nA cozy 1-bedroom house available for rent in Nawagamuwa, Kaduwela â ideal for a small couple.\nð 1 Bedroom\nð¿ 1 Bathroom\nð Space available for a small car \nð§ Separate Electricity & Water\nð« No Pets Allowed\nð Peaceful residential area\nð° Three months' advance required",
+  "contact": "Thisum / 0779615409",
+  "props": {
+   "Address": "247/f/ waikkyawatha road, pahala bomiriya, kaduwela. ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "1,100.0 sqft",
+   "Land size": "7.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0bb8df19805bc856806556": {
+  "key": "ikman:6b0bb8df19805bc856806556",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Short Term Rent Canterbury Residencies In Horana",
+  "company": "",
+  "category": "House",
+  "location": "Horana, Kalutara",
+  "price_text": "Rs 60,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-11-29 11:11",
+  "url": "https://ikman.lk/en/ad/house-for-short-term-rent-canterbury-residencies-for-rent-kalutara",
+  "description": "3BR House for short term rent - Canterbury Golf Residencies - Kahathuduwa  \n\nFeatures:\n- Unfurnished \n- 03 Air Conditioned Bedrooms\n- 02 Washrooms (01 washroom has hot water)\n- 01 Servants Bathroom\n- Laundry room \n- Storage room\n- Kitchen with 4 burner stove\n- Private parking\n- 24/7 security\n\nOther faculties within the resort\n- Swimming pool, gym, super market, salon, restaurant, laundry, play area, golf course, kindergarden. \n\nLocation Advantages:\n- 10 mins from Kahathuduwa highway\n\nRental Terms\n- Monthly Rent - 60,000 (Negotiable)\n- Security Deposit - 2 months\n- Rent Duration 4 months starting from December",
+  "contact": "M Jayasekera / 0775708836",
+  "props": {
+   "Address": "Horeseferry Lane",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,750.0 sqft",
+   "Land size": "7.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0b0c69b959ab953089ce0d": {
+  "key": "ikman:6b0b0c69b959ab953089ce0d",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Katunayake",
+  "company": "",
+  "category": "House",
+  "location": "Seeduwa, Gampaha",
+  "price_text": "Rs 45,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-28 22:52",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-katunayake-for-rent-gampaha-269",
+  "description": "First floor for rental of a two storied building  .Newly built with a spacious living room ,a kitchen with  pantry cupboards embedded ,attached bathroom ,two spacious rooms   and  a small   closed spacious area near the main entrance for use. Windows covered with curtains .If needed an outdoor toilet and a bathing area also exists with enough parking space .                                                  **LOCATED NEAR KATUNAYAKE INDUSTRIAL ZONE WITH 5-10 MINUTES AWAY FROM KATUNAYAKE EXPRESSWAY ,BUS STOP AND SEEDUWA RAILWAY STATION . EVERYTHING IS WITHIN THE REACH FROM SUPERMARKETS  TO MEDICAL FACILITIES.**                                                                                                                 **EVENTHOUGH NOT FULLY  FURNISHED ,IT IS SEMI FURNISHED WITH ENOUGH FURNITURE  AND KITCHEN EQUIPMENTS FOR DAY TO DAY USE ARE GIVEN SUCH AS ,A CUPBOARD ,A TABLE FOR WORK, RICE COOKER ,SMALL GAS STOVE, IRONING BOARD,SHOE RACK   ETC .**",
+  "contact": "SADANANDA ARIYASUMITHRA / 0767444661 / 0714416146",
+  "props": {
+   "Address": "175/10 , Ambagahawaththa Road ,Katunayake , Seeduwa",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,500.0 sqft",
+   "Land size": "6.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 45000,
+  "price_max": 45000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0afe48e76b55c0b50e91f4": {
+  "key": "ikman:6b0afe48e76b55c0b50e91f4",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "2 Bed Room House For Rent In Kamburugamuwa",
+  "company": "",
+  "category": "House",
+  "location": "Kamburugamuwa, Matara",
+  "price_text": "Rs 35,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-11-28 22:06",
+  "url": "https://ikman.lk/en/ad/2-bed-room-house-for-rent-in-kamburugamuwa-for-rent-matara-3",
+  "description": "We have a lovely 2 Bed room house available for rent\nâ¨ï¸Fearures\n- 2 spacious bed room\n- Comfortable living area\n- Open varrandha\n- Kitchen & Dinning room\n- Bath room & Toilet\n- Water stock tank on roof top\n- Secure & peacefull environment\n- walking distance to the Colombo - Matara main road\n- Suitable for small family or working professionals\n\nðLocation : Indrasara mawatha, Thalaramba\n\nð·Rent        : Rs 35,000.00\n\nðContact Tharindu\n\n Contact us to arrange viewing",
+  "contact": "Janaka Sampath / 0774329680",
+  "props": {
+   "Address": "Indrasara Mawatha, Thalaraba",
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,000.0 sqft",
+   "Land size": "20.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 35000,
+  "price_max": 35000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0af43d4c9ff1dc054f1e39": {
+  "key": "ikman:6b0af43d4c9ff1dc054f1e39",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à·à·à¶¸à·à¶à¶¸ à¶­à¶½à¶à¶½ à¶´à·à·à·à¶§à· à¶à¶à¶ à·à¶¸à·à¶´à·à¶»à·à¶« à¶±à·à·à·à¶à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­",
+  "company": "",
+  "category": "House",
+  "location": "Homagama, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 3,
+  "baths": 2,
+  "posted": "2026-11-29 12:36",
+  "url": "https://ikman.lk/en/ad/hoomaagm-tlgl-pihitti-ang-smpurnn-nivsk-kuliytt-diimtt-aet-for-rent-colombo",
+  "description": "à¶´à¶»à·à¶ à·à· 12 à¶ à¶à¶¯à·à¶à·, à·à¶»à·à¶ à¶à¶©à· 1,400 à¶­à¶±à· à¶¸à·à¶½à· à¶±à·à·à·à¶à·\nà¶à¶½à¶à¶à¶»à¶«à¶º à¶à¶½ à·à·à·à·à¶½ à¶¸à·à¶¯à·à¶½, à¶à·à¶»à·à¶©à¶±à· à¶§à·à¶´à·\nà¶±à·à·à·à· à·à¶§à· à·à¶¸à·à¶´à·à¶»à·à¶« à¶­à·à¶´à·à¶´à¶º à¶à¶¯à·à¶à¶» à¶à·à¶§à·à¶§à·à·  à¶ºà·à¶¯à· à¶à¶­\n\nà¶±à·à¶¯à¶± à¶à·à¶¸à¶» â 3\nà¶±à·à¶± à¶à·à¶¸à¶» (à¶à¶­à·à¶½à¶­) â 1\nà¶´à·à¶§à¶­ à¶§à·à¶ºà·à¶½à¶§à· - 1\nà·à·à·à·à¶­à·à¶­ à¶à·à¶¸à¶» à¶´à·âà¶»à¶¯à·à·à¶º (à·à·à¶¯à·à¶½à· à¶´à¶à¶à·à· à·à·à·à¶­à¶ºà·)\nà¶à·à¶¸ à¶à·à¶¸à¶»à¶º\nà¶´à·à¶±à·à¶§à·âà¶»à· à¶à¶¶à¶©à· à·à·à·à¶­ à¶´à·à¶±à·à¶§à·âà¶»à·à¶º\nà¶»à·à¶¯à· à·à·à¶¯à·à¶¸à· à¶ºà¶±à·à¶­à·âà¶» à¶à·à¶¸à¶» à¶´à·âà¶»à¶¯à·à·à¶º\n\nà¶à¶¯à·à¶»à·à¶´à· à·à·à¶»à·à¶±à·à¶©à· 1\nà·à·à·à¶± 1 à¶à· à¶±à·à·à·à¶­à·à·à·à¶º à·à·à¶à· à¶à¶»à·à¶¢à· à¶à¶© à¶à¶©\nà·à·à·à¶± 2 à¶à· à¶±à·à·à·à¶­à·à·à·à¶º à·à·à¶à· à¶´à·à¶§à¶­ à¶à¶© à¶à¶©\n \nà·à·à¶¯à·à¶½à·à¶º, à¶¢à¶½à·à¶¸à·à¶´à·à¶¯à¶± à¶¸à¶«à·à¶©à¶½à¶ºà· à¶±à¶½à¶¢à¶½à¶º (à¶½à·. 500 à¶¢à¶½ à¶§à·à¶à¶à·à¶º), à¶§à·à¶½à·à¶à·à¶¸à· à¶¯à·à¶»à¶à¶®à¶± à·à· SLT à·à¶ºà·à¶¶à¶»à· à¶à¶±à·à¶­à¶»à·à¶¢à·à¶½ à·à¶¸à·à¶¶à¶±à·à¶°à¶­à·à·à¶º \nà·à·à¶±à·à·à· à·à·à¶½ / à·à·à·à·à¶½à·à¶¸ à·à·à·à¶­à¶ºà·, à¶à·à¶»à·à¶½à· à·à· à¶à¶»à·à¶§à¶±à· à¶ºà·à¶¯à· à¶¢à¶±à·à¶½ \n\nà¶à·à¶§à·à¶§à·à· - à¶¸à·à¶»à¶à·à·à·à¶± (129) à¶´à·à¶»à¶§ à¶¸à·. 100, à¶­à¶½à¶à¶½ à·à¶±à·à¶¯à·à¶ºà¶§ à¶¸à·. 450\nNSBM à·à¶»à·à¶­ à·à¶»à·à·à·à¶º / à¶¸à·à·à¶±à·à¶¯ à¶»à·à¶¢à¶´à¶à·âà· à·à·à¶¯à·âà¶ºà·à¶½à¶º à¶§  à¶à·.à¶¸à· 5 à¶à·\nà·à·à¶¸à·à¶à¶¸ à¶±à¶à¶»à¶ºà¶§ à¶à·.à¶¸à· 8.4 à¶à·, à¶¸à·à¶»à¶à·à·à·à¶± à¶±à¶à¶»à¶ºà¶§ à¶à·.à¶¸à· 2.9 à¶à·\nà¶à¶°à·à·à·à¶à· à¶¸à·à¶»à·à¶ à¶´à·à·à·à·à·à¶¸à¶§ à¶à·.à¶¸à· 8.5 à¶à·\nà¶à·à· à¶±à·à·à·à·à·à¶ à¶´à·âà¶»à¶¯à·à·à¶ºà¶à·.\n\nà¶¸à·à·à·à¶ à¶à·à¶½à·à¶º : 60,000 à¶à·.\nà¶­à·à¶±à·à¶´à¶­à· à¶¸à·à¶¯à¶½: à¶¸à·à· 3 à¶ºà·",
+  "contact": "K Aruna Kumara / 0773385040",
+  "props": {
+   "Address": "19/H, à·à¶ºà·à·à· à¶´à·à¶»à·à¶à·, à¶´à·à¶§à·à¶´à¶± à¶´à·à¶», à¶­à¶½à¶à¶½, à·à·à¶¸à·à¶à¶¸",
+   "Beds": "3",
+   "Baths": "2",
+   "House size": "1,400.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0ab8db4079b2c7b7ff3742": {
+  "key": "ikman:6b0ab8db4079b2c7b7ff3742",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent in Kiribathgoda",
+  "company": "",
+  "category": "House",
+  "location": "Kurunegala City, Kurunegala",
+  "price_text": "Rs 48,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-01 19:03",
+  "url": "https://ikman.lk/en/ad/house-for-rent-in-kiribathgoda-for-rent-kurunegala-1",
+  "description": "Downstair of a 2 story house.1 master bedroom with medium size Room with living area and kitchen.1 Bathroom and seperate entrance.fully tiled and parking available for 2 vehicles.5 minutes for each kiribathgoda and kelaniya.\n\n\nLocation -just 300 meters away from Royal Grand paradise Hotel Galedanda.",
+  "contact": "s.s.p .silva / 0701350901 / 0778733037",
+  "props": {
+   "Address": "219/C/Galedanda,Gonawala,Kelaniya",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,000.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 48000,
+  "price_max": 48000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b09145f58771c4192ddcd86": {
+  "key": "ikman:6b09145f58771c4192ddcd86",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent Athururgiriya",
+  "company": "",
+  "category": "House",
+  "location": "Athurugiriya, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-28 16:52",
+  "url": "https://ikman.lk/en/ad/house-for-rent-athururgiriya-for-rent-colombo",
+  "description": "* à¶¸à·à·à·à¶ à¶à·à·à·à¶º - à¶»à·.60,000\n* à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½ - 5 months\n* parking à¶à¶­.\n* à¶¢à¶½ à·à·à¶¯à·à¶½à· à¶´à·à·à·à¶à¶¸à· à¶à¶­.\n* à¶à¶©à·à·à·à¶½ à¶±à¶à¶»à¶ºà¶§ 7km\n* Milenium City 500m\n* à¶à¶­à·à¶»à·à¶à·à¶»à·à¶º à¶±à¶à¶»à¶ºà¶§ 1km\n* à¶à¶­à·à¶»à·à¶à·à¶»à·à¶º à¶à¶°à·à·à·à¶à· à¶¸à·à¶»à·à¶ à¶´à·à·à·à·à·à¶¸à¶§ 1.5km",
+  "contact": "Asela / 0758983746",
+  "props": {
+   "Address": "156, oruwala, Athururgiriya",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "700.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6afbee62fb0588d527255bd8": {
+  "key": "ikman:6afbee62fb0588d527255bd8",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "4BR House Rent In Katugastota",
+  "company": "",
+  "category": "House",
+  "location": "Katugastota, Kandy",
+  "price_text": "Rs 60,000 /month",
+  "beds": 4,
+  "baths": 1,
+  "posted": "2026-12-02 14:31",
+  "url": "https://ikman.lk/en/ad/4br-house-rent-in-katugastota-for-rent-kandy-1",
+  "description": "HOUSE FOR RENT â 1 KM FROM KATUGASTOTA TOWN\n\nð¡ Beautiful Single-Storey House in a Peaceful Environment!\n\nA spacious and comfortable family home located just 1 km from Katugastota Town, in a friendly and peaceful neighbourhood.\n\nProperty Features:\n\n* 4 Spacious Bedrooms\n* Bathroom with hot water\n* Spacious Living and Dining Area\n* Ample Vehicle Parking Space\n* Friendly and Good Neighbourhood\n* Very Peaceful Environment\n\nContract Period - 1 Year\nAdvance payment - 3 months' Rent\n\n\nPerfect for couples looking for a relaxing and comfortable living environment.\n \n\nð Whatssap Only",
+  "contact": "Dilshan / 0770536037",
+  "props": {
+   "Address": "Katugastota",
+   "Beds": "4",
+   "Baths": "1",
+   "House size": "1,300.0 sqft",
+   "Land size": "11.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a90450cf34f68b1e932f6": {
+  "key": "ikman:6b0a90450cf34f68b1e932f6",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House for Rent (upper Floor) | Payagala",
+  "company": "",
+  "category": "House",
+  "location": "Kalutara City, Kalutara",
+  "price_text": "Rs 30,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-28 14:38",
+  "url": "https://ikman.lk/en/ad/house-for-rent-upper-floor-payagala-for-rent-kalutara",
+  "description": "Walking distance to Galle Road\nClose proximity to Railway Station\nNear by Cargills\n2Bed room\nKitchen \nLiving room \nBalcony \nVehicle Parking\nPartially furnished \nLooking for family \nContact for more infor",
+  "contact": "Pemal Daksith / 0764400139",
+  "props": {
+   "Address": "Galle Road, Payagala",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,500.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 30000,
+  "price_max": 30000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a944331d5e2d359e93336": {
+  "key": "ikman:6b0a944331d5e2d359e93336",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Upper-Floor House For Rent â Meegoda, Udagewatta Road",
+  "company": "",
+  "category": "House",
+  "location": "Meegoda, Colombo",
+  "price_text": "Rs 42,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-11-28 14:26",
+  "url": "https://ikman.lk/en/ad/upper-floor-house-for-rent-meegoda-udagewatta-road-for-rent-colombo-1",
+  "description": "ð  Upper-Floor House for Rent â Meegoda, Udagewatta Road\n\nA spacious and well-maintained upper-floor house is available for rent in a peaceful and convenient residential area.\n\nð¡ Property Details\nðï¸ 3 Bedrooms\nðï¸ Spacious Living Room\nð½ï¸ Dining Room\nð³ Kitchen\nð¿ 1 Bathroom\nð¿ Balcony\nâ¡ Separate Electricity Meter\nð  Separate upper-floor residence\nð 125 Bus Route â 300 m\nð Railway Station â 1 km\nConvenient access to public transportation and nearby facilities.\n\nð° Monthly Rent: Rs. 42,000\nð Key Money: 3 months\nð« No Brokers / Directly from Owner\n\nð Contact for more details and to arrange a viewing.\n\nIdeal for a family looking for a spacious home in a convenient location.",
+  "contact": "Sarindu Perera / 0777255806 / 0755894384",
+  "props": {
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,200.0 sqft",
+   "Land size": "20.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 42000,
+  "price_max": 42000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a7e677f37c3e3c56872da": {
+  "key": "ikman:6b0a7e677f37c3e3c56872da",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "2nd floor 1BR house for rent in dehiwala sudarma mawata off kawdana",
+  "company": "Mohammed Rizmi",
+  "category": "House",
+  "location": "Dehiwala, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-11-28 12:41",
+  "url": "https://ikman.lk/en/ad/2nd-floor-1br-house-for-rent-in-dehiwala-sudarma-mawata-off-kawdana-for-rent-colombo",
+  "description": "No electricity bill fully free electric city \n1 bedroom \n1 bathroom \nHall \nKitchen with pantry \nFully tiled \nSecond floor \nLarge balcony \nParking only for bike \n6 month advance AGENT FEE HALF MONTH this house is suitable for Muslim couple only",
+  "contact": "mohamad rizmy / 0772549994 / 0718677333",
+  "props": {
+   "Address": "sudarma mawata off kawdana dehiwala ",
+   "Beds": "1",
+   "Baths": "1",
+   "House size": "800.0 sqft",
+   "Land size": "7.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a6cd541875b3eebdc1e51": {
+  "key": "ikman:6b0a6cd541875b3eebdc1e51",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "single story house for rent",
+  "company": "D S Property",
+  "category": "House",
+  "location": "Athurugiriya, Colombo",
+  "price_text": "Rs 60,000 /month",
+  "beds": 2,
+  "baths": 2,
+  "posted": "2026-11-28 11:25",
+  "url": "https://ikman.lk/en/ad/single-story-house-for-rent-for-rent-colombo-380",
+  "description": "ð¡ Single Storey House for Rent - Kahatuduwa\nD S Property\n\nð Location: Kahatuduwa\n\nð¡ House Details:\n- Bedrooms: 2\n- Bathrooms: 2\n- Living Room\n- Kitchen + Dining + Pantry\n\nð° Rent Details:\n- Monthly Rent: Rs. 60,000/= (Negotiable)\n- Advance: 6 Months Advance - FIXED (Not Negotiable)\n- Brokerage: Half Month\n\nð Call for Viewing:\nD S Property - 0756 816 256",
+  "contact": "disanayaka / 0756816256 / 0758816256 / 0717716256",
+  "props": {
+   "Address": "athurugiriya ",
+   "Beds": "2",
+   "Baths": "2",
+   "House size": "1,200.0 sqft",
+   "Land size": "10.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 60000,
+  "price_max": 60000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a596fcc21f46d764a7f5c": {
+  "key": "ikman:6b0a596fcc21f46d764a7f5c",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "House For Rent In Kalutara",
+  "company": "",
+  "category": "House",
+  "location": "Kalutara City, Kalutara",
+  "price_text": "Rs 40,000 /month",
+  "beds": 4,
+  "baths": 2,
+  "posted": "2026-11-28 10:07",
+  "url": "https://ikman.lk/en/ad/house-for-rent-for-rent-kalutara-2364",
+  "description": "5km Nagoda Hospital \n2.5 km to Highway Exchange \n10km to Kalutara town",
+  "contact": "Lakmal / 0755841301",
+  "props": {
+   "Address": "Dodangoda, Kalutara",
+   "Beds": "4",
+   "Baths": "2",
+   "House size": "1,950.0 sqft",
+   "Land size": "36.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 40000,
+  "price_max": 40000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a4d08f0fdb5d461216600": {
+  "key": "ikman:6b0a4d08f0fdb5d461216600",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Single House Piliyandala Kahatuduwa",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Piliyandala, Colombo",
+  "price_text": "Rs 55,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-11-28 09:09",
+  "url": "https://ikman.lk/en/ad/single-house-piliyandala-kahatuduwa-for-rent-colombo",
+  "description": "Half Month Broker Fess Aply \n\nNo Brokers",
+  "contact": "Abdul Rahuman / 0788887552 / 0777787552",
+  "props": {
+   "Address": "Piliyandala Kahatuduwa",
+   "Beds": "2",
+   "Baths": "1",
+   "House size": "1,350.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 55000,
+  "price_max": 55000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0a486b1be2961cfc36ad55": {
+  "key": "ikman:6b0a486b1be2961cfc36ad55",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Red Floor Single House Makola In Kiribathgoda",
+  "company": "Daraa Salam Properties",
+  "category": "House",
+  "location": "Kiribathgoda, Gampaha",
+  "price_text": "Rs 50,000 /month",
+  "beds": 3,
+  "baths": 1,
+  "posted": "2026-11-28 08:50",
+  "url": "https://ikman.lk/en/ad/red-floor-single-house-makola-in-kiribathgoda-for-rent-gampaha",
+  "description": "Half Month Broker Fess Aply \n\nNo Brokers",
+  "contact": "Abdul Rahuman / 0777787552 / 0788887552",
+  "props": {
+   "Address": "kiribathgoda Makola ",
+   "Beds": "3",
+   "Baths": "1",
+   "House size": "1,850.0 sqft",
+   "Land size": "12.0 perches"
+  },
+  "details_fetched": true,
+  "searched_area": "Pannipitiya",
+  "price_min": 50000,
+  "price_max": 50000,
+  "group": "houses",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b1769b93ecf5b7e6adc6a90": {
+  "key": "ikman:6b1769b93ecf5b7e6adc6a90",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶±à·à·à·à· à¶à·à¶¸à¶»à¶ºà¶à· à·à·à·à·âà¶ºà·à·à¶±à·à¶§ à¶´à¶¸à¶«à·. (Sharing room for 03 girl students)",
+  "company": "Rohitha Perera Real Estate",
+  "category": "Room / Annex",
+  "location": "Maharagama, Colombo",
+  "price_text": "Rs 20,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-08 07:57",
+  "url": "https://ikman.lk/en/ad/nivsee-kaamryk-shissyaavntt-pmnnii-sharing-room-for-03-girl-students-for-rent-colombo",
+  "description": "1.\tà¶±à·à·à·à·  à¶à·à¶¸à¶»à¶ºà¶à·  à·à·à·à·âà¶ºà·à·à¶±à·à¶§ à¶´à¶¸à¶«à·. \n2.\tà¶à¶»à·à¶«à·à¶à¶»  à¶¸à·à¶¸ à¶¯à·à¶±à·à·à·à¶¸ à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à· à¶à·à¶ºà·à· à¶¶à¶½à· à¶à¶¶à¶§ à·à·à¶¯à·à·à· à·à·à¶®à·à¶±à¶ºà¶à· à¶±à¶¸à· à¶´à¶¸à¶«à¶à· à·à·à¶©à·à¶¯à·à¶» à·à·à·à·à¶­à¶» à¶½à¶¶à· à¶à·à¶±à·à¶¸à¶§ à¶à¶¸à¶­à·à¶¸à· à¶½à¶¶à·à¶à¶±à·à¶± \n\n3.\tà¶¯à·à¶±à·à·à·à¶¸ à·à¶¸à·à¶´à·à¶»à·à¶«à¶ºà·à¶±à· à¶à·à¶ºà·à·à¶¸à·à¶±à· à¶­à·à¶»à· à¶à¶¸à¶­à·à¶¸à· à¶½à¶¶à·à¶±à·à¶à·à¶±à·à¶¸à¶§  à¶à·à¶»à·à¶±à·à¶ à·à¶±à·à¶± à¶à¶¯à·à·à¶« 8à¶­à· à¶»à·à¶­à·âà¶»à· 8 à¶­à· à¶à¶­à¶» à¶¯à· à¶à¶­à·  ....443458 à¶à¶à¶à¶ºà¶§ à·à¶§à·à·à·à¶à¶´à· à¶à¶¸à¶­à·à¶¸à· à¶½à¶¶à·à¶à¶±à·à¶± . \n\n4.\tà¶­à¶§à·à¶§à· 3 à¶à·à·à· à¶±à·à·à·à·  à¶´à¶½à¶¸à·   à¶¸à·à¶½à·  à·à·à·à·âà¶ºà·à·à¶±à· à¶±à· 3 à¶¯à·à¶±à·à¶à·à¶§ à¶à·à·à¶» à¶´à·à¶± à·à¶¸à¶   / à¶à·à·à¶» à¶´à·à¶± à¶±à·à¶­à·à· à¶à·à¶¸à¶»à¶ºà¶ à¶±à·à·à¶­à·à¶±à· à¶´à·à·à·à¶à¶¸à· à¶¯à·à¶¸à¶§ à¶à¶­ . \n\n5.\tà¶¸à·à¶¸ à¶à·à¶¸à¶»à¶º à¶à¶à·à¶±à·à¶¸ à¶½à¶¶à¶± à·à·à¶¯à¶à¶­à· à·à·à¶±à·à¶­ à·à·à·à·âà¶ºà·à·à¶±à· à¶±à· 3 à¶¯à·à¶±à·à¶à·à¶§ / à¶¯à·à·à¶»à·à¶±à·à¶§ à·à¶±à·à¶§  à¶´à¶¸à¶±à¶à· à·à¶±  à¶à¶­à¶» à¶à¶­à·à¶¸à¶­à· à¶à¶»à¶à·à·à·à¶­à¶º.\n6.\tà¶±à·à·à¶± à¶´à¶±à·à¶±à¶ºà· à¶à·à¶¸à¶»à¶º à¶­à·à¶½ à¶à¶³à¶±à· Double Bed à¶à¶à¶à· à·à· Single Bed à¶à¶à¶à· , à¶à¶½à·à¶¸à·à¶»à·à¶º ,à¶½à·à¶ºà¶± à¶¸à·à·à¶º, Dressing Table Towel Rack, Ironing Table,  Attached Bathroom   ,à¶à¶¯à· à·à·à¶ºà¶½à· à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­à¶ºà·.  à¶¸à·à·à· à¶à¶­à· à·à·à¶ºà·à· à¶´à·à·à·à¶à¶¸à· à¶½à¶¶à·à¶¯à·à¶± à¶à¶­à¶» à¶à¶à· à¶à¶ºà·à¶à·à¶à·à¶±à· à¶¸à·à· 02 à¶ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸à· à¶¸à·à¶¯à¶½à¶à· à¶à·à·à·âà¶º à·à·.\n\n\n \n\n1.\tà¶à¶à¶à·à¶¸à·à¶´à·à¶»à·à¶± à·à· à¶´à¶½à¶¸à· à¶¸à·à¶½à· à¶´à¶½à¶¸à· à¶à·à¶¸à¶»à¶º à¶à¶©à· 10X12 à¶à·  à¶­à·à¶±à·à·à·à¶½à¶¸ à¶à·à·à¶» à¶´à·à¶±  à·à¶¸à¶ à¶à·à¶¸à¶»à¶º à¶½à¶¶à· à¶à¶­ à·à·à¶à· à¶à¶­à¶» à¶à¶à· à¶à¶ºà·à¶à·à¶§ à¶¸à·à¶à¶§ à¶»à·à¶´à·à¶ºà¶½à· 45000/=à¶à·\n2.\t à¶à¶¸  à¶à·à¶¸à¶»à¶º à¶´à¶¸à¶«à¶à· à¶à·à·à¶» à¶´à·à¶± à¶±à·à¶­à·à· à¶½à¶¶à·à¶à·à¶±à·à¶¸à¶§ à¶±à¶¸à· à·à¶­à·à¶» à·à·à¶¯à·à¶½à· à¶¶à·à¶½à· à·à¶¸à¶ à¶à¶à· à¶à¶ºà·à¶à·à¶§ à¶¸à·à¶à¶§ à¶»à·à¶´à· 20000/=à¶à·\n3.\tà¶à¶¸  à¶à·à¶¸à¶»à¶º à¶­à¶±à·à· à¶à¶à· à¶à¶ºà·à¶à·à¶§ à¶´à¶¸à¶±à¶à· à¶½à¶¶à·à¶à¶±à·à¶±à· à¶±à¶¸à· à¶à·à·à¶» à¶´à·à¶±  à·à¶¸à¶ à¶´à¶¸à¶«à¶à· à¶½à¶¶à· à¶à¶­ à·à·à¶à· à¶à¶­à¶» à¶à¶à¶à·à¶¸à·à¶´à·à¶»à·à¶± à¶à·à¶¸à¶»à¶º  à¶¸à·à¶à¶§ à¶»à·à¶´à·à¶ºà¶½à· 55000/=à¶à·\n\nâ¢\tà¶à·à¶¸à¶»à¶º à¶­à·à¶½  à¶à·à·à¶¸à· à¶´à·à·à·à¶¸à· à¶à¶½ à¶±à·à·à·à¶.à¶à·à·à·âà¶º à¶±à¶¸à· à¶´à·à¶­ à¶¸à·à¶½à¶ºà¶§ à¶´à·à¶¸à·à¶± à¶à·à·à¶¸à· à¶´à·à·à·à¶¸à· à¶à¶½ à·à·à¶\nâ¢\tà¶´à·à¶§à¶­à·à¶±à·  à¶à¶­à·à¶½à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à· à¶±à·à¶¸à·à¶­ à¶­à¶¸ à¶±à·à·à·à· à¶¸à·à¶±à· à¶¸ à·à·à¶§à·à¶º à·à·à¶à· à¶à¶»à¶à·à·à·à¶à·à¶»à· à¶±à·à·à·à¶à· .\nâ¢\tà¶à·à·à¶¹ à¶¸à·à¶»à¶à¶¸ à·à¶ºà·à¶½à·à·à¶½à· à¶´à·à¶»à· à·à·à¶§  à¶´à·à·à·à¶ºà¶±à·à¶¯à¶½ à¶´à·âà¶»à¶°à·à¶± à¶´à·à¶»à· à¶à¶»à·à·à·à¶½ à·à·âà¶»à· à·à·à¶¢à¶º à¶¸à·à·à¶­à¶§ , à¶±à·à·à·à¶§  à¶à·à¶½à·à¶¸à·à¶§à¶»à· à¶­à·à¶±à¶à·. \nâ¢\tà¶¸à·à¶»à¶à¶¸ à·à¶ºà·à¶½à·à·à¶½à· à¶´à·à¶»à· à·à·à¶§ à¶±à·à·à·à¶§ à¶¶à·à·à¶à·à·à·à¶­à·à· à¶»à·à¶´à· 35à¶à· . à¶à¶¯à·à·à¶± à¶´à·à· à·à·à¶§ à¶»à·à¶­à·âà¶»à· à¶¯à·à¶º à¶¯à¶à·à·à· à¶¸ à¶¶à·à· à¶à¶¸à¶±à·à¶à¶¸à¶±à¶º à·à·à¶¯à·à·à·à¶ºà·.\n\nâ¢\tà¶¸à·à¶»à¶à¶¸ à·à¶ºà·à¶½à·à·à¶½à· à¶´à·à¶»à· à·à·à¶§ à¶±à·à·à·à¶§ à¶­à·âà¶»à·à·à·à¶½à¶»à¶ºà¶§ à¶»à·à¶´à· 280 /à¶à·    à¶±à·à·à·à· à·à·à¶§ à¶´à·âà¶»à¶°à·à¶± à¶´à·à¶»à¶§ à¶¯à·à¶»  à¶¸à·à¶§à¶»à· à¶­à·à·à¶à· .\n\nâ¢\tà¶±à·à·à·à· à·à·à¶§à¶¸ à¶à·à·à¶¹à¶§ à¶à·.à¶¸à· 17 à¶à·. à¶¸à·à¶»à¶¸ à·à·à¶§ à·à¶ºà·à¶½à·à·à¶½à· à¶´à·à¶»à· à·à·à¶§  138,122,125. à¶à¶¯à· à·à·à¶ºà·à¶±à· à¶¶à·à· à¶´à·à·à·à¶à¶¸à· à·à· à¶à¶¯à·à·à¶±à¶§ 112 à¶à·à¶½à·à¶´à·à¶» à·à¶»à·à· à¶à·à·à¶à¶§ à¶¶à·à·à¶»à¶® à¶à¶­\n\nâ¢\tà·à¶­à·à¶ºà· à¶¯à·à¶±à·à¶½ à¶ºà¶¸à· à¶±à·à¶ºà¶¸à·à¶­ à·à·à¶½à·à·à¶±à· à¶­à·à¶½ à¶à¶¯à·à·à¶±à¶§ à¶±à·à·à· à¶½à¶ à·à·à¶§ à¶à·à·à¶¹à¶§ à¶­à¶±à· à¶¶à·à¶ºà·à¶±à· à¶ºà· à·à·à¶ à·à· NSBM à·à·à·à·à· à·à·à¶¯à·âà¶ºà·à¶½à¶ºà¶§à¶¯ à¶´à·âà¶»à·à·à·à¶± à¶´à·à·à·à¶à¶¸à· à¶à¶­\n\nâ¢\tà¶à·à·à¶¹ à¶à¶±à·à¶¸ à¶´à·à·à¶½à¶à¶§ à¶´à·à¶¯à·à¶à¶½à·à¶ à¶´à·âà¶»à·à·à·à¶± à¶´à·à·à·à¶à¶¸à· à¶±à·à·à· à·à¶à·à¶±à·à¶¸ à¶à¶­ .\n\nâ¢\tà¶¸à·à¶»à¶à¶¸ à¶±à¶à¶» à¶¸à¶°à·âà¶ºà¶ºà· à·à·à¶§ à¶à·à·à¶¹ à¶à¶±à·à¶¸ à¶´à·à·à¶½à¶à¶§ à¶½à¶à¶à¶¸ à¶´à·à·à·à¶½à· à¶¶à·à·à¶»à¶® à¶´à·à·à·à¶à¶¸à·à¶¯ à¶à¶­.\n\nâ¢\tà¶±à·à·à·à· à·à·à¶ºà¶½à· à¶´à·à·à·à¶à¶¸à· à·à·à·à¶­à¶ºà· à¶à¶­à· à¶±à·à·à¶¬ à¶±à·à·à·à¶à¶½à¶à¶ à¶½à¶¸à·à¶±à·à¶§ à¶´à·à¶©à¶¸à· à¶à¶§à¶ºà·à¶­à· à·à¶¯à·à· à¶¶à·à¶°à· à¶±à·à¶­à· à¶±à·à·à·à¶à·.\n\nâ¢\tà¶±à·à·à·à· à·à·à¶§à·à¶±à·à¶ºà· à¶¸à· à¶´à·à¶ºà· à·à· à¶´à·à·à·à¶à¶­à·  à¶à¶ºà¶­à¶±à¶ºà¶  à¶¸à·à¶½à·âà¶º à·à·à¶°à·à¶ºà¶  à¶»à·à¶à·à¶ºà·à·à¶ à¶±à·à¶ºà·à¶­à· à·à·à¶©à·à¶¯à·à¶» à·à·à·à·à·à·à·à¶¯à·âà¶ºà·à¶½ à¶à¶°à·âà¶ºà·à¶´à¶±à¶º à·à¶¯à·à¶»à¶± à¶¯à·à¶ºà¶«à·à¶º à¶´à¶¸à¶«à·..  \n\nâ¢\tà·à·à·à·âà¶ºà·à·à¶±à· à¶à¶»à·à¶±à·à¶à¶» à¶¯à·à¶¸à·à·à¶´à·à¶ºà¶±à· à·à¶¸à¶ à¶´à·à¶¸à·à¶±à·à¶±à·à¶±. à¶´à·à·à·à¶¯à·à¶½à· à¶à¶±à¶±à·âà¶ºà¶­à·à·à¶º à¶à¶¯à·à¶»à·à¶´à¶­à· à¶à¶»à¶±à·à¶±.",
+  "contact": "ROHITHA PERERA REAL ESTATE / 0771443458",
+  "props": {
+   "Property type": "Other",
+   "Features": "Upper",
+   "Address": "Maharagama Arrawwala Sri wijaya Mawatha",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Maharagama",
+  "price_min": 20000,
+  "price_max": 20000,
+  "group": "rooms",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b173ac92799e5dd025f5d1e": {
+  "key": "ikman:6b173ac92799e5dd025f5d1e",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Room For Rent In Karapitiya, Galle",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Karapitiya, Galle",
+  "price_text": "Rs 15,000 /month",
+  "beds": 2,
+  "baths": 1,
+  "posted": "2026-12-08 04:34",
+  "url": "https://ikman.lk/en/ad/room-for-rent-in-karapitiya-galle-for-rent-galle",
+  "description": "Single or sharing rooms available - Contact for relevant price.\nAttached bathroom  \nLocated in a calm and peaceful area  \nCCTV surveillance for safety  \nJust 1 km from Karapitiya General Hospital and Ruhunu Hospital  \n2 minutes to Queensbury Hospital  \n3-minute walk to Galle International School  \nWalking distance to leading supermarkets (Cargills, Keells, Wijitha, etc.)  \n5 km from Galle town  \nEasy access to major bus routes (Karapitiya, Baddegama, etc.)",
+  "contact": "Mark Hutchinson / 0777425836 / 0778166844",
+  "props": {
+   "Property type": "Other",
+   "Beds": "2",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 15000,
+  "price_max": 15000,
+  "group": "rooms",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b16e24436f278f1be283d21": {
+  "key": "ikman:6b16e24436f278f1be283d21",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "à¶¸à·à¶½à¶¹à· à¶à·à¶¸à¶» à·à· à¶à¶±à·à¶à·à·à· à¶à·à¶½à·à¶ºà¶§ à¶­à·à¶¶à·.(à¶±à¶à¶»à¶ºà¶§ à¶à¶­à· à¶à·à¶±à·à¶±à·, à¶à¶»à¶à·à·à·à¶­)",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Malabe, Colombo",
+  "price_text": "Rs 16,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-07 22:17",
+  "url": "https://ikman.lk/en/ad/maalmbee-kaamr-sh-aeneks-kuliytt-tibeengrytt-itaa-aasnnv-aarkssit-for-rent-colombo",
+  "description": "Looking for a quiet place to live in Malabe town?\n\nð¡ à¶¸à·à¶½à¶¶à· à¶±à¶à¶»à¶ºà¶§ à·à¶à·à¶±à·, à¶±à·à·à·à¶à¶½à¶à¶ à¶­à·à¶±à¶ à¶±à·à·à¶­à·à¶±à· à·à·à¶ºà¶±à·à·à¶¯?\n\nà¶¸à·à¶½à¶¶à· à¶±à¶à¶»à¶ºà¶§ à¶¸à·à¶§à¶»à· 500à¶ºà· â¢ à¶¶à·à· à¶±à·à·à¶­à·à¶¸à·à¶´à·à·à¶§ à¶¸à·à¶§à¶»à· 750à¶ºà·\nð à·à·à·à·à·à·à¶ºà¶±à· à·à· à¶»à·à¶à·à¶ºà·à·à¶½ à¶±à·à¶ºà·à¶­à· à¶à·à¶±à·à¶­à·à·à¶±à· à·à¶³à·à· à¶à·à¶¸à¶»\n- à¶¯à·à·à·à¶±à· à¶¸à·à¶½à· à¶´à·à¶¯à·à¶à¶½à·à¶ à¶à·à¶¸à¶» à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n- à·à·à¶¸ à¶à·à¶¸à¶»à¶ºà¶à¶¸ à¶à¶³à¶à·, à¶¸à·à·à¶ºà¶à·, à¶´à·à¶§à·à·à¶à· à·à· à¶¶à¶©à· à¶­à·à¶¶à·à¶¸à¶§ à¶»à·à¶à·à¶à¶ºà¶à· à¶à¶­.\n- à¶±à·à·à·à¶à¶½à¶à¶, à¶à¶»à¶à·à·à·à¶­ à¶´à¶»à·à·à¶»à¶ºà¶ à¶´à·à¶¯à·à¶à¶½à·à¶à¶­à·à·à¶ºà¶­à·, à¶à·à¶¸à¶»à¶ºà· à·à·à¶§ à¶à·à¶§ à·à¶»à·à¶­ à¶¯à·à·à¶±à¶­à· à·à·à¶³à·à¶±à·à¶±.\n- à¶ºà¶­à·à¶»à·à¶´à·à¶¯à· à¶±à·à·à·à¶­à·à·à·à¶º à·à·à¶à·à¶º. à¶¸à·à¶§à¶»à· à¶»à¶® à·à¶³à·à· à·à·à·à¶± à¶±à·à·à·à¶­à·à·à·à¶¸à· à¶´à·à·à·à¶à¶¸à· à¶±à·à¶¸à·à¶­.\nð  à·à·à·à·à·à·à·à¶¯à·âà¶ºà·à¶½ à·à·à·à·à¶±à· à·à· à¶»à·à¶à·à¶ºà·à·à¶½ à¶±à·à¶ºà·à¶­à· à¶´à·à¶»à·à¶¸à·à¶±à· à·à¶³à·à· à·à·à¶±à¶¸ à¶´à·à·à·à·à·à¶¸à· à·à·à·à¶­ à¶à¶±à·à¶à·à·à· à¶à·à¶½à·à¶ºà¶§ à¶¯à·à¶¸à¶§ à¶à¶­.\n-  à¶à¶±à·à¶à·à·à· à¶à¶à¶§ à·à·à¶±à¶¸ à¶´à·à·à·à·à·à¶¸à¶à· à¶à¶­.\n- à¶±à·à¶¯à¶± à¶à·à¶¸à¶»à¶ºà¶à·, à¶¸à·à·à·à¶­à·à¶±à·à¶à·à¶ºà¶à·,  à·à· à¶±à·à¶± à¶à·à¶¸à¶»à¶ºà¶à· à¶¶à·à¶à·à¶±à· à¶à¶­.\nð à¶à¶¯à·à¶±à·à¶¯à· à¶à·à·à·âà¶ºà¶­à· à·à·à¶ºà¶½à·à¶½à¶§à¶¸ à·à¶à·à¶±à·\n- à·à·à¶¯à·âà¶º à¶±à·à·à·à¶½à· à¶´à·âà¶»à¶±à·à¶±à·à¶¯à· à¶»à·à·à¶½à¶§ à·à· CINEC à¶à¶ºà¶­à¶±à¶ºà¶§ à¶à·à¶½à·à¶¸à·à¶§à¶»à· 2à¶à¶§ à¶à¶©à· à¶¯à·à¶»à¶à·.\n- SLIIT, à¶¶à·à¶à¶à· à·à· à·à·à¶´à·à¶»à· à·à·à·à·à¶³à·à·à¶½à·à·à¶½à¶§ à¶´à·à·à·à·à·à¶±à· à·à¶à· à·à·à¶º à·à·à¶à·à¶º.\n- à¶à¶©à·à·à·à¶½ à¶à¶°à·à·à·à¶à· à¶¸à·à¶»à·à¶ à¶´à·à·à·à·à·à¶¸à¶§ à¶à·à¶±à·à¶±à¶ºà·.\n- à¶à·à·à¶¹ à¶±à¶à¶»à¶ºà¶§ à·à·à·à¶±à¶ºà·à¶±à· à·à·à¶±à·à¶©à· 30â40à¶à· à¶´à¶¸à¶«.\nà¶¸à·à¶½à· à¶à·à·à·à¶¸ à¶½à·à· à¶¸à·à· à¶¯à·à¶à¶ à¶à¶­à·à¶­à·à¶à·à¶»à¶¸ à·à· à¶´à·à¶¸à· à¶¸à·à·à¶ºà· à¶à·à¶½à·à¶º à¶à¶º à¶à·à¶»à·.\n\n- GET!! your Opportunity to live in Malabe & Kaduwela which are Fast Growing Cities in Sri Lanka.\n- These rooms are most suitable for working ladies or students. Closer to Malabe town 500m for the town 750m for the bus stand.\nÂ \n- Peaceful, Calm, safe environment for students.\nÂ Â \n- Private rooms are available for rent at the 2nd floor. These rooms are only for students and working ladies.\nÂ \n- Good condition rooms with a bed, table and chair, Rack.\n\n- Parking is not available. (Bikes can park)\nÂ \n- Less than 2kms to Dr. Neville Fernando Hospital & CINEC Campus.\nÂ \n- 30-40 minutesâ drive to the Colombo Main City.\nÂ \n- Closer to SLIIT, CINEC, banks and supermarkets.\nÂ \n- Private Quiet and Calm Environment, Nature view from the Room Privacy Etc.\nÂ \n- Close to the Highway Entrance in Kaduwela & Many More.\nÂ \n- Separate two annexes with separate entrance are available for a family or a couple with a kitchen, dining room, bathroom, bedroom.\nÂ Â \n- 2 months advance and 1st month rent.",
+  "contact": "Achini Ovitigala / 0714486686",
+  "props": {
+   "Property type": "House",
+   "Features": "Private entrance, Lower, Upper",
+   "Address": "362/6 A, Robert Gunawardana Road, Malabe ",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 16000,
+  "price_max": 16000,
+  "group": "rooms",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b169a1de0738dd894aec66e": {
+  "key": "ikman:6b169a1de0738dd894aec66e",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Rooms For Rent In Kilinochchi",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Kilinochchi City, Kilinochchi",
+  "price_text": "Rs 15,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-07 17:06",
+  "url": "https://ikman.lk/en/ad/rooms-for-rent-for-rent-kilinochchi",
+  "description": "Room with attached Bathroom",
+  "contact": "Sivasothy / 0774102572 / 0705888345",
+  "props": {
+   "Property type": "Other",
+   "Features": "Private entrance",
+   "Address": "Iranamadu ",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 15000,
+  "price_max": 15000,
+  "group": "rooms",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "ikman:6b0e8c6a33a8114175e32554": {
+  "key": "ikman:6b0e8c6a33a8114175e32554",
+  "source": "ikman.lk",
+  "kind": "housing",
+  "title": "Boralesgamuwa Room Rent For Only Ladies",
+  "company": "",
+  "category": "Room / Annex",
+  "location": "Boralesgamuwa, Colombo",
+  "price_text": "Rs 22,000 /month",
+  "beds": 1,
+  "baths": 1,
+  "posted": "2026-12-07 17:27",
+  "url": "https://ikman.lk/en/ad/boralesgamuwa-room-rent-for-only-ladies-for-rent-colombo",
+  "description": "Full tiled Room \nAttached Bathroom \nWith Furniture \n22000 Per month \nOne months Key money 22000+ rent 22000 (44000)\nVery safe face \n120 bus road 400M walking distance \n119 bus road 800 M walking distance",
+  "contact": "Kaushalya / 0775733733",
+  "props": {
+   "Property type": "House",
+   "Features": "Lower",
+   "Address": "Embillawatta Road",
+   "Beds": "1",
+   "Baths": "1"
+  },
+  "details_fetched": true,
+  "searched_area": "Kohuwala",
+  "price_min": 22000,
+  "price_max": 22000,
+  "group": "rooms",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  }
 }
